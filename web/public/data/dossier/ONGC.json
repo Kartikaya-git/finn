@@ -1,14 +1,14 @@
 {
  "symbol": "ONGC",
  "name": "Oil & Natural Gas Corpn Ltd",
- "generated_at": "2026-11-27T19:47:13+00:00",
+ "generated_at": "2026-11-30T12:51:48+00:00",
  "about": "ONGC is the largest crude oil and natural gas Company in India, contributing around 71 per cent to Indian domestic production",
  "sector": "Oil",
  "price": {
-  "close": 224.31,
-  "change_pct": 0.6,
-  "mcap_cr": 281973.0,
-  "pe": 5.67,
+  "close": 223.4,
+  "change_pct": -0.4,
+  "mcap_cr": 281181.0,
+  "pe": 5.65,
   "roce": 14.2,
   "roe": 11.6
  },

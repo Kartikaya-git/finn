@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-11-27T19:47:35+00:00",
+ "generated_at": "2026-11-30T12:52:10+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-07-21",
-     1303.7,
-     13329895
-    ],
     [
      "2026-07-22",
      1288.6,
@@ -455,6 +450,11 @@
      "2026-11-27",
      1382.6,
      12952595
+    ],
+    [
+     "2026-11-30",
+     1383.4,
+     13705612
     ]
    ],
    "filings": [
@@ -520,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-07-21",
-     761.45,
-     44121022
-    ],
     [
      "2026-07-22",
      753.15,
@@ -969,9 +964,25 @@
      "2026-11-27",
      857.25,
      34321154
+    ],
+    [
+     "2026-11-30",
+     874.3,
+     43354436
     ]
    ],
    "filings": [
+    {
+     "id": "1d6f739bbd93",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+     "summary": "HDFC Bank allots 11,94,520 equity shares under ESOP/RSU on Nov 30, 2026; paid-up capital rises to 15,43,50,18,266 shares.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
+     "ts": "2026-11-30T12:29:35+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "41ef419a7a43",
      "symbol": "HDFCBANK",
@@ -1004,17 +1015,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "2cf750e8c777",
-     "symbol": "HDFCBANK",
-     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-     "summary": "Allotment of 14,12,278 equity shares pursuant to the exercise of ESOP/RSU.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3c252309-6a76-41db-b704-e8c0e51c8d14.pdf",
-     "ts": "2026-11-17T13:54:37+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -1023,11 +1023,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-21",
-     1073.5,
-     9811808
-    ],
     [
      "2026-07-22",
      1052.1,
@@ -1472,6 +1467,11 @@
      "2026-11-27",
      1151.3,
      10383226
+    ],
+    [
+     "2026-11-30",
+     1184.4,
+     21190125
     ]
    ],
    "filings": [
@@ -1537,11 +1537,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-07-21",
-     281.0,
-     10309812
-    ],
     [
      "2026-07-22",
      280.8,
@@ -1986,6 +1981,11 @@
      "2026-11-27",
      304.7,
      13394813
+    ],
+    [
+     "2026-11-30",
+     310.55,
+     24451311
     ]
    ],
    "filings": [
@@ -2079,11 +2079,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-07-21",
-     3846.6,
-     1461230
-    ],
     [
      "2026-07-22",
      3817.4,
@@ -2528,6 +2523,11 @@
      "2026-11-27",
      4108.5,
      1156637
+    ],
+    [
+     "2026-11-30",
+     4200.0,
+     2009536
     ]
    ],
    "filings": [
@@ -2593,11 +2593,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-07-21",
-     1069.2,
-     7743553
-    ],
     [
      "2026-07-22",
      1060.3,
@@ -3042,9 +3037,36 @@
      "2026-11-27",
      1080.0,
      7672914
+    ],
+    [
+     "2026-11-30",
+     1097.45,
+     10030776
     ]
    ],
    "filings": [
+    {
+     "id": "3e0f8154ff59",
+     "symbol": "BAJFINANCE",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "Mathan Babu Kasilingam appointed Group Chief Resilience and Information Security Officer effective 30 November 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=734b7a80-2ba6-4add-9259-fe9c315defd9.pdf",
+     "ts": "2026-11-30T18:08:22+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
+    {
+     "id": "12a50c4a449a",
+     "symbol": "BAJFINANCE",
+     "title": "Establishment Of Euro Medium Term Note Programme ('MTN Programme')",
+     "summary": "Bajaj Finance approves establishment of USD 5 billion Euro Medium Term Note Programme on 28 November 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=77ce40ed-ccd4-4c59-b454-b8da22611a0e.pdf",
+     "ts": "2026-11-28T17:53:36+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "58a322a84eab",
      "symbol": "BAJFINANCE",
@@ -3077,28 +3099,6 @@
      "category": "fund_raise",
      "tier": "card",
      "why": "Capital raise"
-    },
-    {
-     "id": "0bb84530b84c",
-     "symbol": "BAJFINANCE",
-     "title": "Outcome Of QIP - 2026 Special Committee Meeting",
-     "summary": "Bajaj Finance closed QIP on Nov 16, 2026; allotted 114.15 million shares at ₹1,025 each.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=95153dec-f5c7-4013-90b5-92e3c1d7c92a.pdf",
-     "ts": "2026-11-16T23:51:54+05:30",
-     "category": "fund_raise",
-     "tier": "card",
-     "why": "Capital raise"
-    },
-    {
-     "id": "9a8b22194d6c",
-     "symbol": "BAJFINANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Meeting Updates",
-     "summary": "Bajaj Finance opens QIP on Nov 11, 2026; floor price set at ₹992.25 per share.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4dc63132-8d0c-4836-b74b-f289525d6384.pdf",
-     "ts": "2026-11-11T17:06:59+05:30",
-     "category": "fund_raise",
-     "tier": "card",
-     "why": "Capital raise"
     }
    ]
   },
@@ -3107,11 +3107,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-21",
-     2692.4,
-     1015325
-    ],
     [
      "2026-07-22",
      2692.8,
@@ -3556,6 +3551,11 @@
      "2026-11-27",
      2532.6,
      542992
+    ],
+    [
+     "2026-11-30",
+     2546.1,
+     3408217
     ]
    ],
    "filings": [
@@ -3621,11 +3621,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-21",
-     4688.7,
-     700287
-    ],
     [
      "2026-07-22",
      4711.6,
@@ -4070,6 +4065,11 @@
      "2026-11-27",
      4675.3,
      1580899
+    ],
+    [
+     "2026-11-30",
+     4715.0,
+     1519711
     ]
    ],
    "filings": [
@@ -4135,11 +4135,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-07-21",
-     1961.9,
-     2028669
-    ],
     [
      "2026-07-22",
      1943.0,
@@ -4584,6 +4579,11 @@
      "2026-11-27",
      1899.9,
      1670660
+    ],
+    [
+     "2026-11-30",
+     1970.0,
+     4868578
     ]
    ],
    "filings": [
@@ -4627,11 +4627,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-07-21",
-     13597.0,
-     360144
-    ],
     [
      "2026-07-22",
      13545.0,
@@ -5076,6 +5071,11 @@
      "2026-11-27",
      13765.0,
      415985
+    ],
+    [
+     "2026-11-30",
+     13880.0,
+     578930
     ]
    ],
    "filings": [
@@ -5108,11 +5108,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-21",
-     3975.6,
-     334610
-    ],
     [
      "2026-07-22",
      4000.5,
@@ -5557,6 +5552,11 @@
      "2026-11-27",
      3541.3,
      465100
+    ],
+    [
+     "2026-11-30",
+     3614.8,
+     966977
     ]
    ],
    "filings": [
@@ -5622,11 +5622,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-21",
-     286.6,
-     23526286
-    ],
     [
      "2026-07-22",
      284.4,
@@ -6071,6 +6066,11 @@
      "2026-11-27",
      363.0,
      19395090
+    ],
+    [
+     "2026-11-30",
+     381.8,
+     32992233
     ]
    ],
    "filings": []
@@ -6080,11 +6080,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-07-21",
-     8903.5,
-     255237
-    ],
     [
      "2026-07-22",
      9090.5,
@@ -6529,6 +6524,11 @@
      "2026-11-27",
      7429.0,
      525389
+    ],
+    [
+     "2026-11-30",
+     7591.0,
+     333752
     ]
    ],
    "filings": [
@@ -6572,11 +6572,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-21",
-     14118.0,
-     566568
-    ],
     [
      "2026-07-22",
      13882.0,
@@ -7021,9 +7016,25 @@
      "2026-11-27",
      13138.0,
      444823
+    ],
+    [
+     "2026-11-30",
+     13049.0,
+     214097
     ]
    ],
    "filings": [
+    {
+     "id": "e3a03d60a7df",
+     "symbol": "DIXON",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "Dixon schedules analyst/investor meetings on Dec 3-4, 2026, including Chiptronics 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf",
+     "ts": "2026-11-29T13:26:35+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "8c286bd909c8",
      "symbol": "DIXON",
@@ -7067,17 +7078,6 @@
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
-    },
-    {
-     "id": "6226b12d1f05",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon Technologies held virtual one-on-one investor meetings with Tiger Pacific Capital and Baillie Gifford on 23 Nov 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a7322e4c-db56-440d-b959-598efb0d2ad4.pdf",
-     "ts": "2026-11-23T17:56:31+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7086,11 +7086,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-21",
-     564.45,
-     3920973
-    ],
     [
      "2026-07-22",
      554.9,
@@ -7535,6 +7530,11 @@
      "2026-11-27",
      520.0,
      784396
+    ],
+    [
+     "2026-11-30",
+     529.85,
+     856123
     ]
    ],
    "filings": [
@@ -7600,11 +7600,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-07-21",
-     499.8,
-     858147
-    ],
     [
      "2026-07-22",
      494.05,
@@ -8049,9 +8044,25 @@
      "2026-11-27",
      458.65,
      1291860
+    ],
+    [
+     "2026-11-30",
+     457.95,
+     814826
     ]
    ],
    "filings": [
+    {
+     "id": "d117736b4b26",
+     "symbol": "IRCTC",
+     "title": "Disclosure Of Event Or Information Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+     "summary": "IRCTC fined ₹12,15,400 each by BSE and NSE over Q2 FY27 board composition non-compliance.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=013c693a-9a46-4ddc-b8e1-81942de82260.pdf",
+     "ts": "2026-11-30T11:52:47+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "2025f3ffefc7",
      "symbol": "IRCTC",
@@ -8131,11 +8142,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-21",
-     2894.7,
-     514836
-    ],
     [
      "2026-07-22",
      2887.3,
@@ -8580,9 +8586,25 @@
      "2026-11-27",
      3273.0,
      622797
+    ],
+    [
+     "2026-11-30",
+     3309.0,
+     1320211
     ]
    ],
    "filings": [
+    {
+     "id": "27c72e06a39f",
+     "symbol": "TRENT",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "Trent to hold one-to-one analyst meeting with Phillip Capital on 4 December 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
+     "ts": "2026-11-30T17:36:42+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "466948a36f4a",
      "symbol": "TRENT",
@@ -8626,17 +8648,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "a5b728ba5bc0",
-     "symbol": "TRENT",
-     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-     "summary": "CARE reaffirmed Trent’s commercial paper rating A1+ on ₹750 crore limit, up from ₹500 crore, on 16 Nov 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4c31e194-fe41-4e54-9862-fdda5efccb7b.pdf",
-     "ts": "2026-11-16T16:58:41+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -8645,11 +8656,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-07-21",
-     1708.3,
-     200580
-    ],
     [
      "2026-07-22",
      1696.0,
@@ -9094,6 +9100,11 @@
      "2026-11-27",
      1539.0,
      175188
+    ],
+    [
+     "2026-11-30",
+     1534.1,
+     90623
     ]
    ],
    "filings": [
@@ -9118,67 +9129,6 @@
      "category": "earnings_call",
      "tier": "routine",
      "why": "Concall record, numbers already out"
-    },
-    {
-     "id": "22c3f9c0d671",
-     "symbol": "DEEPAKNTR",
-     "title": "Submission Of Audio/Video Recording Of Earnings Conference Call",
-     "summary": "Audio recording of Q2 and H1 FY2027 earnings conference call uploaded on October 30, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=21b018cf-36f2-48de-9bef-0fd35ec94607.pdf",
-     "ts": "2026-10-30T18:43:39+05:30",
-     "category": "earnings_call",
-     "tier": "routine",
-     "why": "Concall record, numbers already out"
-    },
-    {
-     "id": "f94bbec7a3db",
-     "symbol": "DEEPAKNTR",
-     "title": "Q2 & H1 FY 2026-2027 Results Presentation",
-     "summary": "Q2 FY27 revenue ₹3,091 crore, EBITDA ₹643 crore; H1 revenue ₹5,682 crore, PC complex 27% EPC complete.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=17448e49-e6d5-4616-be82-86a78e83bb8c.pdf",
-     "ts": "2026-10-29T22:05:50+05:30",
-     "category": "results",
-     "tier": "card",
-     "why": "Quarterly results declared",
-     "results": {
-      "period": "Sep 2026",
-      "unit": "₹ Cr",
-      "ebitda_label": "EBITDA",
-      "rows": [
-       {
-        "metric": "Revenue",
-        "cur": 3076.0,
-        "prev_q": 2578.0,
-        "prev_y": 1902.0,
-        "qoq": 19.3,
-        "yoy": 61.7
-       },
-       {
-        "metric": "EBITDA",
-        "cur": 627.0,
-        "prev_q": 540.0,
-        "prev_y": 204.0,
-        "qoq": 16.1,
-        "yoy": 207.4
-       },
-       {
-        "metric": "PBT",
-        "cur": 543.0,
-        "prev_q": 468.0,
-        "prev_y": 163.0,
-        "qoq": 16.0,
-        "yoy": 233.1
-       },
-       {
-        "metric": "PAT",
-        "cur": 398.0,
-        "prev_q": 345.0,
-        "prev_y": 119.0,
-        "qoq": 15.4,
-        "yoy": 234.5
-       }
-      ]
-     }
     }
    ]
   },
@@ -9187,11 +9137,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-07-21",
-     1364.9,
-     1431384
-    ],
     [
      "2026-07-22",
      1339.7,
@@ -9636,6 +9581,11 @@
      "2026-11-27",
      1453.0,
      3413886
+    ],
+    [
+     "2026-11-30",
+     1478.0,
+     4059420
     ]
    ],
    "filings": [
@@ -9701,11 +9651,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-07-21",
-     4581.7,
-     767325
-    ],
     [
      "2026-07-22",
      4574.8,
@@ -10150,9 +10095,25 @@
      "2026-11-27",
      5074.0,
      2530607
+    ],
+    [
+     "2026-11-30",
+     5274.2,
+     3265100
     ]
    ],
    "filings": [
+    {
+     "id": "d974c11afb05",
+     "symbol": "HAL",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+     "summary": "HAL Director (Engineering & R&D) Ajay Kumar Shrivastava ceases on superannuation effective 30 November 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5ed069c-f6e5-48c4-bc41-4e30d60a9f97.pdf",
+     "ts": "2026-11-30T15:42:49+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "eb6579f3a9b4",
      "symbol": "HAL",
