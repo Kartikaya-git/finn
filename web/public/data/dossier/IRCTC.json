@@ -1,13 +1,13 @@
 {
  "symbol": "IRCTC",
  "name": "Indian Railway Catering & Tourism Corporation Ltd",
- "generated_at": "2026-11-30T12:50:34+00:00",
+ "generated_at": "2026-11-30T23:51:56+00:00",
  "about": "Incorporated in 1999, IRCTC is a Navratna (Category 1, Central Public Sector Enterprises ) and the only company authorized by the Indian government to provide online railway tickets, catering services, and packaged drinking water at railway stations and trains in India",
  "sector": "Leisure Services",
  "price": {
   "close": 457.95,
   "change_pct": -0.2,
-  "mcap_cr": 36632.0,
+  "mcap_cr": 36636.0,
   "pe": 26.6,
   "roce": 46.1,
   "roe": 34.7

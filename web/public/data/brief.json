@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:52:10+00:00",
+ "generated_at": "2026-11-30T23:53:32+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -501,17 +501,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "a008460e2962",
-     "symbol": "RELIANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "The Company executives will be participating in the Institutional Investors'' Meeting - JM Financial India Conference, scheduled to be held on November 17, 2026 at …",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=55f9d4f5-8638-4669-abdb-7cc4127221fc.pdf",
-     "ts": "2026-11-12T20:22:14+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -973,6 +962,17 @@
    ],
    "filings": [
     {
+     "id": "3defeae9265a",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "CFO Srinivasan Vaidyanathan superannuated Nov 30, 2026; Puneet Sharma becomes HDFC Bank CFO from Dec 1.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
+     "ts": "2026-11-30T20:31:49+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
+    {
      "id": "1d6f739bbd93",
      "symbol": "HDFCBANK",
      "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
@@ -1004,17 +1004,6 @@
      "category": "postal_ballot",
      "tier": "routine",
      "why": "Shareholder vote admin"
-    },
-    {
-     "id": "9ba1320e80dc",
-     "symbol": "HDFCBANK",
-     "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-     "summary": "HDFC Bank granted 1,86,031 stock options and 41,377 RSUs on November 17, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f857401-ae59-416d-9fa3-95705fa2e4d0.pdf",
-     "ts": "2026-11-17T15:47:31+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -6073,7 +6062,19 @@
      32992233
     ]
    ],
-   "filings": []
+   "filings": [
+    {
+     "id": "64cd0b169661",
+     "symbol": "ETERNAL",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "Eternal to hold one-on-one/group investor meetings on Dec 3, 2026 at J.P. Morgan, Singapore.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf",
+     "ts": "2026-11-30T20:01:36+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    }
+   ]
   },
   {
    "symbol": "POLYCAB",
