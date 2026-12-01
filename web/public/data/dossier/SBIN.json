@@ -1,14 +1,14 @@
 {
  "symbol": "SBIN",
  "name": "State Bank of India",
- "generated_at": "2026-11-30T23:53:16+00:00",
+ "generated_at": "2026-12-01T20:19:47+00:00",
  "about": "State Bank of India is a Fortune 500 company. It is an Indian Multinational, Public Sector banking and financial services statutory body headquartered in Mumbai. It is the largest and oldest bank in India with over 200 years of history.",
  "sector": "Banks",
  "price": {
-  "close": 1164.5,
-  "change_pct": 3.6,
-  "mcap_cr": 1074923.0,
-  "pe": 12.6,
+  "close": 1135.7,
+  "change_pct": -2.5,
+  "mcap_cr": 1051317.0,
+  "pe": 12.3,
   "roce": 6.13,
   "roe": 15.4
  },

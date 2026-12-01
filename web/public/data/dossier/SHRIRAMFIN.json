@@ -1,14 +1,14 @@
 {
  "symbol": "SHRIRAMFIN",
  "name": "Shriram Finance Ltd",
- "generated_at": "2026-11-30T23:53:18+00:00",
+ "generated_at": "2026-12-01T20:19:49+00:00",
  "about": "Business Overview Shriram Transport Finance Company Ltd is a part of the SHRIRAM Group conglomerate which has a significant presence in the financing business. STFC is engaged in the business of commercial vehicle financing mainly focusing on trucks from preowned to new ones. It's a Deposit-taking NBFC comprising 1,758 branches, 831 rural centers, and partnerships with ~500 private financiers.",
  "sector": "Finance",
  "price": {
-  "close": 939.4,
-  "change_pct": 1.7,
-  "mcap_cr": 221054.0,
-  "pe": 17.4,
+  "close": 920.6,
+  "change_pct": -2.0,
+  "mcap_cr": 216792.0,
+  "pe": 17.1,
   "roce": 11.5,
   "roe": 16.4
  },
