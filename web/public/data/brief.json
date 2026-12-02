@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-01T20:20:03+00:00",
+ "generated_at": "2026-12-02T08:26:03+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-07-23",
-     1272.2,
-     14197702
-    ],
     [
      "2026-07-24",
      1278.0,
@@ -455,6 +450,11 @@
      "2026-12-01",
      1369.1,
      21109118
+    ],
+    [
+     "2026-12-02",
+     1347.0,
+     8538746
     ]
    ],
    "filings": [
@@ -509,11 +509,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-07-23",
-     747.25,
-     37323071
-    ],
     [
      "2026-07-24",
      742.8,
@@ -958,6 +953,11 @@
      "2026-12-01",
      868.05,
      37155013
+    ],
+    [
+     "2026-12-02",
+     854.3,
+     15172080
     ]
    ],
    "filings": [
@@ -1012,11 +1012,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-23",
-     1047.4,
-     14640279
-    ],
     [
      "2026-07-24",
      1040.9,
@@ -1461,6 +1456,11 @@
      "2026-12-01",
      1176.7,
      9756329
+    ],
+    [
+     "2026-12-02",
+     1151.1,
+     4734719
     ]
    ],
    "filings": [
@@ -1526,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-07-23",
-     281.3,
-     22147746
-    ],
     [
      "2026-07-24",
      283.45,
@@ -1975,6 +1970,11 @@
      "2026-12-01",
      308.25,
      14370405
+    ],
+    [
+     "2026-12-02",
+     303.45,
+     9436837
     ]
    ],
    "filings": [
@@ -2068,11 +2068,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-07-23",
-     3792.4,
-     1347325
-    ],
     [
      "2026-07-24",
      3785.6,
@@ -2517,9 +2512,25 @@
      "2026-12-01",
      4132.4,
      2830675
+    ],
+    [
+     "2026-12-02",
+     4108.0,
+     1435421
     ]
    ],
    "filings": [
+    {
+     "id": "3180de70eca3",
+     "symbol": "LT",
+     "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "summary": "L&T wins major EPC order from BIAL for Bengaluru airport Terminal 2 Phase-II expansion.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df685dca-beea-4fa6-b4c8-8925c505b758.pdf",
+     "ts": "2026-12-02T11:21:15+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "1d2e23635697",
      "symbol": "LT",
@@ -2563,17 +2574,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "c5ba3c8c7175",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-     "summary": "L&T wins Noida Metro order for 15.1 km viaduct, 10 stations, to complete in 36 months.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8269aea9-54c0-4a24-a615-6dda0ab8f054.pdf",
-     "ts": "2026-11-09T10:35:44+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Order win, size not stated"
     }
    ]
   },
@@ -2582,11 +2582,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-07-23",
-     1039.8,
-     9958621
-    ],
     [
      "2026-07-24",
      1012.8,
@@ -3031,6 +3026,11 @@
      "2026-12-01",
      1086.0,
      5549678
+    ],
+    [
+     "2026-12-02",
+     1079.8,
+     5459087
     ]
    ],
    "filings": [
@@ -3096,11 +3096,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-23",
-     2668.8,
-     668491
-    ],
     [
      "2026-07-24",
      2637.9,
@@ -3545,6 +3540,11 @@
      "2026-12-01",
      2586.4,
      672021
+    ],
+    [
+     "2026-12-02",
+     2569.8,
+     1031440
     ]
    ],
    "filings": [
@@ -3610,11 +3610,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-23",
-     4697.3,
-     465033
-    ],
     [
      "2026-07-24",
      4677.0,
@@ -4059,6 +4054,11 @@
      "2026-12-01",
      4710.0,
      1233245
+    ],
+    [
+     "2026-12-02",
+     4609.1,
+     975483
     ]
    ],
    "filings": [
@@ -4124,11 +4124,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-07-23",
-     1954.0,
-     2386916
-    ],
     [
      "2026-07-24",
      1941.1,
@@ -4573,6 +4568,11 @@
      "2026-12-01",
      1913.4,
      2439918
+    ],
+    [
+     "2026-12-02",
+     1892.1,
+     1085932
     ]
    ],
    "filings": [
@@ -4627,11 +4627,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-07-23",
-     13403.0,
-     408160
-    ],
     [
      "2026-07-24",
      13442.0,
@@ -5076,6 +5071,11 @@
      "2026-12-01",
      13600.0,
      645442
+    ],
+    [
+     "2026-12-02",
+     13558.0,
+     348158
     ]
    ],
    "filings": [
@@ -5130,11 +5130,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-23",
-     4035.0,
-     799503
-    ],
     [
      "2026-07-24",
      4018.8,
@@ -5579,6 +5574,11 @@
      "2026-12-01",
      3583.0,
      358593
+    ],
+    [
+     "2026-12-02",
+     3525.2,
+     129423
     ]
    ],
    "filings": [
@@ -5644,11 +5644,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-23",
-     287.1,
-     68353663
-    ],
     [
      "2026-07-24",
      280.0,
@@ -6093,6 +6088,11 @@
      "2026-12-01",
      373.6,
      22976342
+    ],
+    [
+     "2026-12-02",
+     372.55,
+     9751845
     ]
    ],
    "filings": [
@@ -6125,11 +6125,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-07-23",
-     8935.0,
-     369834
-    ],
     [
      "2026-07-24",
      8907.5,
@@ -6574,6 +6569,11 @@
      "2026-12-01",
      7579.0,
      396180
+    ],
+    [
+     "2026-12-02",
+     7478.5,
+     170898
     ]
    ],
    "filings": [
@@ -6617,11 +6617,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-23",
-     13829.0,
-     265098
-    ],
     [
      "2026-07-24",
      13846.0,
@@ -7066,6 +7061,11 @@
      "2026-12-01",
      13300.0,
      286850
+    ],
+    [
+     "2026-12-02",
+     13175.0,
+     129459
     ]
    ],
    "filings": [
@@ -7131,11 +7131,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-23",
-     550.9,
-     2234206
-    ],
     [
      "2026-07-24",
      583.2,
@@ -7580,6 +7575,11 @@
      "2026-12-01",
      528.95,
      633689
+    ],
+    [
+     "2026-12-02",
+     515.95,
+     477801
     ]
    ],
    "filings": [
@@ -7645,11 +7645,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-07-23",
-     494.05,
-     910873
-    ],
     [
      "2026-07-24",
      495.05,
@@ -8094,6 +8089,11 @@
      "2026-12-01",
      457.55,
      1300188
+    ],
+    [
+     "2026-12-02",
+     447.6,
+     673141
     ]
    ],
    "filings": [
@@ -8187,11 +8187,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-23",
-     2874.8,
-     770748
-    ],
     [
      "2026-07-24",
      2890.5,
@@ -8636,6 +8631,11 @@
      "2026-12-01",
      3325.0,
      855996
+    ],
+    [
+     "2026-12-02",
+     3440.6,
+     1550729
     ]
    ],
    "filings": [
@@ -8701,11 +8701,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-07-23",
-     1653.8,
-     133058
-    ],
     [
      "2026-07-24",
      1649.6,
@@ -9150,6 +9145,11 @@
      "2026-12-01",
      1534.6,
      90605
+    ],
+    [
+     "2026-12-02",
+     1548.0,
+     68577
     ]
    ],
    "filings": [
@@ -9182,11 +9182,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-07-23",
-     1323.4,
-     1133991
-    ],
     [
      "2026-07-24",
      1333.1,
@@ -9631,6 +9626,11 @@
      "2026-12-01",
      1462.6,
      1673022
+    ],
+    [
+     "2026-12-02",
+     1429.5,
+     917002
     ]
    ],
    "filings": [
@@ -9696,11 +9696,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-07-23",
-     4592.5,
-     702927
-    ],
     [
      "2026-07-24",
      4573.4,
@@ -10145,6 +10140,11 @@
      "2026-12-01",
      5410.0,
      2706748
+    ],
+    [
+     "2026-12-02",
+     5456.0,
+     1392953
     ]
    ],
    "filings": [

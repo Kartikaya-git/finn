@@ -1,14 +1,14 @@
 {
  "symbol": "BAJFINANCE",
  "name": "Bajaj Finance Ltd",
- "generated_at": "2026-12-01T20:17:47+00:00",
+ "generated_at": "2026-12-02T08:23:47+00:00",
  "about": "Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124)",
  "sector": "Finance",
  "price": {
-  "close": 1086.0,
-  "change_pct": -1.0,
-  "mcap_cr": 689446.0,
-  "pe": 31.5,
+  "close": 1079.8,
+  "change_pct": -0.6,
+  "mcap_cr": 684541.0,
+  "pe": 31.3,
   "roce": 10.9,
   "roe": 18.2
  },
