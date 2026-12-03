@@ -1,14 +1,14 @@
 {
  "symbol": "APOLLOHOSP",
  "name": "Apollo Hospitals Enterprise Ltd",
- "generated_at": "2026-12-02T08:24:53+00:00",
+ "generated_at": "2026-12-03T01:29:43+00:00",
  "about": "Apollo Hospitals was established in 1983 by Dr. Prathap C Reddy, renowned architect of modern healthcare in India. As the nation’s first corporate hospital, Apollo Hospitals is acclaimed for pioneering the private healthcare revolution in the country.",
  "sector": "Healthcare Services",
  "price": {
-  "close": 9061.5,
-  "change_pct": -0.5,
-  "mcap_cr": 130078.0,
-  "pe": 57.4,
+  "close": 9108.0,
+  "change_pct": -0.0,
+  "mcap_cr": 130959.0,
+  "pe": 57.8,
   "roce": 17.4,
   "roe": 21.5
  },
@@ -300,6 +300,11 @@
    "kind": "concall",
    "label": "Concall transcript · Nov 2026",
    "url": "https://www.apollohospitals.com/sites/default/files/2026-11/transcript-of-apollo-hospitals---q2-fy27-earnings-call.pdf"
+  },
+  {
+   "kind": "ppt",
+   "label": "Investor presentation · Nov 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=07d2ef05-77bf-4d0c-91e5-420c92221f1e.pdf"
   },
   {
    "kind": "concall",

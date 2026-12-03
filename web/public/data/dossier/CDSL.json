@@ -1,14 +1,14 @@
 {
  "symbol": "CDSL",
  "name": "Central Depository Services (India) Ltd",
- "generated_at": "2026-12-02T08:24:39+00:00",
+ "generated_at": "2026-12-03T01:29:29+00:00",
  "about": "Central Depository Services Limited is a Market Infrastructure Institution (MII), part of the capital market structure, providing services to all market participants - exchanges, clearing corporations, depository participants (DPs), issuers and investors. It is a facilitator for holding of securities in the dematerialised form and an enabler for securities transactions.",
  "sector": "Capital Markets",
  "price": {
-  "close": 1429.5,
-  "change_pct": -2.3,
-  "mcap_cr": 29877.0,
-  "pe": 59.2,
+  "close": 1425.0,
+  "change_pct": -2.6,
+  "mcap_cr": 29782.0,
+  "pe": 59.0,
   "roce": 32.0,
   "roe": 24.5
  },

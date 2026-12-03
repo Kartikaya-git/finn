@@ -1,14 +1,14 @@
 {
  "symbol": "DEEPAKNTR",
  "name": "Deepak Nitrite Ltd",
- "generated_at": "2026-12-02T08:24:35+00:00",
+ "generated_at": "2026-12-03T01:29:25+00:00",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics",
  "sector": "Chemicals & Petrochemicals",
  "price": {
-  "close": 1548.0,
-  "change_pct": 0.9,
-  "mcap_cr": 21172.0,
-  "pe": 19.8,
+  "close": 1562.2,
+  "change_pct": 1.8,
+  "mcap_cr": 21307.0,
+  "pe": 19.9,
   "roce": 11.4,
   "roe": 9.82
  },
@@ -302,12 +302,17 @@
  "sources": [
   {
    "kind": "concall",
-   "label": "Concall transcript · Nov 2026",
+   "label": "Concall transcript · Dec 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf"
   },
   {
    "kind": "ppt",
-   "label": "Investor presentation · Nov 2026",
+   "label": "Investor presentation · Dec 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e922fe84-872b-4a4a-b337-574c6014e573.pdf"
+  },
+  {
+   "kind": "ppt",
+   "label": "Investor presentation · Oct 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=17448e49-e6d5-4616-be82-86a78e83bb8c.pdf"
   },
   {
@@ -369,16 +374,6 @@
    "kind": "ppt",
    "label": "Investor presentation · Jun 2025",
    "url": "https://www.godeepak.com/wp-content/uploads/2025/05/DNL-Q4-FY25-Investor-presentation.pdf"
-  },
-  {
-   "kind": "concall",
-   "label": "Concall transcript · Feb 2025",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=339d192a-b1e4-44ce-a428-1319e955323b.pdf"
-  },
-  {
-   "kind": "ppt",
-   "label": "Investor presentation · Feb 2025",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d83ba30e-410f-4d16-a022-b124a84c4bc9.pdf"
   },
   {
    "kind": "annual_report",
