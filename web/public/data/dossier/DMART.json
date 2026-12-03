@@ -1,14 +1,14 @@
 {
  "symbol": "DMART",
  "name": "Avenue Supermarts Ltd",
- "generated_at": "2026-12-03T01:28:57+00:00",
+ "generated_at": "2026-12-03T13:02:58+00:00",
  "about": "Avenue Supermarts Limited (DMart) is a national supermarket chain, with a focus on value-retailing. We offer a wide range of products with a focus on the Foods, Non-Foods (FMCG) and General Merchandise & Apparel product categories.",
  "sector": "Retailing",
  "price": {
-  "close": 3555.0,
-  "change_pct": -0.8,
-  "mcap_cr": 231896.0,
-  "pe": 74.4,
+  "close": 3573.0,
+  "change_pct": 0.5,
+  "mcap_cr": 233399.0,
+  "pe": 74.9,
   "roce": 17.2,
   "roe": 12.9
  },

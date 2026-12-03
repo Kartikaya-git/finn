@@ -1,14 +1,14 @@
 {
  "symbol": "HDFCLIFE",
  "name": "HDFC Life Insurance Company Ltd",
- "generated_at": "2026-12-03T01:30:07+00:00",
+ "generated_at": "2026-12-03T13:04:09+00:00",
  "about": "HDFC Life Insurance Company is engaged in carrying on the business of life insurance. The Company offers a range of individual and group insurance solutions. The portfolio comprises of various insurance and investment products such as Protection, Pension, Savings,(Source : 202003 Annual Report Page No: 175)",
  "sector": "Insurance",
  "price": {
-  "close": 585.45,
-  "change_pct": -1.1,
-  "mcap_cr": 127202.0,
-  "pe": 62.1,
+  "close": 574.4,
+  "change_pct": -1.9,
+  "mcap_cr": 123420.0,
+  "pe": 60.2,
   "roce": 10.3,
   "roe": 11.3
  },
