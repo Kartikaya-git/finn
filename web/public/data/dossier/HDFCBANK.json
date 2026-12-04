@@ -1,13 +1,13 @@
 {
  "symbol": "HDFCBANK",
  "name": "HDFC Bank Ltd",
- "generated_at": "2026-12-03T13:02:22+00:00",
+ "generated_at": "2026-12-04T03:49:54+00:00",
  "about": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges.",
  "sector": "Banks",
  "price": {
-  "close": 862.0,
-  "change_pct": 0.4,
-  "mcap_cr": 1332103.0,
+  "close": 861.45,
+  "change_pct": -0.0,
+  "mcap_cr": 1329650.0,
   "pe": 16.6,
   "roce": 7.02,
   "roe": 13.6
