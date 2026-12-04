@@ -1,7 +1,9 @@
 {
  "seen": [
   "0bb84530b84c",
+  "1155327ee29a",
   "164a5ad29ee7",
+  "1d98aa9e40c7",
   "2469e15d2b50",
   "335bc2f67856",
   "3defeae9265a",
@@ -35,6 +37,7 @@
   "px:DIXON:2026-11-19",
   "px:DIXON:2026-11-25",
   "px:DIXON:2026-11-27",
+  "px:DIXON:2026-12-04",
   "px:DMART:2026-11-25",
   "px:ETERNAL:2026-11-30",
   "px:HAL:2026-11-25",
@@ -56,6 +59,7 @@
   "vol:ASIANPAINT:2026-11-30",
   "vol:CDSL:2026-11-30",
   "vol:DEEPAKNTR:2026-12-03",
+  "vol:DIXON:2026-12-04",
   "vol:DMART:2026-11-25",
   "vol:DMART:2026-11-30",
   "vol:HAL:2026-11-27",

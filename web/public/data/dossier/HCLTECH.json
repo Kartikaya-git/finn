@@ -1,14 +1,14 @@
 {
  "symbol": "HCLTECH",
  "name": "HCL Technologies Ltd",
- "generated_at": "2026-12-04T03:51:38+00:00",
+ "generated_at": "2026-12-04T13:52:45+00:00",
  "about": "HCL Tech is a leading global IT services company, which is ranked amongst the top five Indian IT services companies in terms of revenues. Since its inception into the global landscape after its IPO in 1999, HCL Tech has focused on transformational outsourcing, and offers an integrated portfolio of services including software-led IT solutions, remote infrastructure management, engineering and R&D services and BPO. The company leverages its extensive global offshore infrastructure and network of offices in 46 countries to provide multi-service delivery in key industry verticals.",
  "sector": "IT - Software",
  "price": {
-  "close": 1412.4,
-  "change_pct": 2.4,
-  "mcap_cr": 383278.0,
-  "pe": 20.2,
+  "close": 1438.8,
+  "change_pct": 4.4,
+  "mcap_cr": 390301.0,
+  "pe": 20.5,
   "roce": 30.4,
   "roe": 23.8
  },

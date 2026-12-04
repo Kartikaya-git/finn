@@ -1,12 +1,12 @@
 {
  "symbol": "SBILIFE",
  "name": "SBI Life Insurance Company Ltd",
- "generated_at": "2026-12-04T03:52:08+00:00",
+ "generated_at": "2026-12-04T13:53:15+00:00",
  "about": "SBI Life Insurance Company Ltd is engaged in the business of life insurance and annuity. It was started as a Joint-venture between State Bank of India and BNP Paribas Cardif S.A.",
  "sector": "",
  "price": {
-  "close": 1898.95,
-  "change_pct": 3.6,
+  "close": 1825.3,
+  "change_pct": -0.9,
   "mcap_cr": null,
   "pe": null,
   "roce": null,
