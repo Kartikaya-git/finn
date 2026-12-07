@@ -1,13 +1,13 @@
 {
  "symbol": "RELIANCE",
  "name": "Reliance Industries Ltd",
- "generated_at": "2026-12-04T19:31:48+00:00",
+ "generated_at": "2026-12-07T12:32:22+00:00",
  "about": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
  "sector": "Petroleum Products",
  "price": {
-  "close": 1341.6,
-  "change_pct": 0.4,
-  "mcap_cr": 1816681.0,
+  "close": 1339.0,
+  "change_pct": -0.2,
+  "mcap_cr": 1812817.0,
   "pe": 22.1,
   "roce": 10.3,
   "roe": 8.91

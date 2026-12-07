@@ -1,14 +1,14 @@
 {
  "symbol": "TECHM",
  "name": "Tech Mahindra Ltd",
- "generated_at": "2026-12-04T19:34:20+00:00",
+ "generated_at": "2026-12-07T12:34:54+00:00",
  "about": "Tech Mahindra Ltd provides comprehensive range of IT services, including IT enabled service, application development and maintenance, consulting and enterprise business solutions, etc. to a diversified base of corporate customers in a wide range of industries.",
  "sector": "IT - Software",
  "price": {
-  "close": 913.9,
-  "change_pct": 2.0,
-  "mcap_cr": 179244.0,
-  "pe": 31.4,
+  "close": 963.05,
+  "change_pct": 5.4,
+  "mcap_cr": 188884.0,
+  "pe": 33.1,
   "roce": 23.1,
   "roe": 17.5
  },
@@ -293,6 +293,11 @@
  ],
  "sources": [
   {
+   "kind": "ppt",
+   "label": "Investor presentation · Dec 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd209430-07dc-416f-bbd2-e5a0bd3c7b1b.pdf"
+  },
+  {
    "kind": "concall",
    "label": "Concall transcript · Oct 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=73a1ce37-8a16-4011-b2d6-cc4f3165de5f.pdf"
@@ -351,16 +356,6 @@
    "kind": "ppt",
    "label": "Investor presentation · Oct 2025",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d96e9c02-aee3-44e4-a2bf-4e5b31ddf4b4.pdf"
-  },
-  {
-   "kind": "concall",
-   "label": "Concall transcript · Jul 2025",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=444d6871-aa9d-4e36-8272-08d396a4b0f8.pdf"
-  },
-  {
-   "kind": "ppt",
-   "label": "Investor presentation · Jul 2025",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2e4a9ff4-f4ff-4e2e-9fe3-1151eb8e1a22.pdf"
   },
   {
    "kind": "annual_report",

@@ -1,14 +1,14 @@
 {
  "symbol": "BAJAJFINSV",
  "name": "Bajaj Finserv Ltd",
- "generated_at": "2026-12-04T19:33:20+00:00",
+ "generated_at": "2026-12-07T12:33:54+00:00",
  "about": "Bajaj Finserv Ltd. is the holding company for the various financial services businesses under the Bajaj group. It serves millions of customers by providing solutions for asset acquisition through financing, asset protection through general insurance, family and income protection in the form of life and health insurance, and retirement and savings solutions.",
  "sector": "Finance",
  "price": {
-  "close": 1776.6,
-  "change_pct": -2.3,
-  "mcap_cr": 286466.0,
-  "pe": 26.6,
+  "close": 1799.2,
+  "change_pct": 1.3,
+  "mcap_cr": 287854.0,
+  "pe": 26.7,
   "roce": 10.6,
   "roe": 13.2
  },
@@ -302,8 +302,13 @@
  "sources": [
   {
    "kind": "concall",
-   "label": "Concall transcript · Nov 2026",
+   "label": "Concall transcript · Dec 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c6ac92b0-3975-427e-acd9-06186b0138fc.pdf"
+  },
+  {
+   "kind": "ppt",
+   "label": "Investor presentation · Dec 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96031ef3-fcac-404c-8854-e28d83595745.pdf"
   },
   {
    "kind": "ppt",
@@ -359,11 +364,6 @@
    "kind": "ppt",
    "label": "Investor presentation · Dec 2025",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fc702a22-0c59-486b-a3d0-eea6f6b0264e.pdf"
-  },
-  {
-   "kind": "ppt",
-   "label": "Investor presentation · Nov 2025",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=45f1a5ee-9508-49e5-a464-4f9c3105b8aa.pdf"
   },
   {
    "kind": "annual_report",
