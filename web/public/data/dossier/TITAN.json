@@ -1,14 +1,14 @@
 {
  "symbol": "TITAN",
  "name": "Titan Company Ltd",
- "generated_at": "2026-12-08T00:14:58+00:00",
+ "generated_at": "2026-12-08T13:53:34+00:00",
  "about": "Titan Company Ltd is among India’s most respected lifestyle companies. It has established leadership positions in the Watches, Jewellery and Eyewear categories led by its trusted brands and differentiated customer experience. It was founded in 1984 as a joint-venture between TATA Group and Tamilnadu Industrial Development Corporation (TIDCO).",
  "sector": "Consumer Durables",
  "price": {
-  "close": 4668.4,
-  "change_pct": 2.0,
-  "mcap_cr": 414454.0,
-  "pe": 58.3,
+  "close": 4828.7,
+  "change_pct": 3.4,
+  "mcap_cr": 430382.0,
+  "pe": 60.5,
   "roce": 20.5,
   "roe": 37.7
  },

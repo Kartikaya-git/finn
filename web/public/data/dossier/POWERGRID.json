@@ -1,14 +1,14 @@
 {
  "symbol": "POWERGRID",
  "name": "Power Grid Corporation of India Ltd",
- "generated_at": "2026-12-08T00:16:46+00:00",
+ "generated_at": "2026-12-08T13:55:22+00:00",
  "about": "Power Grid Corporation of India Limited is a Maharatna CPSU and India’s largest electric power transmission company. GoI holds a 51.34% stake in the company as on March 31, 2021. PGCIL was incorporated in 1989 to set up extra-high voltage alternating current and high-voltage direct current (HVDC) transmission lines.",
  "sector": "Power",
  "price": {
-  "close": 265.3,
-  "change_pct": 1.4,
-  "mcap_cr": 246745.0,
-  "pe": 15.2,
+  "close": 262.6,
+  "change_pct": -1.0,
+  "mcap_cr": 244834.0,
+  "pe": 15.1,
   "roce": 9.1,
   "roe": 15.3
  },
