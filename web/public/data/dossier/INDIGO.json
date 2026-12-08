@@ -1,13 +1,13 @@
 {
  "symbol": "INDIGO",
  "name": "Interglobe Aviation Ltd",
- "generated_at": "2026-12-08T13:55:03+00:00",
+ "generated_at": "2026-12-08T22:12:01+00:00",
  "about": "Interglobe Aviation Ltd (Indigo) is India’s largest passenger airline operating as a low-cost carrier. Serving 86 destinations including 24 international destinations, it provides passengers with a simple, unbundled product, fulfilling its singular brand promise of providing “low fares, on-time flights, and a courteous and hassle-free service” to its customers. IndiGo commenced operations in August 2006 with a single aircraft and has grown its fleet to 262 aircrafts.",
  "sector": "Transport Services",
  "price": {
   "close": 5675.0,
   "change_pct": 1.7,
-  "mcap_cr": 219395.0,
+  "mcap_cr": 219434.0,
   "pe": null,
   "roce": 5.24,
   "roe": -27.1

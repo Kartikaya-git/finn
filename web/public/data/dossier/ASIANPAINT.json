@@ -1,14 +1,14 @@
 {
  "symbol": "ASIANPAINT",
  "name": "Asian Paints Ltd",
- "generated_at": "2026-12-08T13:53:29+00:00",
+ "generated_at": "2026-12-08T22:10:27+00:00",
  "about": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
  "sector": "Consumer Durables",
  "price": {
   "close": 2599.6,
   "change_pct": 1.8,
-  "mcap_cr": 249119.0,
-  "pe": 50.3,
+  "mcap_cr": 249353.0,
+  "pe": 50.4,
   "roce": 26.3,
   "roe": 21.8
  },

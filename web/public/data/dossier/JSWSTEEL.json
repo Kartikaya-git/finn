@@ -1,13 +1,13 @@
 {
  "symbol": "JSWSTEEL",
  "name": "JSW Steel Ltd",
- "generated_at": "2026-12-08T13:55:08+00:00",
+ "generated_at": "2026-12-08T22:12:05+00:00",
  "about": "JSW Steel is primarily engaged in the business of manufacture and sale of Iron and Steel Products. It is the flagship business of the diversified, US$ 23 billion JSW Group.The Group has interests in energy, infrastructure, cement, paints, sports, and venture capital.",
  "sector": "Ferrous Metals",
  "price": {
   "close": 1353.3,
   "change_pct": 0.5,
-  "mcap_cr": 331189.0,
+  "mcap_cr": 330943.0,
   "pe": 21.1,
   "roce": 11.0,
   "roe": 10.2
