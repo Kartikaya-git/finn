@@ -1,13 +1,13 @@
 {
  "symbol": "BAJAJFINSV",
  "name": "Bajaj Finserv Ltd",
- "generated_at": "2026-12-07T12:33:54+00:00",
+ "generated_at": "2026-12-08T00:16:02+00:00",
  "about": "Bajaj Finserv Ltd. is the holding company for the various financial services businesses under the Bajaj group. It serves millions of customers by providing solutions for asset acquisition through financing, asset protection through general insurance, family and income protection in the form of life and health insurance, and retirement and savings solutions.",
  "sector": "Finance",
  "price": {
   "close": 1799.2,
   "change_pct": 1.3,
-  "mcap_cr": 287854.0,
+  "mcap_cr": 288243.0,
   "pe": 26.7,
   "roce": 10.6,
   "roe": 13.2

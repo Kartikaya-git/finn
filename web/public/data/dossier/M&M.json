@@ -1,13 +1,13 @@
 {
  "symbol": "M&M",
  "name": "Mahindra & Mahindra Ltd",
- "generated_at": "2026-12-07T12:34:28+00:00",
+ "generated_at": "2026-12-08T00:16:36+00:00",
  "about": "Mahindra & Mahindra Ltd is one of the most diversified automobile company in India with presence across 2-wheelers, 3-wheelers, PVs, CVs, tractors & earthmovers.",
  "sector": "Automobiles",
  "price": {
   "close": 3370.0,
   "change_pct": -0.4,
-  "mcap_cr": 419317.0,
+  "mcap_cr": 419069.0,
   "pe": 20.9,
   "roce": 15.1,
   "roe": 20.3

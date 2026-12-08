@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:34:58+00:00",
+ "generated_at": "2026-12-08T00:17:06+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -962,6 +962,17 @@
    ],
    "filings": [
     {
+     "id": "d62dd5f77496",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "HDFC Bank senior management member Rakesh Singh resigns effective February 28, 2027, to pursue other interests.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
+     "ts": "2026-12-07T23:23:06+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
+    {
      "id": "3defeae9265a",
      "symbol": "HDFCBANK",
      "title": "Announcement under Regulation 30 (LODR)-Change in Management",
@@ -993,17 +1004,6 @@
      "category": "management_change",
      "tier": "routine",
      "why": "Reappointment, same person continues"
-    },
-    {
-     "id": "2190ad6f008c",
-     "symbol": "HDFCBANK",
-     "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
-     "summary": "HDFC Bank shareholders approve re-appointment of Lily Vadera as Independent Director via postal ballot with 99.092% votes in favour.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8359e2b1-9d38-4a6a-861f-81104a158350.pdf",
-     "ts": "2026-11-20T20:40:29+05:30",
-     "category": "postal_ballot",
-     "tier": "routine",
-     "why": "Shareholder vote admin"
     }
    ]
   },
@@ -2952,6 +2952,17 @@
    ],
    "filings": [
     {
+     "id": "c116d32939ce",
+     "symbol": "BAJFINANCE",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "summary": "Audio recording of investor/analyst group meet held 7 Dec 2026 hosted on company website.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=086c2408-b938-4127-83d1-5910134af87b.pdf",
+     "ts": "2026-12-07T22:07:37+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
+    {
      "id": "36fa087129f7",
      "symbol": "BAJFINANCE",
      "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
@@ -2994,17 +3005,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "3e0f8154ff59",
-     "symbol": "BAJFINANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-     "summary": "Mathan Babu Kasilingam appointed Group Chief Resilience and Information Security Officer effective 30 November 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=734b7a80-2ba6-4add-9259-fe9c315defd9.pdf",
-     "ts": "2026-11-30T18:08:22+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
     }
    ]
   },
@@ -5489,6 +5489,17 @@
    ],
    "filings": [
     {
+     "id": "2888bc12524e",
+     "symbol": "DMART",
+     "title": "Intimation of Repayment of Commercial Paper (CP)",
+     "summary": "Avenue Supermarts redeems 6,000 commercial papers worth ₹300 crore at maturity on 7 December 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23050ed3-14a3-46b9-b386-accbc47d3595.pdf",
+     "ts": "2026-12-07T18:07:58+05:30",
+     "category": "fund_raise",
+     "tier": "routine",
+     "why": "Debt repaid / proceeds monitoring"
+    },
+    {
      "id": "ec552057cf4b",
      "symbol": "DMART",
      "title": "Store Opening Intimation",
@@ -5531,17 +5542,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "0d35656638d7",
-     "symbol": "DMART",
-     "title": "Intimation of Repayment of Commercial Paper (CP)",
-     "summary": "Avenue Supermarts redeemed Rs. 200 crore commercial paper on 18 November 2026; outstanding amount now nil.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc7f5f54-2f7a-4535-ab5c-57667c5d7268.pdf",
-     "ts": "2026-11-18T17:04:29+05:30",
-     "category": "fund_raise",
-     "tier": "routine",
-     "why": "Debt repaid / proceeds monitoring"
     }
    ]
   },
@@ -7009,6 +7009,28 @@
    ],
    "filings": [
     {
+     "id": "28ed21914309",
+     "symbol": "DIXON",
+     "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+     "summary": "Postal ballot: appoint Aruna Jayanthi independent director; Prithvi Vachani executive director for 5 years, remuneration up to ₹1 crore.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e24f559f-30d0-47d9-8504-b7200192fbf1.pdf",
+     "ts": "2026-12-07T22:28:04+05:30",
+     "category": "postal_ballot",
+     "tier": "routine",
+     "why": "Shareholder vote admin"
+    },
+    {
+     "id": "061610a7cfd2",
+     "symbol": "DIXON",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "summary": "Dixon Technologies to meet Matthews Asia and Balyasny AM on 7 Dec 2026; no UPSI shared.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
+     "ts": "2026-12-07T19:01:16+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
+    {
      "id": "5270248730e8",
      "symbol": "DIXON",
      "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
@@ -7037,28 +7059,6 @@
      "summary": "Dixon schedules analyst/investor meetings on Dec 3-4, 2026, including Chiptronics 2026.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf",
      "ts": "2026-11-29T13:26:35+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "8c286bd909c8",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon held one-on-one investor meeting with BNP Paribas on 26 Nov 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aadf8dbb-e076-4ad2-8073-ac32514666fa.pdf",
-     "ts": "2026-11-27T14:18:10+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "6273a497ea3e",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon held one-on-one investor meetings with Balyasny and Emkay on 25 Nov 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
-     "ts": "2026-11-26T11:22:42+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"

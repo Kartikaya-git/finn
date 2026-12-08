@@ -1,13 +1,13 @@
 {
  "symbol": "BAJFINANCE",
  "name": "Bajaj Finance Ltd",
- "generated_at": "2026-12-07T12:32:42+00:00",
+ "generated_at": "2026-12-08T00:14:50+00:00",
  "about": "Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124)",
  "sector": "Finance",
  "price": {
   "close": 1087.9,
   "change_pct": 2.6,
-  "mcap_cr": 690598.0,
+  "mcap_cr": 690273.0,
   "pe": 31.6,
   "roce": 10.9,
   "roe": 18.2
@@ -315,14 +315,14 @@
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a448b6b0-edb5-4b99-a122-d602950310af.pdf"
   },
   {
+   "kind": "ppt",
+   "label": "Investor presentation · May 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=be6ffd5d-c69b-4fcf-8214-1a6f302c6794.pdf"
+  },
+  {
    "kind": "concall",
    "label": "Concall transcript · Apr 2026",
    "url": "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/bajaj-finance-q4-fy26-earnings-conference-call-transcript?scl=1&fmt=pdf"
-  },
-  {
-   "kind": "ppt",
-   "label": "Investor presentation · Apr 2026",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=be6ffd5d-c69b-4fcf-8214-1a6f302c6794.pdf"
   },
   {
    "kind": "concall",
