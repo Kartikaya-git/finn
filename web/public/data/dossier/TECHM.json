@@ -1,14 +1,14 @@
 {
  "symbol": "TECHM",
  "name": "Tech Mahindra Ltd",
- "generated_at": "2026-12-08T22:12:35+00:00",
+ "generated_at": "2026-12-09T15:54:08+00:00",
  "about": "Tech Mahindra Ltd provides comprehensive range of IT services, including IT enabled service, application development and maintenance, consulting and enterprise business solutions, etc. to a diversified base of corporate customers in a wide range of industries.",
  "sector": "IT - Software",
  "price": {
-  "close": 958.45,
-  "change_pct": -0.5,
-  "mcap_cr": 187982.0,
-  "pe": 32.9,
+  "close": 962.25,
+  "change_pct": 0.4,
+  "mcap_cr": 189142.0,
+  "pe": 33.1,
   "roce": 23.1,
   "roe": 17.5
  },

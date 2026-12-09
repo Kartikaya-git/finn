@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-08T22:12:39+00:00",
+ "generated_at": "2026-12-09T15:54:12+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-07-30",
-     1292.9,
-     13909785
-    ],
     [
      "2026-07-31",
      1307.8,
@@ -455,6 +450,11 @@
      "2026-12-08",
      1327.1,
      24118973
+    ],
+    [
+     "2026-12-09",
+     1324.9,
+     23396775
     ]
    ],
    "filings": [
@@ -509,11 +509,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-07-30",
-     753.95,
-     39512529
-    ],
     [
      "2026-07-31",
      748.15,
@@ -958,9 +953,25 @@
      "2026-12-08",
      870.9,
      33141850
+    ],
+    [
+     "2026-12-09",
+     866.5,
+     23879475
     ]
    ],
    "filings": [
+    {
+     "id": "03c9645ec968",
+     "symbol": "HDFCBANK",
+     "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+     "summary": "Postal ballot seeks approval for Rangan’s ED reappointment, Bhanwala independent director; e-voting Dec 10-Jan 8.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
+     "ts": "2026-12-09T16:00:16+05:30",
+     "category": "postal_ballot",
+     "tier": "routine",
+     "why": "Shareholder vote admin"
+    },
     {
      "id": "d62dd5f77496",
      "symbol": "HDFCBANK",
@@ -993,17 +1004,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "41ef419a7a43",
-     "symbol": "HDFCBANK",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-     "summary": "HDFC Bank reappoints Harsh Kumar Bhanwala as Independent Director for 5 years from Jan 25, 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=74191bfa-12e0-4cc3-9e25-56875f02c1a5.pdf",
-     "ts": "2026-11-25T18:00:23+05:30",
-     "category": "management_change",
-     "tier": "routine",
-     "why": "Reappointment, same person continues"
     }
    ]
   },
@@ -1012,11 +1012,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-30",
-     1155.1,
-     23731492
-    ],
     [
      "2026-07-31",
      1130.1,
@@ -1461,6 +1456,11 @@
      "2026-12-08",
      1228.9,
      22985039
+    ],
+    [
+     "2026-12-09",
+     1252.8,
+     11046582
     ]
    ],
    "filings": [
@@ -1526,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-07-30",
-     285.05,
-     18704559
-    ],
     [
      "2026-07-31",
      281.0,
@@ -1975,6 +1970,11 @@
      "2026-12-08",
      301.8,
      9479175
+    ],
+    [
+     "2026-12-09",
+     300.5,
+     10633760
     ]
    ],
    "filings": [
@@ -1996,11 +1996,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-07-30",
-     3937.7,
-     2247705
-    ],
     [
      "2026-07-31",
      3938.9,
@@ -2445,9 +2440,25 @@
      "2026-12-08",
      4160.0,
      2390978
+    ],
+    [
+     "2026-12-09",
+     4137.5,
+     2126639
     ]
    ],
    "filings": [
+    {
+     "id": "caa4acdf0b21",
+     "symbol": "LT",
+     "title": "Updates With Regard To Scheme Of Arrangement",
+     "summary": "NCLT dispenses shareholder/creditor meetings for L&T's amalgamation with WOS L&T Power Development; appointed date April 1, 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5df4c94a-fc0a-4cdb-be40-5bfa00cfdae7.pdf",
+     "ts": "2026-12-09T18:40:08+05:30",
+     "category": "M&A",
+     "tier": "card",
+     "why": "Acquisition / restructuring"
+    },
     {
      "id": "fbb468e6314c",
      "symbol": "LT",
@@ -2480,17 +2491,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "3180de70eca3",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-     "summary": "L&T wins major EPC order from BIAL for Bengaluru airport Terminal 2 Phase-II expansion.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df685dca-beea-4fa6-b4c8-8925c505b758.pdf",
-     "ts": "2026-12-02T11:21:15+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -2499,11 +2499,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-07-30",
-     1053.5,
-     12968624
-    ],
     [
      "2026-07-31",
      1141.2,
@@ -2948,6 +2943,11 @@
      "2026-12-08",
      1080.5,
      9464880
+    ],
+    [
+     "2026-12-09",
+     1090.9,
+     6912894
     ]
    ],
    "filings": [
@@ -3013,11 +3013,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-30",
-     2746.2,
-     2505205
-    ],
     [
      "2026-07-31",
      2747.3,
@@ -3462,6 +3457,11 @@
      "2026-12-08",
      2599.6,
      1291654
+    ],
+    [
+     "2026-12-09",
+     2575.8,
+     610283
     ]
    ],
    "filings": [
@@ -3516,11 +3516,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-30",
-     4850.0,
-     806191
-    ],
     [
      "2026-07-31",
      4875.2,
@@ -3965,6 +3960,11 @@
      "2026-12-08",
      4828.7,
      2159535
+    ],
+    [
+     "2026-12-09",
+     4765.8,
+     1544940
     ]
    ],
    "filings": [
@@ -4008,11 +4008,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-07-30",
-     2001.1,
-     2344821
-    ],
     [
      "2026-07-31",
      1990.5,
@@ -4457,6 +4452,11 @@
      "2026-12-08",
      1920.0,
      1749192
+    ],
+    [
+     "2026-12-09",
+     1937.1,
+     1505169
     ]
    ],
    "filings": [
@@ -4522,11 +4522,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-07-30",
-     14188.0,
-     656680
-    ],
     [
      "2026-07-31",
      14234.0,
@@ -4971,6 +4966,11 @@
      "2026-12-08",
      13625.0,
      375221
+    ],
+    [
+     "2026-12-09",
+     13500.0,
+     319315
     ]
    ],
    "filings": [
@@ -5025,11 +5025,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-30",
-     3874.0,
-     1074683
-    ],
     [
      "2026-07-31",
      3921.0,
@@ -5474,6 +5469,11 @@
      "2026-12-08",
      3493.0,
      233683
+    ],
+    [
+     "2026-12-09",
+     3585.0,
+     915122
     ]
    ],
    "filings": [
@@ -5520,17 +5520,6 @@
      "category": "credit_rating",
      "tier": "routine",
      "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "5334473dd7f7",
-     "symbol": "DMART",
-     "title": "Store Opening Intimation",
-     "summary": "Opened new store at Sivakasi, Virudhunagar (Tamil Nadu); total stores now 521.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f04b3515-fce0-4285-88f1-22b7729a7b86.pdf",
-     "ts": "2026-11-21T18:27:57+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5539,11 +5528,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-30",
-     310.65,
-     34652870
-    ],
     [
      "2026-07-31",
      302.45,
@@ -5988,6 +5972,11 @@
      "2026-12-08",
      379.4,
      14359622
+    ],
+    [
+     "2026-12-09",
+     402.35,
+     78674524
     ]
    ],
    "filings": [
@@ -6042,11 +6031,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-07-30",
-     8896.0,
-     380795
-    ],
     [
      "2026-07-31",
      9106.5,
@@ -6491,6 +6475,11 @@
      "2026-12-08",
      7648.0,
      629485
+    ],
+    [
+     "2026-12-09",
+     7539.5,
+     289594
     ]
    ],
    "filings": [
@@ -6556,11 +6545,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-07-30",
-     14338.0,
-     450531
-    ],
     [
      "2026-07-31",
      14049.0,
@@ -7005,9 +6989,25 @@
      "2026-12-08",
      13666.0,
      444280
+    ],
+    [
+     "2026-12-09",
+     12895.0,
+     852486
     ]
    ],
    "filings": [
+    {
+     "id": "1e05540cfafd",
+     "symbol": "DIXON",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "summary": "Dixon met C-Worldwide Asset Management on 8 Dec 2026; no unpublished price-sensitive information shared.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff815bc0-0a20-498c-9c50-1388824b94f1.pdf",
+     "ts": "2026-12-09T11:38:32+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "88cfd7b6c954",
      "symbol": "DIXON",
@@ -7051,17 +7051,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "a6a2e3d65ffa",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon held one-on-one investor meetings with Northcape Capital and Ambit Capital on Dec 1, 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf",
-     "ts": "2026-12-01T18:19:33+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7070,11 +7059,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-07-30",
-     589.75,
-     16382009
-    ],
     [
      "2026-07-31",
      598.4,
@@ -7519,6 +7503,11 @@
      "2026-12-08",
      555.75,
      3288105
+    ],
+    [
+     "2026-12-09",
+     588.0,
+     10507300
     ]
    ],
    "filings": [
@@ -7584,11 +7573,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-07-30",
-     493.15,
-     547854
-    ],
     [
      "2026-07-31",
      489.8,
@@ -8033,6 +8017,11 @@
      "2026-12-08",
      446.15,
      746669
+    ],
+    [
+     "2026-12-09",
+     442.7,
+     684056
     ]
    ],
    "filings": [
@@ -8126,11 +8115,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-07-30",
-     2999.2,
-     852301
-    ],
     [
      "2026-07-31",
      3005.9,
@@ -8575,6 +8559,11 @@
      "2026-12-08",
      3302.0,
      732670
+    ],
+    [
+     "2026-12-09",
+     3295.0,
+     547712
     ]
    ],
    "filings": [
@@ -8640,11 +8629,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-07-30",
-     1643.9,
-     143718
-    ],
     [
      "2026-07-31",
      1662.2,
@@ -9089,6 +9073,11 @@
      "2026-12-08",
      1627.7,
      234967
+    ],
+    [
+     "2026-12-09",
+     1635.6,
+     183446
     ]
    ],
    "filings": [
@@ -9143,11 +9132,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-07-30",
-     1336.4,
-     813461
-    ],
     [
      "2026-07-31",
      1333.0,
@@ -9592,6 +9576,11 @@
      "2026-12-08",
      1406.2,
      1072735
+    ],
+    [
+     "2026-12-09",
+     1433.0,
+     3332317
     ]
    ],
    "filings": [
@@ -9616,39 +9605,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "aef3adfd503a",
-     "symbol": "CDSL",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "summary": "CDSL schedules analyst/investor conference call with J.P. Morgan on November 19, 2026, 12:00-1:00 PM.",
-     "url": "https://nsearchives.nseindia.com/corporate/CDSL_09112026180719_ConCallInvite_Nov19_2026_sd.pdf",
-     "ts": "2026-11-09T18:08:06+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "d4d0076defdc",
-     "symbol": "CDSL",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "summary": "CDSL schedules Avendus Spark INDX annual investor conference on November 18, 2026, in Mumbai.",
-     "url": "https://nsearchives.nseindia.com/corporate/CDSL_09112026180456_ConCallInvite_Nov18_2026_Sd.pdf",
-     "ts": "2026-11-09T18:05:26+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "d2356daba17a",
-     "symbol": "CDSL",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "summary": "CDSL schedules a London non-deal roadshow group meeting on November 13, 2026.",
-     "url": "https://nsearchives.nseindia.com/corporate/CDSL_09112026175741_ConCallInvite_Nov13_2026_sd.pdf",
-     "ts": "2026-11-09T18:00:34+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -9657,11 +9613,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-07-30",
-     4581.4,
-     622361
-    ],
     [
      "2026-07-31",
      4646.5,
@@ -10106,9 +10057,25 @@
      "2026-12-08",
      5505.0,
      1041931
+    ],
+    [
+     "2026-12-09",
+     5438.0,
+     624859
     ]
    ],
    "filings": [
+    {
+     "id": "99e84b85ea4f",
+     "symbol": "HAL",
+     "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+     "summary": "MoD signs ₹650 crore contract with HAL for EO/IR systems on 32 ICG Dornier aircraft.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3643dd5a-443f-411f-b70b-f6b52f2cc72d.pdf",
+     "ts": "2026-12-09T15:40:52+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Order win, small vs revenue"
+    },
     {
      "id": "1d98aa9e40c7",
      "symbol": "HAL",

@@ -1,14 +1,14 @@
 {
  "symbol": "DEEPAKNTR",
  "name": "Deepak Nitrite Ltd",
- "generated_at": "2026-12-08T22:11:11+00:00",
+ "generated_at": "2026-12-09T15:52:44+00:00",
  "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics",
  "sector": "Chemicals & Petrochemicals",
  "price": {
-  "close": 1627.7,
-  "change_pct": 0.9,
-  "mcap_cr": 22201.0,
-  "pe": 20.7,
+  "close": 1635.6,
+  "change_pct": 0.5,
+  "mcap_cr": 22298.0,
+  "pe": 20.8,
   "roce": 11.4,
   "roe": 9.82
  },

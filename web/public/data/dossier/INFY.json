@@ -1,14 +1,14 @@
 {
  "symbol": "INFY",
  "name": "Infosys Ltd",
- "generated_at": "2026-12-08T22:10:11+00:00",
+ "generated_at": "2026-12-09T15:51:44+00:00",
  "about": "Infosys Ltd provides consulting, technology, outsourcing and next-generation digital services to enable clients to execute strategies for their digital transformation. It is the 2nd largest Information Technology company in India behind TCS.",
  "sector": "IT - Software",
  "price": {
-  "close": 1228.9,
-  "change_pct": 0.6,
-  "mcap_cr": 498758.0,
-  "pe": 15.8,
+  "close": 1252.8,
+  "change_pct": 1.9,
+  "mcap_cr": 508004.0,
+  "pe": 16.1,
   "roce": 40.0,
   "roe": 31.9
  },
@@ -120,7 +120,7 @@
    "cfo": 8353.0,
    "capex": 2247.0,
    "fcf": 6106.0,
-   "debt": 0.0,
+   "debt": -0.0,
    "equity": 50736.0
   },
   {
@@ -132,7 +132,7 @@
    "cfo": 10028.0,
    "capex": 2723.0,
    "fcf": 7305.0,
-   "debt": 0.0,
+   "debt": -0.0,
    "equity": 61744.0
   },
   {
@@ -144,7 +144,7 @@
    "cfo": 11531.0,
    "capex": 2760.0,
    "fcf": 8771.0,
-   "debt": 0.0,
+   "debt": -0.0,
    "equity": 68982.0
   },
   {
@@ -156,7 +156,7 @@
    "cfo": 13218.0,
    "capex": 1998.0,
    "fcf": 11220.0,
-   "debt": 0.0,
+   "debt": -0.0,
    "equity": 64923.0
   },
   {
@@ -168,7 +168,7 @@
    "cfo": 14841.0,
    "capex": 2445.0,
    "fcf": 12396.0,
-   "debt": 0.0,
+   "debt": -0.0,
    "equity": 64948.0
   },
   {
