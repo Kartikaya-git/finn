@@ -1,13 +1,13 @@
 {
  "symbol": "AXISBANK",
  "name": "Axis Bank Ltd",
- "generated_at": "2026-12-10T01:15:04+00:00",
+ "generated_at": "2026-12-10T17:37:35+00:00",
  "about": "Incorporated in December 1993, Axis Bank Limited is a private sector bank.It has the third-largest network of branches among private sector banks and an international presence through branches in DIFC (Dubai) and Singapore along with representative offices in Abu Dhabi, Sharjah, Dhaka and Dubai and an offshore banking unit in GIFT City.",
  "sector": "Banks",
  "price": {
-  "close": 1418.3,
-  "change_pct": -0.6,
-  "mcap_cr": 441886.0,
+  "close": 1424.0,
+  "change_pct": 0.4,
+  "mcap_cr": 443661.0,
   "pe": 14.8,
   "roce": 6.24,
   "roe": 13.1

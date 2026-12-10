@@ -1,14 +1,14 @@
 {
  "symbol": "GRASIM",
  "name": "Grasim Industries Ltd",
- "generated_at": "2026-12-10T01:15:22+00:00",
+ "generated_at": "2026-12-10T17:37:53+00:00",
  "about": "Grasim Industries Limited is the flagship company of the Aditya Birla group, it ranks amongst India's largest private sector companies. On standalone basis, GIL’s core businesses comprise of viscose Staple fibre (VSF), caustic soda, speciality chemicals, rayon-grade wood pulp (RGWP) with plants at multiple locations. It also has certain other businesses such as fertiliser, textile, etc.",
  "sector": "Cement & Cement Products",
  "price": {
-  "close": 3139.2,
-  "change_pct": 0.6,
-  "mcap_cr": 213635.0,
-  "pe": 40.7,
+  "close": 3171.1,
+  "change_pct": 1.0,
+  "mcap_cr": 215805.0,
+  "pe": 41.1,
   "roce": 8.01,
   "roe": 4.98
  },

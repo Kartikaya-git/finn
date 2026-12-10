@@ -1,14 +1,14 @@
 {
  "symbol": "HINDUNILVR",
  "name": "Hindustan Unilever Ltd",
- "generated_at": "2026-12-10T01:15:30+00:00",
+ "generated_at": "2026-12-10T17:38:02+00:00",
  "about": "Hindustan Unilever is in the FMCG business comprising primarily of Home Care, Beauty & Personal Care and Foods & Refreshment segments. The Company has manufacturing facilities across the country and sells primarily in India.",
  "sector": "Diversified FMCG",
  "price": {
-  "close": 2233.6,
-  "change_pct": -0.9,
-  "mcap_cr": 524805.0,
-  "pe": 46.9,
+  "close": 2220.0,
+  "change_pct": -0.6,
+  "mcap_cr": 521609.0,
+  "pe": 46.6,
   "roce": 28.4,
   "roe": 31.0
  },
