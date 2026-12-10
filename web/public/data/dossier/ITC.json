@@ -1,13 +1,13 @@
 {
  "symbol": "ITC",
  "name": "ITC Ltd",
- "generated_at": "2026-12-09T15:51:48+00:00",
+ "generated_at": "2026-12-10T01:13:48+00:00",
  "about": "Established in 1910, ITC is the largest cigarette manufacturer and seller in the country. ITC operates in four business segments at present — FMCG Cigarettes, FMCG Others, Paperboards, Paper and Packaging, and Agri Business.",
  "sector": "Diversified FMCG",
  "price": {
   "close": 300.5,
   "change_pct": -0.4,
-  "mcap_cr": 376670.0,
+  "mcap_cr": 376608.0,
   "pe": 20.0,
   "roce": 38.9,
   "roe": 29.3
