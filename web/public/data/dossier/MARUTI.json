@@ -1,14 +1,14 @@
 {
  "symbol": "MARUTI",
  "name": "Maruti Suzuki India Ltd",
- "generated_at": "2026-12-11T04:01:12+00:00",
+ "generated_at": "2026-12-11T18:56:59+00:00",
  "about": "The Company was established in 1981. A joint venture agreement was signed between the Government of India and Suzuki Motor Corporation (SMC), Japan in 1982. The Company became a subsidiary of SMC in 2002.It is the market leader in passenger vehicle segment in India. In terms of production volume and sales, the Company is now SMC’s largest subsidiary. SMC currently holds 56.28% of its equity stake. The principal activities of the Company are manufacturing, purchase and sale of motor vehicles, components and spare parts.",
  "sector": "Automobiles",
  "price": {
-  "close": 13590.0,
-  "change_pct": -0.5,
-  "mcap_cr": 427163.0,
-  "pe": 31.8,
+  "close": 13750.0,
+  "change_pct": 0.7,
+  "mcap_cr": 432304.0,
+  "pe": 32.1,
   "roce": 18.9,
   "roe": 14.3
  },

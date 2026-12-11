@@ -1,14 +1,14 @@
 {
  "symbol": "WIPRO",
  "name": "Wipro Ltd",
- "generated_at": "2026-12-11T04:03:12+00:00",
+ "generated_at": "2026-12-11T18:58:59+00:00",
  "about": "Wipro Ltd is a global Information technology, consulting and business process services (BPS) company.",
  "sector": "IT - Software",
  "price": {
-  "close": 198.0,
-  "change_pct": -1.0,
-  "mcap_cr": 194410.0,
-  "pe": 14.8,
+  "close": 197.74,
+  "change_pct": -1.1,
+  "mcap_cr": 195886.0,
+  "pe": 14.9,
   "roce": 17.8,
   "roe": 15.5
  },

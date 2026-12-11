@@ -1,14 +1,14 @@
 {
  "symbol": "DIXON",
  "name": "Dixon Technologies (India) Ltd",
- "generated_at": "2026-12-11T04:01:27+00:00",
+ "generated_at": "2026-12-11T18:57:15+00:00",
  "about": "Dixon Technologies (India) Limited, incorporated in 1993 , is a Electronic Manufacturing Services (EMS) company with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras (CCTVs), and mobile phones. It also undertakes reverse logistics operations. Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered a JV with Imagine Marketing Private Limited for designing and manufacturing wireless audio solutions in India.",
  "sector": "Consumer Durables",
  "price": {
-  "close": 12525.35,
-  "change_pct": -0.3,
-  "mcap_cr": 75286.0,
-  "pe": 48.6,
+  "close": 12421.0,
+  "change_pct": -1.0,
+  "mcap_cr": 76027.0,
+  "pe": 49.0,
   "roce": 29.2,
   "roe": 25.2
  },
