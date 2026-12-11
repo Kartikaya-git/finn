@@ -1,14 +1,14 @@
 {
  "symbol": "TRENT",
  "name": "Trent Ltd",
- "generated_at": "2026-12-10T17:37:11+00:00",
+ "generated_at": "2026-12-11T04:01:40+00:00",
  "about": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts.",
  "sector": "Retailing",
  "price": {
-  "close": 3245.7,
-  "change_pct": -1.5,
-  "mcap_cr": 173071.0,
-  "pe": 90.4,
+  "close": 3231.3,
+  "change_pct": -0.4,
+  "mcap_cr": 172101.0,
+  "pe": 89.8,
   "roce": 28.3,
   "roe": 27.7
  },
@@ -298,6 +298,11 @@
  "sources": [
   {
    "kind": "ppt",
+   "label": "Investor presentation · Oct 2026",
+   "url": "https://docs.trent-tata.com/Investor_Presentation_Q2_FY27.pdf"
+  },
+  {
+   "kind": "ppt",
    "label": "Investor presentation · Aug 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffb34801-a67e-4184-897a-06bf9e8bec64.pdf"
   },
@@ -330,11 +335,6 @@
    "kind": "ppt",
    "label": "Investor presentation · Apr 2025",
    "url": "https://docs.trent-tata.com/Trent_Limited_Q4FY25_Investor_Deck_V3.pdf"
-  },
-  {
-   "kind": "ppt",
-   "label": "Investor presentation · Feb 2025",
-   "url": "https://docs.trent-tata.com/Investor_presentation_Q3_FY_2025.pdf"
   },
   {
    "kind": "annual_report",

@@ -1,14 +1,14 @@
 {
  "symbol": "INFY",
  "name": "Infosys Ltd",
- "generated_at": "2026-12-10T17:36:15+00:00",
+ "generated_at": "2026-12-11T04:00:43+00:00",
  "about": "Infosys Ltd provides consulting, technology, outsourcing and next-generation digital services to enable clients to execute strategies for their digital transformation. It is the 2nd largest Information Technology company in India behind TCS.",
  "sector": "IT - Software",
  "price": {
-  "close": 1228.0,
-  "change_pct": -2.0,
-  "mcap_cr": 498393.0,
-  "pe": 15.8,
+  "close": 1215.0,
+  "change_pct": -1.1,
+  "mcap_cr": 488571.0,
+  "pe": 15.4,
   "roce": 40.0,
   "roe": 31.9
  },
