@@ -1,14 +1,14 @@
 {
  "symbol": "DRREDDY",
  "name": "Dr Reddys Laboratories Ltd",
- "generated_at": "2026-12-12T03:55:12+00:00",
+ "generated_at": "2026-12-14T18:22:21+00:00",
  "about": "Dr. Reddy's Laboratories Ltd is a leading India-based pharmaceutical company which offers a portfolio of products and services, including Active Pharmaceutical Ingredients (APIs), Custom Pharmaceutical services (CPS), generics, biosimilars and differentiated formulations.",
  "sector": "Pharmaceuticals & Biotechnology",
  "price": {
-  "close": 1367.8,
-  "change_pct": -3.5,
-  "mcap_cr": 114252.0,
-  "pe": 40.8,
+  "close": 1372.6,
+  "change_pct": 0.4,
+  "mcap_cr": 114653.0,
+  "pe": 41.0,
   "roce": 13.0,
   "roe": 11.2
  },
