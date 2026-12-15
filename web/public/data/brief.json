@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-14T18:23:15+00:00",
+ "generated_at": "2026-12-15T08:11:38+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-05",
-     1280.0,
-     25861424
-    ],
     [
      "2026-08-06",
      1325.0,
@@ -455,6 +450,11 @@
      "2026-12-14",
      1283.7,
      8721066
+    ],
+    [
+     "2026-12-15",
+     1276.9,
+     6337126
     ]
    ],
    "filings": [
@@ -509,11 +509,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-05",
-     735.0,
-     61698433
-    ],
     [
      "2026-08-06",
      734.3,
@@ -958,6 +953,11 @@
      "2026-12-14",
      875.0,
      15170853
+    ],
+    [
+     "2026-12-15",
+     880.6,
+     18243635
     ]
    ],
    "filings": [
@@ -1023,11 +1023,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-05",
-     1174.0,
-     10320066
-    ],
     [
      "2026-08-06",
      1165.0,
@@ -1472,6 +1467,11 @@
      "2026-12-14",
      1189.2,
      13845899
+    ],
+    [
+     "2026-12-15",
+     1182.5,
+     5067715
     ]
    ],
    "filings": [
@@ -1526,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-05",
-     286.95,
-     12501423
-    ],
     [
      "2026-08-06",
      285.9,
@@ -1975,6 +1970,11 @@
      "2026-12-14",
      300.6,
      11425729
+    ],
+    [
+     "2026-12-15",
+     299.1,
+     8951883
     ]
    ],
    "filings": [
@@ -1996,11 +1996,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-05",
-     4057.0,
-     2068268
-    ],
     [
      "2026-08-06",
      4061.8,
@@ -2445,6 +2440,11 @@
      "2026-12-14",
      4175.5,
      1046713
+    ],
+    [
+     "2026-12-15",
+     4251.5,
+     1952360
     ]
    ],
    "filings": [
@@ -2510,11 +2510,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-05",
-     1158.8,
-     5447500
-    ],
     [
      "2026-08-06",
      1144.8,
@@ -2959,6 +2954,11 @@
      "2026-12-14",
      1103.5,
      6674643
+    ],
+    [
+     "2026-12-15",
+     1094.1,
+     1783356
     ]
    ],
    "filings": [
@@ -3024,11 +3024,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-05",
-     2760.0,
-     718650
-    ],
     [
      "2026-08-06",
      2755.0,
@@ -3473,6 +3468,11 @@
      "2026-12-14",
      2628.7,
      909194
+    ],
+    [
+     "2026-12-15",
+     2618.7,
+     223109
     ]
    ],
    "filings": [
@@ -3516,11 +3516,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-05",
-     4912.4,
-     559969
-    ],
     [
      "2026-08-06",
      4998.0,
@@ -3965,9 +3960,25 @@
      "2026-12-14",
      4769.2,
      777746
+    ],
+    [
+     "2026-12-15",
+     4791.5,
+     526065
     ]
    ],
    "filings": [
+    {
+     "id": "eaf40299a44c",
+     "symbol": "TITAN",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "Titan schedules one-on-one virtual investor meeting with Chikara Investments LLP on 22 Dec 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3673e1e7-d81b-4861-b5be-68a8d2177eb1.pdf",
+     "ts": "2026-12-15T12:38:43+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "cb8265edab74",
      "symbol": "TITAN",
@@ -3989,17 +4000,6 @@
      "category": "fund_raise",
      "tier": "routine",
      "why": "Debt repaid / proceeds monitoring"
-    },
-    {
-     "id": "9da0dd61be95",
-     "symbol": "TITAN",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "Titan to meet Hudson Bay Capital Management on 10-Dec-26 for one-on-one investor meeting.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe4f4db3-0c2d-4191-b48f-8a824c6d4230.pdf",
-     "ts": "2026-12-07T17:39:49+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -4008,11 +4008,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-05",
-     1940.0,
-     2721717
-    ],
     [
      "2026-08-06",
      1951.0,
@@ -4457,6 +4452,11 @@
      "2026-12-14",
      1991.0,
      5542053
+    ],
+    [
+     "2026-12-15",
+     2009.4,
+     2537455
     ]
    ],
    "filings": [
@@ -4522,11 +4522,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-05",
-     14190.0,
-     332498
-    ],
     [
      "2026-08-06",
      14080.0,
@@ -4971,6 +4966,11 @@
      "2026-12-14",
      13655.0,
      305072
+    ],
+    [
+     "2026-12-15",
+     13802.0,
+     227172
     ]
    ],
    "filings": [
@@ -5036,11 +5036,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-05",
-     3946.0,
-     358652
-    ],
     [
      "2026-08-06",
      3931.2,
@@ -5485,6 +5480,11 @@
      "2026-12-14",
      3519.8,
      382010
+    ],
+    [
+     "2026-12-15",
+     3507.1,
+     277312
     ]
    ],
    "filings": [
@@ -5528,11 +5528,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-05",
-     310.35,
-     12913185
-    ],
     [
      "2026-08-06",
      316.25,
@@ -5977,6 +5972,11 @@
      "2026-12-14",
      405.3,
      26000949
+    ],
+    [
+     "2026-12-15",
+     408.85,
+     8092832
     ]
    ],
    "filings": [
@@ -6042,11 +6042,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-05",
-     9200.0,
-     217969
-    ],
     [
      "2026-08-06",
      9315.0,
@@ -6491,6 +6486,11 @@
      "2026-12-14",
      7425.0,
      272220
+    ],
+    [
+     "2026-12-15",
+     7504.0,
+     200925
     ]
    ],
    "filings": [
@@ -6556,11 +6556,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-05",
-     14310.0,
-     474480
-    ],
     [
      "2026-08-06",
      14200.0,
@@ -7005,6 +7000,11 @@
      "2026-12-14",
      12570.0,
      269229
+    ],
+    [
+     "2026-12-15",
+     12663.0,
+     225297
     ]
    ],
    "filings": [
@@ -7070,11 +7070,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-05",
-     623.0,
-     2141720
-    ],
     [
      "2026-08-06",
      623.0,
@@ -7519,6 +7514,11 @@
      "2026-12-14",
      543.2,
      1721667
+    ],
+    [
+     "2026-12-15",
+     549.5,
+     1037322
     ]
    ],
    "filings": [
@@ -7584,11 +7584,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-05",
-     510.25,
-     737405
-    ],
     [
      "2026-08-06",
      520.45,
@@ -8033,9 +8028,36 @@
      "2026-12-14",
      438.9,
      541302
+    ],
+    [
+     "2026-12-15",
+     438.5,
+     379230
     ]
    ],
    "filings": [
+    {
+     "id": "ebe5994af526",
+     "symbol": "IRCTC",
+     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+     "summary": "Please find attached herewith newspaper publication regarding Transfer of Unpaid Dividend/Equity Shares of the Company to IEPF.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81808a0-9d3e-40b0-8cc2-57c46c0d37bb.pdf",
+     "ts": "2026-12-15T13:24:02+05:30",
+     "category": "dividend",
+     "tier": "routine",
+     "why": "Dividend / record date admin"
+    },
+    {
+     "id": "42ff80817dc1",
+     "symbol": "IRCTC",
+     "title": "Disclosure Of ESG Rating By SES ESG Research Private Limited.",
+     "summary": "SES ESG assigns IRCTC independent ESG rating of 64.2, received Dec 14, 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e5fc3f4a-4e35-4a6b-a3bc-60f09e055baa.pdf",
+     "ts": "2026-12-15T13:09:40+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "001378aea569",
      "symbol": "IRCTC",
@@ -8065,11 +8087,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-05",
-     3129.0,
-     829193
-    ],
     [
      "2026-08-06",
      3107.1,
@@ -8514,9 +8531,25 @@
      "2026-12-14",
      3164.0,
      647471
+    ],
+    [
+     "2026-12-15",
+     3175.9,
+     436168
     ]
    ],
    "filings": [
+    {
+     "id": "ef8d7e645294",
+     "symbol": "TRENT",
+     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+     "summary": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e6944f03-e5e6-498a-b098-1212ed290ba9.pdf",
+     "ts": "2026-12-15T10:43:23+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "c6c3a41acae2",
      "symbol": "TRENT",
@@ -8560,17 +8593,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "466948a36f4a",
-     "symbol": "TRENT",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "Trent to hold one-to-one meeting with SBI Mutual Fund on 3 December 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f08bb53a-9d0a-45fd-8b22-4229350d4720.pdf",
-     "ts": "2026-11-26T14:50:46+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -8579,11 +8601,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-05",
-     1736.7,
-     4015851
-    ],
     [
      "2026-08-06",
      1750.4,
@@ -9028,6 +9045,11 @@
      "2026-12-14",
      1604.0,
      113104
+    ],
+    [
+     "2026-12-15",
+     1619.9,
+     73917
     ]
    ],
    "filings": [
@@ -9082,11 +9104,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-05",
-     1326.5,
-     1063938
-    ],
     [
      "2026-08-06",
      1331.0,
@@ -9531,9 +9548,25 @@
      "2026-12-14",
      1426.9,
      2324626
+    ],
+    [
+     "2026-12-15",
+     1420.5,
+     945935
     ]
    ],
    "filings": [
+    {
+     "id": "54607ec5c6e1",
+     "symbol": "CDSL",
+     "title": "Updates",
+     "summary": "CDSL denies report that MD & CEO Nehal Vora applied for BSE MD & CEO post.",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf",
+     "ts": "2026-12-15T11:40:10+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "0418e7cd1e8c",
      "symbol": "CDSL",
@@ -9563,11 +9596,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-05",
-     4645.0,
-     716650
-    ],
     [
      "2026-08-06",
      4920.0,
@@ -10012,6 +10040,11 @@
      "2026-12-14",
      5490.5,
      456940
+    ],
+    [
+     "2026-12-15",
+     5463.5,
+     562155
     ]
    ],
    "filings": [

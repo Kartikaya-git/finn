@@ -1,14 +1,14 @@
 {
  "symbol": "ETERNAL",
  "name": "Eternal Ltd",
- "generated_at": "2026-12-14T18:21:23+00:00",
+ "generated_at": "2026-12-15T08:09:46+00:00",
  "about": "Incorporated in 2010, Eternal Limited (previously Zomato Limited) is one of the leading online Food Service platforms in terms of the value of food sold. Its offerings include food delivery, dining-out services, Loyalty programs, and others.",
  "sector": "Retailing",
  "price": {
-  "close": 405.3,
-  "change_pct": -0.7,
-  "mcap_cr": 391129.0,
-  "pe": 793.0,
+  "close": 408.85,
+  "change_pct": 0.9,
+  "mcap_cr": 394410.0,
+  "pe": 800.0,
   "roce": 2.48,
   "roe": 0.94
  },

@@ -1,14 +1,14 @@
 {
  "symbol": "TRENT",
  "name": "Trent Ltd",
- "generated_at": "2026-12-14T18:21:43+00:00",
+ "generated_at": "2026-12-15T08:10:06+00:00",
  "about": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts.",
  "sector": "Retailing",
  "price": {
-  "close": 3164.0,
-  "change_pct": -1.9,
-  "mcap_cr": 168715.0,
-  "pe": 88.1,
+  "close": 3175.9,
+  "change_pct": 0.4,
+  "mcap_cr": 169997.0,
+  "pe": 88.8,
   "roce": 28.3,
   "roe": 27.7
  },

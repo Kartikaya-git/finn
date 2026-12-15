@@ -1,14 +1,14 @@
 {
  "symbol": "TCS",
  "name": "Tata Consultancy Services Ltd",
- "generated_at": "2026-12-14T18:23:10+00:00",
+ "generated_at": "2026-12-15T08:11:32+00:00",
  "about": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions.",
  "sector": "IT - Software",
  "price": {
-  "close": 2614.5,
-  "change_pct": -1.2,
-  "mcap_cr": 945949.0,
-  "pe": 17.3,
+  "close": 2664.5,
+  "change_pct": 1.9,
+  "mcap_cr": 961923.0,
+  "pe": 17.7,
   "roce": 63.0,
   "roe": 51.8
  },
