@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:11:38+00:00",
+ "generated_at": "2026-12-15T22:33:56+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-15",
-     1276.9,
-     6337126
+     1271.0,
+     16131194
     ]
    ],
    "filings": [
@@ -956,11 +956,22 @@
     ],
     [
      "2026-12-15",
-     880.6,
-     18243635
+     874.2,
+     33296936
     ]
    ],
    "filings": [
+    {
+     "id": "3a0046f1df53",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+     "summary": "HDFC Bank appoints Bharat Anand, Anshula Kant, Shanti Lal Jain as independent directors for four years.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd719304-3f1f-455b-9976-63202256a92b.pdf",
+     "ts": "2026-12-15T17:43:35+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "195b3d4341dd",
      "symbol": "HDFCBANK",
@@ -1004,17 +1015,6 @@
      "category": "postal_ballot",
      "tier": "routine",
      "why": "Shareholder vote admin"
-    },
-    {
-     "id": "d62dd5f77496",
-     "symbol": "HDFCBANK",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-     "summary": "HDFC Bank senior management member Rakesh Singh resigns effective February 28, 2027, to pursue other interests.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
-     "ts": "2026-12-07T23:23:06+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
     }
    ]
   },
@@ -1470,11 +1470,33 @@
     ],
     [
      "2026-12-15",
-     1182.5,
-     5067715
+     1164.1,
+     8944058
     ]
    ],
    "filings": [
+    {
+     "id": "4d46feaaaeac",
+     "symbol": "INFY",
+     "title": "Board Meeting Intimation for Notice Of Board Meeting",
+     "summary": "Board meeting Jan 12-13, 2027 to approve Q3/9M FY27 results; trading window closed Dec 16-Jan 18.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e96e64cc-0af3-4598-9fef-ebc9670ac93c.pdf",
+     "ts": "2026-12-15T15:14:59+05:30",
+     "category": "results",
+     "tier": "routine",
+     "why": "Results meeting notice"
+    },
+    {
+     "id": "7212a0b9a049",
+     "symbol": "INFY",
+     "title": "Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm",
+     "summary": "Infosys named Leader in Forrester Wave Infrastructure Outsourcing Services, Q3 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dc81fdb-2ea6-4219-b001-cce710132936.pdf",
+     "ts": "2026-12-15T15:02:01+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "90f33dbaaba2",
      "symbol": "INFY",
@@ -1493,28 +1515,6 @@
      "summary": "Infosys IR Ganesh Ramasubramanian to attend Guggenheim Investor Trip group meeting in Bengaluru on Dec 7, 2026.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e3dbae2b-9f68-4299-8ff2-89926332ebc3.pdf",
      "ts": "2026-12-01T20:38:13+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "dd2c82233b9e",
-     "symbol": "INFY",
-     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-     "summary": "Infosys allots 2,83,474 ₹5 equity shares under employee RSU plans, effective November 30, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=26cb672f-1efe-4641-bda0-b71525d6ef1e.pdf",
-     "ts": "2026-12-01T07:59:45+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "93d28cd5fed2",
-     "symbol": "INFY",
-     "title": "Investor Conference",
-     "summary": "Infosys to hold investor NDRs Dec 3-10, 2026 in San Francisco, Boston, New York, Connecticut.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6b51a77-e738-41f9-b13f-f4918c12c46f.pdf",
-     "ts": "2026-11-26T22:16:13+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -1974,7 +1974,7 @@
     [
      "2026-12-15",
      299.1,
-     8951883
+     12847941
     ]
    ],
    "filings": [
@@ -2443,11 +2443,22 @@
     ],
     [
      "2026-12-15",
-     4251.5,
-     1952360
+     4261.0,
+     3411328
     ]
    ],
    "filings": [
+    {
+     "id": "064bd4c1b422",
+     "symbol": "LT",
+     "title": "Announcement under Regulation 30 (LODR)-Diversification / Disinvestment",
+     "summary": "L&T completes sale of entire L&T Metro Rail (Hyderabad) stake to HMRL on Dec 15, 2026; unit ceases subsidiary.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
+     "ts": "2026-12-15T21:35:43+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "bc4943aa68a5",
      "symbol": "LT",
@@ -2491,17 +2502,6 @@
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "5f3d5eaf4b7e",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-     "summary": "L&T wins two significant residential orders in Mumbai region, each ₹1,000–2,500 Cr, on Dec 8.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
-     "ts": "2026-12-08T09:45:32+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Order win, size not stated"
     }
    ]
   },
@@ -2957,8 +2957,8 @@
     ],
     [
      "2026-12-15",
-     1094.1,
-     1783356
+     1094.7,
+     4083932
     ]
    ],
    "filings": [
@@ -3471,11 +3471,22 @@
     ],
     [
      "2026-12-15",
-     2618.7,
-     223109
+     2611.2,
+     533298
     ]
    ],
    "filings": [
+    {
+     "id": "b054e55aabd2",
+     "symbol": "ASIANPAINT",
+     "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+     "summary": "Promoter Geetanjali pledges 37.5 lakh Asian Paints shares to Aditya Birla (12.5 lakh) and Bajaj Finance (25 lakh).",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf",
+     "ts": "2026-12-15T14:14:21+05:30",
+     "category": "pledging",
+     "tier": "card",
+     "why": "Promoter pledge created / increased"
+    },
     {
      "id": "4c7b491cc017",
      "symbol": "ASIANPAINT",
@@ -3497,17 +3508,6 @@
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "3dc4b2579f3f",
-     "symbol": "ASIANPAINT",
-     "title": "Cancellation Of Institutional Investor Meeting",
-     "summary": "Asian Paints cancels 27 Nov 2026 one-on-one meeting with Capital International due unforeseen exigencies.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0a1640da-29a5-4bac-b022-ae8eed61042c.pdf",
-     "ts": "2026-11-27T13:12:13+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -3963,8 +3963,8 @@
     ],
     [
      "2026-12-15",
-     4791.5,
-     526065
+     4784.5,
+     884328
     ]
    ],
    "filings": [
@@ -4455,11 +4455,22 @@
     ],
     [
      "2026-12-15",
-     2009.4,
-     2537455
+     2042.6,
+     4620313
     ]
    ],
    "filings": [
+    {
+     "id": "353bb5db2225",
+     "symbol": "SUNPHARMA",
+     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+     "summary": "S&P assigns BBB+/Stable long-term issuer ratings to Sun Pharma and Sun Pharma GTC post-Organon acquisition.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aa2dd6c-5158-4793-8af2-e91c530d03c2.pdf",
+     "ts": "2026-12-15T17:54:55+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "960278ab3188",
      "symbol": "SUNPHARMA",
@@ -4503,17 +4514,6 @@
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
-    },
-    {
-     "id": "0951770ed8ed",
-     "symbol": "SUNPHARMA",
-     "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-     "summary": "Investor presentation: FY26 sales ₹582.2 bn, EBITDA margin 30.3%, innovative medicines 22% of sales.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
-     "ts": "2026-11-26T20:05:24+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -4969,11 +4969,22 @@
     ],
     [
      "2026-12-15",
-     13802.0,
-     227172
+     13653.0,
+     530164
     ]
    ],
    "filings": [
+    {
+     "id": "e2d4f5fd6336",
+     "symbol": "MARUTI",
+     "title": "Advance Intimation Regarding Price Increase In January 2027",
+     "summary": "Maruti Suzuki to raise select model prices by up to ₹30,000 ex-showroom Delhi from January 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b998e131-8594-426b-b0a8-d8971d8af2b4.pdf",
+     "ts": "2026-12-15T18:10:22+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "d08fc1d714c5",
      "symbol": "MARUTI",
@@ -5017,17 +5028,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "b46816fe7e4f",
-     "symbol": "MARUTI",
-     "title": "Maruti Suzuki Production Volume: November 2026",
-     "summary": "November 2026 production at 205,826 units, down from 211,555 in November 2025.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc4b310d-f239-442c-a600-b2a9538afb50.pdf",
-     "ts": "2026-12-01T12:43:08+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5483,8 +5483,8 @@
     ],
     [
      "2026-12-15",
-     3507.1,
-     277312
+     3477.4,
+     413696
     ]
    ],
    "filings": [
@@ -5975,8 +5975,8 @@
     ],
     [
      "2026-12-15",
-     408.85,
-     8092832
+     408.6,
+     15189539
     ]
    ],
    "filings": [
@@ -6489,11 +6489,22 @@
     ],
     [
      "2026-12-15",
-     7504.0,
-     200925
+     7458.0,
+     288077
     ]
    ],
    "filings": [
+    {
+     "id": "36c4f640f020",
+     "symbol": "POLYCAB",
+     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+     "summary": "Polycab schedules investor meets Dec 18-21, 2026 with Polymer Capital, Edmond de Rothschild, Amsec, Ambit Capital.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf",
+     "ts": "2026-12-15T19:38:24+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "db7de766b33a",
      "symbol": "POLYCAB",
@@ -6537,17 +6548,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "17fcb8e7a373",
-     "symbol": "POLYCAB",
-     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-     "summary": "Investor meets on Dec 1, 3, 4, 2026 with Enam AMC, Wellington, Schonfeld.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
-     "ts": "2026-11-24T10:46:31+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7003,11 +7003,22 @@
     ],
     [
      "2026-12-15",
-     12663.0,
-     225297
+     12605.0,
+     315239
     ]
    ],
    "filings": [
+    {
+     "id": "6996f0a73f2f",
+     "symbol": "DIXON",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "summary": "Dixon met Philip Capital in virtual one-on-one investor meeting on 14 Dec 2026; no UPSI shared.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf",
+     "ts": "2026-12-15T16:15:51+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "1e05540cfafd",
      "symbol": "DIXON",
@@ -7048,17 +7059,6 @@
      "summary": "Dixon Technologies to meet Matthews Asia and Balyasny AM on 7 Dec 2026; no UPSI shared.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
      "ts": "2026-12-07T19:01:16+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "5270248730e8",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon held one-on-one institutional investor meeting with DAM Capital on 4 Dec 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524759f2-4a15-4e74-a4b7-b9636b4124bb.pdf",
-     "ts": "2026-12-04T18:09:46+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -7517,8 +7517,8 @@
     ],
     [
      "2026-12-15",
-     549.5,
-     1037322
+     551.45,
+     1480788
     ]
    ],
    "filings": [
@@ -8031,8 +8031,8 @@
     ],
     [
      "2026-12-15",
-     438.5,
-     379230
+     442.05,
+     718491
     ]
    ],
    "filings": [
@@ -8534,8 +8534,8 @@
     ],
     [
      "2026-12-15",
-     3175.9,
-     436168
+     3204.2,
+     821194
     ]
    ],
    "filings": [
@@ -9048,8 +9048,8 @@
     ],
     [
      "2026-12-15",
-     1619.9,
-     73917
+     1620.2,
+     116016
     ]
    ],
    "filings": [
@@ -9551,8 +9551,8 @@
     ],
     [
      "2026-12-15",
-     1420.5,
-     945935
+     1418.0,
+     1259055
     ]
    ],
    "filings": [
@@ -10043,8 +10043,8 @@
     ],
     [
      "2026-12-15",
-     5463.5,
-     562155
+     5509.5,
+     802336
     ]
    ],
    "filings": [

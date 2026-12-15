@@ -1,13 +1,13 @@
 {
  "symbol": "KOTAKBANK",
  "name": "Kotak Mahindra Bank Ltd",
- "generated_at": "2026-12-15T08:11:06+00:00",
+ "generated_at": "2026-12-15T22:33:24+00:00",
  "about": "Kotak Mahindra Bank is a diversified financial services group providing a wide range of banking and financial services including Retail Banking, Treasury and Corporate Banking, Investment Banking, Stock Broking, Vehicle Finance, Advisory services, Asset Management, Life Insurance and General Insurance.",
  "sector": "Banks",
  "price": {
-  "close": 515.0,
-  "change_pct": -1.4,
-  "mcap_cr": 512485.0,
+  "close": 516.2,
+  "change_pct": -1.2,
+  "mcap_cr": 513629.0,
   "pe": 24.2,
   "roce": 6.98,
   "roe": 11.4
