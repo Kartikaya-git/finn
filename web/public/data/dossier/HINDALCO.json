@@ -1,14 +1,14 @@
 {
  "symbol": "HINDALCO",
  "name": "Hindalco Industries Ltd",
- "generated_at": "2026-12-15T22:33:12+00:00",
+ "generated_at": "2026-12-16T04:56:30+00:00",
  "about": "Incorporated in 1958, Hindalco Industries Ltd. is a flagship company of the Aditya Birla Group. The Co and its subsidiaries are primarily engaged in the production of Aluminium and Copper. It is also engaged in the manufacturing of aluminium sheet, extrusion and light gauge products for use in packaging markets like beverage and food, can and foil products, etc.",
  "sector": "Non - Ferrous Metals",
  "price": {
-  "close": 923.95,
-  "change_pct": -0.1,
-  "mcap_cr": 207632.0,
-  "pe": 8.92,
+  "close": 931.1,
+  "change_pct": 0.8,
+  "mcap_cr": 208700.0,
+  "pe": 8.94,
   "roce": 13.2,
   "roe": 13.0
  },

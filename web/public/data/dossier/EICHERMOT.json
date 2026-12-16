@@ -1,14 +1,14 @@
 {
  "symbol": "EICHERMOT",
  "name": "Eicher Motors Ltd",
- "generated_at": "2026-12-15T22:33:04+00:00",
+ "generated_at": "2026-12-16T04:56:22+00:00",
  "about": "Eicher Motors Limited, incorporated in 1982, is the listed company of the Eicher Group in India and a leading player in the Indian automobile industry and the global leader in middleweight motorcycles. Eicher has a joint venture with Sweden’s AB Volvo to create Volvo Eicher Commercial Vehicles Limited (VECV). VECV is engaged in truck and bus operations, auto components business, and technical consulting services business",
  "sector": "Automobiles",
  "price": {
-  "close": 8460.0,
-  "change_pct": 1.6,
-  "mcap_cr": 232267.0,
-  "pe": 38.6,
+  "close": 8440.5,
+  "change_pct": -0.2,
+  "mcap_cr": 231993.0,
+  "pe": 38.5,
   "roce": 30.5,
   "roe": 24.0
  },
