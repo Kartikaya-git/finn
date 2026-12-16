@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:56:15+00:00",
+ "generated_at": "2026-12-16T20:09:07+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -1507,17 +1507,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "fa6e6a5fb7f5",
-     "symbol": "INFY",
-     "title": "Investor Conference",
-     "summary": "Infosys IR Ganesh Ramasubramanian to attend Guggenheim Investor Trip group meeting in Bengaluru on Dec 7, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e3dbae2b-9f68-4299-8ff2-89926332ebc3.pdf",
-     "ts": "2026-12-01T20:38:13+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7562,17 +7551,6 @@
      "summary": "KPIT Technologies met investors at JM Financial India Xchange conference on November 18, 2026, reiterating earnings-call disclosures.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc662964-1403-455d-a7c7-c4f0412e8a21.pdf",
      "ts": "2026-11-18T18:43:12+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "ee8cc939b885",
-     "symbol": "KPITTECH",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "KPIT Technologies met investors at Avendus Spark INDS conference on November 16, 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd66e516-a621-4f15-ab01-439c886c14bd.pdf",
-     "ts": "2026-11-16T20:16:16+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
