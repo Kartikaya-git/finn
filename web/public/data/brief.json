@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:57:14+00:00",
+ "generated_at": "2026-12-16T13:56:15+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-16",
-     1262.2,
-     1372498
+     1240.0,
+     12067211
     ]
    ],
    "filings": [
@@ -956,11 +956,22 @@
     ],
     [
      "2026-12-16",
-     870.15,
-     2751338
+     879.0,
+     18973968
     ]
    ],
    "filings": [
+    {
+     "id": "a2b831ca8b07",
+     "symbol": "HDFCBANK",
+     "title": "Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (LODR) Regulations, 2015",
+     "summary": "NSE Sustainability assigns HDFC Bank ESG rating of 73; bank says rating independently prepared, not engaged.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0874c7e4-431d-4726-a008-28f72cb6184f.pdf",
+     "ts": "2026-12-16T16:43:54+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "3a0046f1df53",
      "symbol": "HDFCBANK",
@@ -1001,17 +1012,6 @@
      "summary": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=118f949f-6550-42df-9214-a44214df2ba3.pdf",
      "ts": "2026-12-10T12:05:27+05:30",
-     "category": "postal_ballot",
-     "tier": "routine",
-     "why": "Shareholder vote admin"
-    },
-    {
-     "id": "03c9645ec968",
-     "symbol": "HDFCBANK",
-     "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
-     "summary": "Postal ballot seeks approval for Rangan’s ED reappointment, Bhanwala independent director; e-voting Dec 10-Jan 8.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
-     "ts": "2026-12-09T16:00:16+05:30",
      "category": "postal_ballot",
      "tier": "routine",
      "why": "Shareholder vote admin"
@@ -1470,8 +1470,8 @@
     ],
     [
      "2026-12-16",
-     1131.0,
-     2367782
+     1127.8,
+     12394587
     ]
    ],
    "filings": [
@@ -1973,8 +1973,8 @@
     ],
     [
      "2026-12-16",
-     299.25,
-     1718149
+     298.7,
+     10059939
     ]
    ],
    "filings": [
@@ -2443,8 +2443,8 @@
     ],
     [
      "2026-12-16",
-     4297.7,
-     811518
+     4290.0,
+     4032070
     ]
    ],
    "filings": [
@@ -2957,11 +2957,22 @@
     ],
     [
      "2026-12-16",
-     1084.7,
-     902387
+     1079.2,
+     4444732
     ]
    ],
    "filings": [
+    {
+     "id": "f70dfedd88ee",
+     "symbol": "BAJFINANCE",
+     "title": "Announcement under Regulation 30 (LODR)-Allotment",
+     "summary": "Bajaj Finance allotted 1,81,500 secured NCDs at ₹1 lakh each, aggregating ₹1,823.84 crore, on private placement.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bbf25abb-f313-43aa-bafe-d7cb20db3319.pdf",
+     "ts": "2026-12-16T13:36:20+05:30",
+     "category": "fund_raise",
+     "tier": "card",
+     "why": "Capital raise"
+    },
     {
      "id": "c116d32939ce",
      "symbol": "BAJFINANCE",
@@ -3005,17 +3016,6 @@
      "category": "fund_raise",
      "tier": "card",
      "why": "Capital raise"
-    },
-    {
-     "id": "77e05a44ce5d",
-     "symbol": "BAJFINANCE",
-     "title": "Final Approval Received For Establishment Of Euro Medium Term Note Programme (The 'MTN Programme').",
-     "summary": "Bajaj Finance gets India INX and NSE IX approval for USD 5 billion Euro Medium Term Note Programme.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9b3ca407-42df-4e85-84d0-9636a9c07991.pdf",
-     "ts": "2026-12-02T16:39:19+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -3471,11 +3471,22 @@
     ],
     [
      "2026-12-16",
-     2616.8,
-     108804
+     2583.3,
+     670669
     ]
    ],
    "filings": [
+    {
+     "id": "69a5141c405e",
+     "symbol": "ASIANPAINT",
+     "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+     "summary": "Geetanjali Trading released pledges on 12.5 lakh shares with Aditya Birla Capital and 25 lakh with Bajaj Finance, Dec 15.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf",
+     "ts": "2026-12-16T16:32:05+05:30",
+     "category": "pledging",
+     "tier": "routine",
+     "why": "Pledge released"
+    },
     {
      "id": "b054e55aabd2",
      "symbol": "ASIANPAINT",
@@ -3497,17 +3508,6 @@
      "category": "credit_rating",
      "tier": "routine",
      "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "d2ee06a2a92e",
-     "symbol": "ASIANPAINT",
-     "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
-     "summary": "Asian Paints step-down subsidiary Nova amalgamated into Harind effective 5 Dec 2026; no material impact.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a63f741d-85b6-44fe-8485-8d5d3ca73316.pdf",
-     "ts": "2026-12-05T19:10:14+05:30",
-     "category": "M&A",
-     "tier": "card",
-     "why": "Acquisition / restructuring"
     }
    ]
   },
@@ -3963,8 +3963,8 @@
     ],
     [
      "2026-12-16",
-     4783.0,
-     103737
+     4734.0,
+     532595
     ]
    ],
    "filings": [
@@ -4455,8 +4455,8 @@
     ],
     [
      "2026-12-16",
-     2025.1,
-     332693
+     2084.3,
+     4820610
     ]
    ],
    "filings": [
@@ -4969,11 +4969,22 @@
     ],
     [
      "2026-12-16",
-     13660.0,
-     104100
+     13600.0,
+     336388
     ]
    ],
    "filings": [
+    {
+     "id": "2c70ab67f71c",
+     "symbol": "MARUTI",
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "summary": "Maruti Suzuki, BPCL sign MoU for vehicle service touchpoints at BPCL fuel outlets across India.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33f226db-a94b-40e6-911d-8b415df90b7c.pdf",
+     "ts": "2026-12-16T16:00:05+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "e2d4f5fd6336",
      "symbol": "MARUTI",
@@ -5017,17 +5028,6 @@
      "category": "litigation",
      "tier": "card",
      "why": "Legal / regulatory action"
-    },
-    {
-     "id": "6d0c3d2748ec",
-     "symbol": "MARUTI",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "Copy of notice published in newspaper",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=484de70e-5b26-43c0-bd97-de2502cded57.pdf",
-     "ts": "2026-12-11T14:59:52+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Press release"
     }
    ]
   },
@@ -5483,11 +5483,33 @@
     ],
     [
      "2026-12-16",
-     3482.1,
-     42718
+     3538.0,
+     274343
     ]
    ],
    "filings": [
+    {
+     "id": "69dc03ef91eb",
+     "symbol": "DMART",
+     "title": "Allotment Of Commercial Paper",
+     "summary": "Avenue Supermarts allots ₹500 crore 90-day commercial paper at 7.83%, maturing 16 March 2027; ICRA A1+.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a5d7ffd3-9be3-410a-8582-ba91576a7a33.pdf",
+     "ts": "2026-12-16T18:01:17+05:30",
+     "category": "fund_raise",
+     "tier": "card",
+     "why": "Capital raise"
+    },
+    {
+     "id": "bfcc1b9e1b32",
+     "symbol": "DMART",
+     "title": "Store Opening Intimation",
+     "summary": "Opened new store at Gotalawadi, Surat on 16 Dec 2026; total stores now 523.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7bfcbddf-0b58-4bbd-895f-a3e197f57d96.pdf",
+     "ts": "2026-12-16T17:27:23+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "2888bc12524e",
      "symbol": "DMART",
@@ -5498,28 +5520,6 @@
      "category": "fund_raise",
      "tier": "routine",
      "why": "Debt repaid / proceeds monitoring"
-    },
-    {
-     "id": "ec552057cf4b",
-     "symbol": "DMART",
-     "title": "Store Opening Intimation",
-     "summary": "Opened new store at Shekhpur, Barabanki (UP); total stores now 522.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9bec5556-9d6c-4fbb-8a21-4757e1abfe06.pdf",
-     "ts": "2026-12-03T17:40:25+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "bca39e2e3cb1",
-     "symbol": "DMART",
-     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-     "summary": "Avenue Supermarts allots 22,815 equity shares at ₹3,350 under ESOP 2023 on Dec 2, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f736eec5-c610-4b5a-be37-0bf9b652c737.pdf",
-     "ts": "2026-12-02T17:35:36+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5975,8 +5975,8 @@
     ],
     [
      "2026-12-16",
-     412.7,
-     4341676
+     406.95,
+     21533272
     ]
    ],
    "filings": [
@@ -6489,11 +6489,22 @@
     ],
     [
      "2026-12-16",
-     7492.0,
-     38879
+     7408.0,
+     219456
     ]
    ],
    "filings": [
+    {
+     "id": "6005c36333cf",
+     "symbol": "POLYCAB",
+     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+     "summary": "Investor meets: Millenium Partners on Dec 19, Choice Equities on Dec 22, 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bf186ceb-04bc-4b82-badb-76f744c1a613.pdf",
+     "ts": "2026-12-16T19:13:33+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "36c4f640f020",
      "symbol": "POLYCAB",
@@ -6537,17 +6548,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "b3af94c7f1ac",
-     "symbol": "POLYCAB",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "Newspaper publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf",
-     "ts": "2026-12-02T15:03:00+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Press release"
     }
    ]
   },
@@ -7003,11 +7003,22 @@
     ],
     [
      "2026-12-16",
-     12633.0,
-     51224
+     12507.0,
+     199770
     ]
    ],
    "filings": [
+    {
+     "id": "36e54fc5e5ff",
+     "symbol": "DIXON",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "summary": "Dixon met Axis Max Life Insurance on 15 Dec 2026; no UPSI shared.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf",
+     "ts": "2026-12-16T14:12:24+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "6996f0a73f2f",
      "symbol": "DIXON",
@@ -7051,17 +7062,6 @@
      "category": "postal_ballot",
      "tier": "routine",
      "why": "Shareholder vote admin"
-    },
-    {
-     "id": "061610a7cfd2",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon Technologies to meet Matthews Asia and Balyasny AM on 7 Dec 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
-     "ts": "2026-12-07T19:01:16+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7517,8 +7517,8 @@
     ],
     [
      "2026-12-16",
-     533.15,
-     672135
+     536.15,
+     2198125
     ]
    ],
    "filings": [
@@ -8031,8 +8031,8 @@
     ],
     [
      "2026-12-16",
-     440.4,
-     159485
+     438.9,
+     643414
     ]
    ],
    "filings": [
@@ -8534,11 +8534,22 @@
     ],
     [
      "2026-12-16",
-     3127.1,
-     248327
+     3155.3,
+     1333879
     ]
    ],
    "filings": [
+    {
+     "id": "264560f7f0ea",
+     "symbol": "TRENT",
+     "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+     "summary": "Postal ballot for Rajiv Dube and Kalpana Merchant director appointments; e-voting Dec 17-Jan 15.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5e1e8527-d788-4f95-b008-5d957e3c5a74.pdf",
+     "ts": "2026-12-16T15:08:02+05:30",
+     "category": "postal_ballot",
+     "tier": "routine",
+     "why": "Shareholder vote admin"
+    },
     {
      "id": "ef8d7e645294",
      "symbol": "TRENT",
@@ -8568,28 +8579,6 @@
      "summary": "Trent schedules one-to-one analyst meeting with Bajaj Mutual Fund on 10 December 2026.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=815f2805-e0a9-4639-aae8-ec7ae6f77cb9.pdf",
      "ts": "2026-12-03T17:44:56+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "a4334e4e9a2b",
-     "symbol": "TRENT",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "Trent to hold one-to-one analyst/institutional investor meeting with JP Morgan on 10 December 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6479c76e-5302-4211-a0ac-5c8dd38251ab.pdf",
-     "ts": "2026-12-01T16:37:09+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "27c72e06a39f",
-     "symbol": "TRENT",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "Trent to hold one-to-one analyst meeting with Phillip Capital on 4 December 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
-     "ts": "2026-11-30T17:36:42+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -9048,8 +9037,8 @@
     ],
     [
      "2026-12-16",
-     1617.3,
-     24175
+     1633.5,
+     193618
     ]
    ],
    "filings": [
@@ -9551,8 +9540,8 @@
     ],
     [
      "2026-12-16",
-     1408.9,
-     232343
+     1401.2,
+     830873
     ]
    ],
    "filings": [
@@ -9574,17 +9563,6 @@
      "summary": "CDSL schedules one-on-one investor meeting with Comgest in Mumbai on November 20, 2026.",
      "url": "https://nsearchives.nseindia.in/corporate/CDSL_17112026182705_ConCallInvite_Nov20_2026_Signed.pdf",
      "ts": "2026-11-17T18:31:32+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "d2eab17661fe",
-     "symbol": "CDSL",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "summary": "CDSL changed J.P. Morgan forum meeting time to 11:00 AM–1:00 PM on November 19, 2026.",
-     "url": "https://nsearchives.nseindia.in/corporate/CDSL_16112026185724_ConcallInvite_Nov19_2026_final_sd.pdf",
-     "ts": "2026-11-16T18:58:15+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -10043,8 +10021,8 @@
     ],
     [
      "2026-12-16",
-     5519.0,
-     146433
+     5485.0,
+     485914
     ]
    ],
    "filings": [
