@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:11:46+00:00",
+ "generated_at": "2026-12-17T15:59:10+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-17",
-     1241.2,
-     12700025
+     1244.0,
+     19152337
     ]
    ],
    "filings": [
@@ -956,8 +956,8 @@
     ],
     [
      "2026-12-17",
-     874.45,
-     17670098
+     877.5,
+     30118484
     ]
    ],
    "filings": [
@@ -1470,8 +1470,8 @@
     ],
     [
      "2026-12-17",
-     1101.6,
-     8111700
+     1095.2,
+     10475481
     ]
    ],
    "filings": [
@@ -1962,8 +1962,8 @@
     ],
     [
      "2026-12-17",
-     300.0,
-     18329599
+     304.4,
+     24240216
     ]
    ],
    "filings": [
@@ -2443,8 +2443,8 @@
     ],
     [
      "2026-12-17",
-     4282.2,
-     1199743
+     4290.0,
+     1542602
     ]
    ],
    "filings": [
@@ -2957,8 +2957,8 @@
     ],
     [
      "2026-12-17",
-     1081.1,
-     4698176
+     1072.6,
+     5960379
     ]
    ],
    "filings": [
@@ -3471,8 +3471,8 @@
     ],
     [
      "2026-12-17",
-     2564.5,
-     313459
+     2559.4,
+     442861
     ]
    ],
    "filings": [
@@ -3963,8 +3963,8 @@
     ],
     [
      "2026-12-17",
-     4713.0,
-     588984
+     4694.6,
+     764848
     ]
    ],
    "filings": [
@@ -4455,8 +4455,8 @@
     ],
     [
      "2026-12-17",
-     2080.8,
-     2275984
+     2075.0,
+     3297740
     ]
    ],
    "filings": [
@@ -4969,8 +4969,8 @@
     ],
     [
      "2026-12-17",
-     13494.0,
-     173011
+     13507.0,
+     245036
     ]
    ],
    "filings": [
@@ -5483,8 +5483,8 @@
     ],
     [
      "2026-12-17",
-     3505.0,
-     194019
+     3519.9,
+     234882
     ]
    ],
    "filings": [
@@ -5975,8 +5975,8 @@
     ],
     [
      "2026-12-17",
-     407.1,
-     13506534
+     412.35,
+     20153705
     ]
    ],
    "filings": [
@@ -6489,8 +6489,8 @@
     ],
     [
      "2026-12-17",
-     7446.5,
-     172033
+     7431.5,
+     232616
     ]
    ],
    "filings": [
@@ -7003,8 +7003,8 @@
     ],
     [
      "2026-12-17",
-     12643.0,
-     170564
+     12680.0,
+     257564
     ]
    ],
    "filings": [
@@ -7517,8 +7517,8 @@
     ],
     [
      "2026-12-17",
-     553.25,
-     3228252
+     554.0,
+     3958952
     ]
    ],
    "filings": [
@@ -8020,8 +8020,8 @@
     ],
     [
      "2026-12-17",
-     437.7,
-     494399
+     436.5,
+     667370
     ]
    ],
    "filings": [
@@ -8523,8 +8523,8 @@
     ],
     [
      "2026-12-17",
-     3230.2,
-     842063
+     3221.0,
+     1120172
     ]
    ],
    "filings": [
@@ -9026,8 +9026,8 @@
     ],
     [
      "2026-12-17",
-     1613.0,
-     166551
+     1620.5,
+     191155
     ]
    ],
    "filings": [
@@ -9529,8 +9529,8 @@
     ],
     [
      "2026-12-17",
-     1419.9,
-     1205239
+     1416.0,
+     1451972
     ]
    ],
    "filings": [
@@ -9544,17 +9544,6 @@
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
-    },
-    {
-     "id": "0418e7cd1e8c",
-     "symbol": "CDSL",
-     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "summary": "CDSL schedules one-on-one investor meeting with Comgest in Mumbai on November 20, 2026.",
-     "url": "https://nsearchives.nseindia.in/corporate/CDSL_17112026182705_ConCallInvite_Nov20_2026_Signed.pdf",
-     "ts": "2026-11-17T18:31:32+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -10010,11 +9999,22 @@
     ],
     [
      "2026-12-17",
-     5431.5,
-     283136
+     5426.0,
+     440919
     ]
    ],
    "filings": [
+    {
+     "id": "34a8a9a0a8b0",
+     "symbol": "HAL",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "HAL management to meet institutional investors in PhillipCapital-organized meeting on 28 Dec 2026 in Mumbai.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97635908-0689-4047-97e9-4a1332d0b943.pdf",
+     "ts": "2026-12-17T17:30:40+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
     {
      "id": "99e84b85ea4f",
      "symbol": "HAL",

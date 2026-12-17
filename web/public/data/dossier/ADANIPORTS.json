@@ -1,14 +1,14 @@
 {
  "symbol": "ADANIPORTS",
  "name": "Adani Ports & Special Economic Zone Ltd",
- "generated_at": "2026-12-17T09:10:34+00:00",
+ "generated_at": "2026-12-17T15:57:58+00:00",
  "about": "Adani Ports & Special Economic Zone is in the business of development, operations and maintenance of port infrastructure (port services and related infrastructure development) and has linked multi product Special Economic Zone (SEZ) and related infrastructure contiguous to Port at Mundra.",
  "sector": "Transport Infrastructure",
  "price": {
-  "close": 1818.5,
-  "change_pct": -1.0,
-  "mcap_cr": 419885.0,
-  "pe": 30.4,
+  "close": 1832.2,
+  "change_pct": -0.3,
+  "mcap_cr": 422131.0,
+  "pe": 30.5,
   "roce": 14.1,
   "roe": 16.4
  },
