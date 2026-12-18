@@ -1,14 +1,14 @@
 {
  "symbol": "ULTRACEMCO",
  "name": "UltraTech Cement Ltd",
- "generated_at": "2026-12-18T09:05:52+00:00",
+ "generated_at": "2026-12-18T15:55:59+00:00",
  "about": "UltraTech Cement is engaged in the manufacturing and sale of Cement and Cement related product primarily across globe.",
  "sector": "Cement & Cement Products",
  "price": {
-  "close": 11995.0,
-  "change_pct": -0.5,
-  "mcap_cr": 353419.0,
-  "pe": 39.8,
+  "close": 12119.0,
+  "change_pct": 0.6,
+  "mcap_cr": 357122.0,
+  "pe": 40.2,
   "roce": 12.7,
   "roe": 11.1
  },
