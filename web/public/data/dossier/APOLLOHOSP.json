@@ -1,14 +1,14 @@
 {
  "symbol": "APOLLOHOSP",
  "name": "Apollo Hospitals Enterprise Ltd",
- "generated_at": "2026-12-17T17:02:14+00:00",
+ "generated_at": "2026-12-18T09:04:44+00:00",
  "about": "Apollo Hospitals was established in 1983 by Dr. Prathap C Reddy, renowned architect of modern healthcare in India. As the nation’s first corporate hospital, Apollo Hospitals is acclaimed for pioneering the private healthcare revolution in the country.",
  "sector": "Healthcare Services",
  "price": {
-  "close": 9575.5,
-  "change_pct": 0.1,
-  "mcap_cr": 137681.0,
-  "pe": 60.8,
+  "close": 9677.0,
+  "change_pct": 1.1,
+  "mcap_cr": 139255.0,
+  "pe": 61.5,
   "roce": 17.4,
   "roe": 21.5
  },

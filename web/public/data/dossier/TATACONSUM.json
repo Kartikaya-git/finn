@@ -1,14 +1,14 @@
 {
  "symbol": "TATACONSUM",
  "name": "Tata Consumer Products Ltd",
- "generated_at": "2026-12-17T17:03:12+00:00",
+ "generated_at": "2026-12-18T09:05:42+00:00",
  "about": "Tata Consumer Products Ltd. is part of Tata Group and is engaged in the food & beverages segment globally.",
  "sector": "Agricultural Food & other Products",
  "price": {
-  "close": 1149.0,
-  "change_pct": -0.3,
-  "mcap_cr": 113718.0,
-  "pe": 66.1,
+  "close": 1165.2,
+  "change_pct": 1.4,
+  "mcap_cr": 115584.0,
+  "pe": 67.2,
   "roce": 9.24,
   "roe": 7.35
  },
