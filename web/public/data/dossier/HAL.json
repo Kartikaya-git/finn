@@ -1,14 +1,14 @@
 {
  "symbol": "HAL",
  "name": "Hindustan Aeronautics Ltd",
- "generated_at": "2026-12-18T16:35:23+00:00",
+ "generated_at": "2026-12-21T10:00:11+00:00",
  "about": "Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces.",
  "sector": "Aerospace & Defense",
  "price": {
-  "close": 5561.5,
-  "change_pct": 2.5,
-  "mcap_cr": 371939.0,
-  "pe": 38.8,
+  "close": 5764.0,
+  "change_pct": 3.6,
+  "mcap_cr": 384532.0,
+  "pe": 40.1,
   "roce": 32.0,
   "roe": 24.0
  },

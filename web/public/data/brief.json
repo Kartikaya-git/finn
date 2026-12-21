@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-18T16:36:43+00:00",
+ "generated_at": "2026-12-21T10:01:32+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-11",
-     1323.9,
-     10288456
-    ],
     [
      "2026-08-12",
      1329.0,
@@ -455,9 +450,25 @@
      "2026-12-18",
      1246.0,
      14694409
+    ],
+    [
+     "2026-12-21",
+     1230.0,
+     8476857
     ]
    ],
    "filings": [
+    {
+     "id": "c349a60374bd",
+     "symbol": "RELIANCE",
+     "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+     "summary": "Radisys Shanghai, step-down subsidiary, dissolved effective Dec 16, 2026; non-operating, nil turnover, net worth ₹6.29 crore.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e009973-3373-472d-9c1f-3fda62fea5eb.pdf",
+     "ts": "2026-12-18T23:20:19+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "b2eecaecc4ce",
      "symbol": "RELIANCE",
@@ -509,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-11",
-     729.0,
-     32044408
-    ],
     [
      "2026-08-12",
      729.0,
@@ -958,6 +964,11 @@
      "2026-12-18",
      876.45,
      24788099
+    ],
+    [
+     "2026-12-21",
+     873.0,
+     14369771
     ]
    ],
    "filings": [
@@ -1023,11 +1034,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-11",
-     1190.7,
-     10317127
-    ],
     [
      "2026-08-12",
      1176.1,
@@ -1472,6 +1478,11 @@
      "2026-12-18",
      1098.9,
      10683404
+    ],
+    [
+     "2026-12-21",
+     1112.8,
+     4137242
     ]
    ],
    "filings": [
@@ -1515,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-11",
-     279.0,
-     14209607
-    ],
     [
      "2026-08-12",
      276.15,
@@ -1964,6 +1970,11 @@
      "2026-12-18",
      305.0,
      23766095
+    ],
+    [
+     "2026-12-21",
+     302.85,
+     11759195
     ]
    ],
    "filings": [
@@ -1996,11 +2007,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-11",
-     4037.4,
-     1467278
-    ],
     [
      "2026-08-12",
      4020.0,
@@ -2445,9 +2451,25 @@
      "2026-12-18",
      4324.8,
      2058087
+    ],
+    [
+     "2026-12-21",
+     4285.9,
+     1083069
     ]
    ],
    "filings": [
+    {
+     "id": "a4a911ebe5b3",
+     "symbol": "LT",
+     "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+     "summary": "L&T issues notice for amalgamation of WOS L&T Power Development into L&T; appointed date April 1, 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8019cc79-dd1a-4825-b496-2bef40161b58.pdf",
+     "ts": "2026-12-21T14:32:59+05:30",
+     "category": "M&A",
+     "tier": "card",
+     "why": "Acquisition / restructuring"
+    },
     {
      "id": "7fd6b70c5561",
      "symbol": "LT",
@@ -2491,17 +2513,6 @@
      "category": "credit_rating",
      "tier": "routine",
      "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "caa4acdf0b21",
-     "symbol": "LT",
-     "title": "Updates With Regard To Scheme Of Arrangement",
-     "summary": "NCLT dispenses shareholder/creditor meetings for L&T's amalgamation with WOS L&T Power Development; appointed date April 1, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5df4c94a-fc0a-4cdb-be40-5bfa00cfdae7.pdf",
-     "ts": "2026-12-09T18:40:08+05:30",
-     "category": "M&A",
-     "tier": "card",
-     "why": "Acquisition / restructuring"
     }
    ]
   },
@@ -2510,11 +2521,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-11",
-     1093.3,
-     6747896
-    ],
     [
      "2026-08-12",
      1094.2,
@@ -2959,9 +2965,25 @@
      "2026-12-18",
      1088.0,
      9794386
+    ],
+    [
+     "2026-12-21",
+     1084.3,
+     3520136
     ]
    ],
    "filings": [
+    {
+     "id": "b74a5ec1f30b",
+     "symbol": "BAJFINANCE",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "Rajeev Kumar appointed President – Credit Risk & Underwriting (Commercial Business), effective 21 December 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f8e8c02-6c16-42d1-a258-01f6e22127e2.pdf",
+     "ts": "2026-12-21T14:53:50+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "f70dfedd88ee",
      "symbol": "BAJFINANCE",
@@ -3005,17 +3027,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "517c74ebea51",
-     "symbol": "BAJFINANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Allotment",
-     "summary": "Bajaj Finance allots ₹1,156 crore NCDs (1,15,600) at 8.70% on private placement, maturing 2036.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf",
-     "ts": "2026-12-03T13:02:49+05:30",
-     "category": "fund_raise",
-     "tier": "card",
-     "why": "Capital raise"
     }
    ]
   },
@@ -3024,11 +3035,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-11",
-     2735.5,
-     969622
-    ],
     [
      "2026-08-12",
      2740.0,
@@ -3473,6 +3479,11 @@
      "2026-12-18",
      2536.7,
      930597
+    ],
+    [
+     "2026-12-21",
+     2551.7,
+     558646
     ]
    ],
    "filings": [
@@ -3516,11 +3527,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-11",
-     5128.0,
-     1724289
-    ],
     [
      "2026-08-12",
      5099.0,
@@ -3965,9 +3971,25 @@
      "2026-12-18",
      4662.6,
      1041426
+    ],
+    [
+     "2026-12-21",
+     4756.8,
+     957319
     ]
    ],
    "filings": [
+    {
+     "id": "cb9392a838b0",
+     "symbol": "TITAN",
+     "title": "Announcement Under Regulation 30 Of SEBI LODR 2015",
+     "summary": "Titan receives West Bengal GST order for FY23; ₹1.42 cr penalty, to appeal; no material impact.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ccf7958-7697-4e8c-b7a2-c10a1f5dfbe5.pdf",
+     "ts": "2026-12-21T15:06:51+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "eaf40299a44c",
      "symbol": "TITAN",
@@ -4008,11 +4030,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-11",
-     1942.0,
-     2201696
-    ],
     [
      "2026-08-12",
      1944.0,
@@ -4457,6 +4474,11 @@
      "2026-12-18",
      2170.8,
      9062128
+    ],
+    [
+     "2026-12-21",
+     2157.0,
+     2978749
     ]
    ],
    "filings": [
@@ -4522,11 +4544,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-11",
-     13990.0,
-     360663
-    ],
     [
      "2026-08-12",
      13875.0,
@@ -4971,6 +4988,11 @@
      "2026-12-18",
      13576.0,
      300279
+    ],
+    [
+     "2026-12-21",
+     13587.0,
+     204841
     ]
    ],
    "filings": [
@@ -5036,11 +5058,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-11",
-     4054.9,
-     428086
-    ],
     [
      "2026-08-12",
      4040.0,
@@ -5485,6 +5502,11 @@
      "2026-12-18",
      3553.0,
      242610
+    ],
+    [
+     "2026-12-21",
+     3527.0,
+     294095
     ]
    ],
    "filings": [
@@ -5528,11 +5550,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-11",
-     318.0,
-     23705494
-    ],
     [
      "2026-08-12",
      314.05,
@@ -5977,6 +5994,11 @@
      "2026-12-18",
      410.25,
      29412923
+    ],
+    [
+     "2026-12-21",
+     401.65,
+     23512965
     ]
    ],
    "filings": [
@@ -6031,11 +6053,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-11",
-     9125.0,
-     376918
-    ],
     [
      "2026-08-12",
      9289.0,
@@ -6480,6 +6497,11 @@
      "2026-12-18",
      7337.0,
      272587
+    ],
+    [
+     "2026-12-21",
+     7340.0,
+     219007
     ]
    ],
    "filings": [
@@ -6545,11 +6567,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-11",
-     14023.0,
-     156554
-    ],
     [
      "2026-08-12",
      13800.0,
@@ -6994,6 +7011,11 @@
      "2026-12-18",
      12942.0,
      365363
+    ],
+    [
+     "2026-12-21",
+     12698.0,
+     239668
     ]
    ],
    "filings": [
@@ -7059,11 +7081,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-11",
-     627.0,
-     1576733
-    ],
     [
      "2026-08-12",
      609.2,
@@ -7508,6 +7525,11 @@
      "2026-12-18",
      567.6,
      2421188
+    ],
+    [
+     "2026-12-21",
+     561.25,
+     1260656
     ]
    ],
    "filings": [
@@ -7551,11 +7573,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-11",
-     515.05,
-     859671
-    ],
     [
      "2026-08-12",
      513.55,
@@ -8000,9 +8017,25 @@
      "2026-12-18",
      437.85,
      1483907
+    ],
+    [
+     "2026-12-21",
+     433.3,
+     570643
     ]
    ],
    "filings": [
+    {
+     "id": "5db5b4f7bced",
+     "symbol": "IRCTC",
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "summary": "IRCTC signs MoU with QCI for pan-India third-party customer satisfaction survey across catering, hospitality network.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d83a40fb-24cd-48a5-9b36-d54d94e489af.pdf",
+     "ts": "2026-12-19T14:43:46+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "7f4b6fccfeaf",
      "symbol": "IRCTC",
@@ -8046,17 +8079,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "d117736b4b26",
-     "symbol": "IRCTC",
-     "title": "Disclosure Of Event Or Information Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
-     "summary": "IRCTC fined ₹12,15,400 each by BSE and NSE over Q2 FY27 board composition non-compliance.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=013c693a-9a46-4ddc-b8e1-81942de82260.pdf",
-     "ts": "2026-11-30T11:52:47+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -8065,11 +8087,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-11",
-     3000.0,
-     644117
-    ],
     [
      "2026-08-12",
      2987.0,
@@ -8514,6 +8531,11 @@
      "2026-12-18",
      3195.9,
      11566239
+    ],
+    [
+     "2026-12-21",
+     3249.1,
+     1333123
     ]
    ],
    "filings": [
@@ -8568,11 +8590,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-11",
-     1784.8,
-     422719
-    ],
     [
      "2026-08-12",
      1718.4,
@@ -9017,6 +9034,11 @@
      "2026-12-18",
      1646.6,
      219189
+    ],
+    [
+     "2026-12-21",
+     1630.0,
+     78995
     ]
    ],
    "filings": [
@@ -9052,17 +9074,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "a4f4de92a093",
-     "symbol": "DEEPAKNTR",
-     "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations, 2015",
-     "summary": "Deepak Chem Tech allots 1.24 cr 9% OCRPS of ₹100 each, aggregating ₹124 crore, to Deepak Phenolics.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6ca90438-38d5-48c4-b328-a1a9ab5af663.pdf",
-     "ts": "2026-11-20T16:27:28+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -9071,11 +9082,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-11",
-     1347.0,
-     970597
-    ],
     [
      "2026-08-12",
      1339.0,
@@ -9520,6 +9526,11 @@
      "2026-12-18",
      1416.3,
      1355556
+    ],
+    [
+     "2026-12-21",
+     1402.3,
+     701854
     ]
    ],
    "filings": [
@@ -9541,11 +9552,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-11",
-     4909.0,
-     476095
-    ],
     [
      "2026-08-12",
      4995.0,
@@ -9990,6 +9996,11 @@
      "2026-12-18",
      5561.5,
      788169
+    ],
+    [
+     "2026-12-21",
+     5764.0,
+     4290731
     ]
    ],
    "filings": [
