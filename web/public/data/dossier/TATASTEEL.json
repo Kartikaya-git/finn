@@ -1,13 +1,13 @@
 {
  "symbol": "TATASTEEL",
  "name": "Tata Steel Ltd",
- "generated_at": "2026-12-21T10:01:24+00:00",
+ "generated_at": "2026-12-21T19:45:41+00:00",
  "about": "Tata Steel Ltd is Asia's first integrated private steel company setup in 1907. The company has presence across the entire value chain of steel manufacturing from mining and processing iron ore and coal to producing and distributing finished products. The company has a target to increase domestic steelmaking capacity to 30 MnTPA by 2025.",
  "sector": "Ferrous Metals",
  "price": {
-  "close": 160.44,
-  "change_pct": -1.6,
-  "mcap_cr": 200236.0,
+  "close": 160.91,
+  "change_pct": -1.3,
+  "mcap_cr": 200872.0,
   "pe": 16.9,
   "roce": 12.5,
   "roe": 11.7

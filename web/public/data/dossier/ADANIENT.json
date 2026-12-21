@@ -1,13 +1,13 @@
 {
  "symbol": "ADANIENT",
  "name": "Adani Enterprises Ltd",
- "generated_at": "2026-12-21T10:00:17+00:00",
+ "generated_at": "2026-12-21T19:44:35+00:00",
  "about": "Adani Enterprises Ltd has business interests in various economic areas such as mining, integrated resources management (IRM), infrastructure such as airports, roads, rail/ metro, water, data centres, solar manufacturing, agro and defence.",
  "sector": "Metals & Minerals Trading",
  "price": {
-  "close": 2268.0,
-  "change_pct": -4.9,
-  "mcap_cr": 306823.0,
+  "close": 2265.8,
+  "change_pct": -5.0,
+  "mcap_cr": 306660.0,
   "pe": 95.4,
   "roce": 5.8,
   "roe": 4.48

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:01:32+00:00",
+ "generated_at": "2026-12-21T19:45:49+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-21",
-     1230.0,
-     8476857
+     1235.5,
+     11346504
     ]
    ],
    "filings": [
@@ -967,11 +967,22 @@
     ],
     [
      "2026-12-21",
-     873.0,
-     14369771
+     868.45,
+     18030108
     ]
    ],
    "filings": [
+    {
+     "id": "57c5956f4e30",
+     "symbol": "HDFCBANK",
+     "title": "Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
+     "summary": "Board meeting Jan 16, 2027 to approve Q3/9M FY27 results; trading window closed Dec 25-Jan 18.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
+     "ts": "2026-12-21T16:51:28+05:30",
+     "category": "results",
+     "tier": "routine",
+     "why": "Results meeting notice"
+    },
     {
      "id": "27f709a29d21",
      "symbol": "HDFCBANK",
@@ -1015,17 +1026,6 @@
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
-    },
-    {
-     "id": "5c85085beaed",
-     "symbol": "HDFCBANK",
-     "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-     "summary": "HDFC Bank on Dec 14, 2026 granted 1,24,040 stock options at ₹867.65 and 3,040 RSUs at Re 1.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
-     "ts": "2026-12-14T19:47:19+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -1481,8 +1481,8 @@
     ],
     [
      "2026-12-21",
-     1112.8,
-     4137242
+     1115.0,
+     5124941
     ]
    ],
    "filings": [
@@ -1973,8 +1973,8 @@
     ],
     [
      "2026-12-21",
-     302.85,
-     11759195
+     301.0,
+     13055504
     ]
    ],
    "filings": [
@@ -2454,8 +2454,8 @@
     ],
     [
      "2026-12-21",
-     4285.9,
-     1083069
+     4290.0,
+     1534936
     ]
    ],
    "filings": [
@@ -2968,8 +2968,8 @@
     ],
     [
      "2026-12-21",
-     1084.3,
-     3520136
+     1085.0,
+     4330243
     ]
    ],
    "filings": [
@@ -3482,8 +3482,8 @@
     ],
     [
      "2026-12-21",
-     2551.7,
-     558646
+     2550.0,
+     677891
     ]
    ],
    "filings": [
@@ -3974,8 +3974,8 @@
     ],
     [
      "2026-12-21",
-     4756.8,
-     957319
+     4742.0,
+     1275638
     ]
    ],
    "filings": [
@@ -4477,8 +4477,8 @@
     ],
     [
      "2026-12-21",
-     2157.0,
-     2978749
+     2160.0,
+     3464494
     ]
    ],
    "filings": [
@@ -4991,8 +4991,8 @@
     ],
     [
      "2026-12-21",
-     13587.0,
-     204841
+     13639.0,
+     232936
     ]
    ],
    "filings": [
@@ -5505,8 +5505,8 @@
     ],
     [
      "2026-12-21",
-     3527.0,
-     294095
+     3539.9,
+     334572
     ]
    ],
    "filings": [
@@ -5997,8 +5997,8 @@
     ],
     [
      "2026-12-21",
-     401.65,
-     23512965
+     401.4,
+     28693858
     ]
    ],
    "filings": [
@@ -6500,8 +6500,8 @@
     ],
     [
      "2026-12-21",
-     7340.0,
-     219007
+     7350.0,
+     255703
     ]
    ],
    "filings": [
@@ -7014,8 +7014,8 @@
     ],
     [
      "2026-12-21",
-     12698.0,
-     239668
+     12740.0,
+     302376
     ]
    ],
    "filings": [
@@ -7528,8 +7528,8 @@
     ],
     [
      "2026-12-21",
-     561.25,
-     1260656
+     561.75,
+     1390172
     ]
    ],
    "filings": [
@@ -8020,11 +8020,44 @@
     ],
     [
      "2026-12-21",
-     433.3,
-     570643
+     433.0,
+     742128
     ]
    ],
    "filings": [
+    {
+     "id": "1bfc2dfce51f",
+     "symbol": "IRCTC",
+     "title": "Closure of Trading Window",
+     "summary": "Board meets Dec 28, 2026 to consider FY27 interim dividend; record date Jan 1, 2027; trading window closed.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=574edd72-c0c8-4449-9c5a-2b363d79e934.pdf",
+     "ts": "2026-12-21T19:15:17+05:30",
+     "category": "insider_trading",
+     "tier": "routine",
+     "why": "Trading window closure"
+    },
+    {
+     "id": "0c153648121f",
+     "symbol": "IRCTC",
+     "title": "Corporate Action-Board to consider Dividend",
+     "summary": "Board meets Dec 28, 2026 to consider interim dividend; record date Jan 1, 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=706ed5dd-34d0-4fef-bd8c-947c56f8581d.pdf",
+     "ts": "2026-12-21T19:03:56+05:30",
+     "category": "dividend",
+     "tier": "routine",
+     "why": "Dividend / record date admin"
+    },
+    {
+     "id": "b6635506a096",
+     "symbol": "IRCTC",
+     "title": "Board Meeting Intimation for For Consideration Of Declaration Of Interim Dividend For FY 2026-27, If Any & Record Date Thereof; And Closure Of Trading Window.",
+     "summary": "Board meets Dec 28, 2026 to consider interim dividend; record date Jan 1, 2027; trading window closed.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ba08b8f3-256d-47c7-be33-6d287c4c51f2.pdf",
+     "ts": "2026-12-21T18:53:35+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Board meeting notice"
+    },
     {
      "id": "5db5b4f7bced",
      "symbol": "IRCTC",
@@ -8043,39 +8076,6 @@
      "summary": "IRCTC: Railway Board retains opt-out facility for passengers on Vande Bharat trial trains (CC 21/2026, Dec 17).",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=64115443-5aa8-4d94-b1d6-cc7f27e069e9.pdf",
      "ts": "2026-12-18T18:27:37+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "ebe5994af526",
-     "symbol": "IRCTC",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "Please find attached herewith newspaper publication regarding Transfer of Unpaid Dividend/Equity Shares of the Company to IEPF.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f81808a0-9d3e-40b0-8cc2-57c46c0d37bb.pdf",
-     "ts": "2026-12-15T13:24:02+05:30",
-     "category": "dividend",
-     "tier": "routine",
-     "why": "Dividend / record date admin"
-    },
-    {
-     "id": "42ff80817dc1",
-     "symbol": "IRCTC",
-     "title": "Disclosure Of ESG Rating By SES ESG Research Private Limited.",
-     "summary": "SES ESG assigns IRCTC independent ESG rating of 64.2, received Dec 14, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e5fc3f4a-4e35-4a6b-a3bc-60f09e055baa.pdf",
-     "ts": "2026-12-15T13:09:40+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "001378aea569",
-     "symbol": "IRCTC",
-     "title": "Broad Guidelines For Management Of Onboard Catering Services In Vande Bharat Trains On Trial Basis.",
-     "summary": "IRCTC: Railway Board issues 2-year trial catering guidelines for 39 Vande Bharat trains.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b8650bdd-e889-4894-849c-41408ddc3492.pdf",
-     "ts": "2026-12-04T19:06:08+05:30",
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
@@ -8534,8 +8534,8 @@
     ],
     [
      "2026-12-21",
-     3249.1,
-     1333123
+     3235.0,
+     1444717
     ]
    ],
    "filings": [
@@ -9037,8 +9037,8 @@
     ],
     [
      "2026-12-21",
-     1630.0,
-     78995
+     1630.7,
+     93534
     ]
    ],
    "filings": [
@@ -9529,8 +9529,8 @@
     ],
     [
      "2026-12-21",
-     1402.3,
-     701854
+     1403.6,
+     792525
     ]
    ],
    "filings": [
@@ -9999,8 +9999,8 @@
     ],
     [
      "2026-12-21",
-     5764.0,
-     4290731
+     5762.5,
+     4588122
     ]
    ],
    "filings": [
