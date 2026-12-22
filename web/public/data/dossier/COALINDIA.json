@@ -1,14 +1,14 @@
 {
  "symbol": "COALINDIA",
  "name": "Coal India Ltd",
- "generated_at": "2026-12-21T20:01:42+00:00",
+ "generated_at": "2026-12-22T09:47:27+00:00",
  "about": "Coal India Ltd is mainly engaged in mining and production of Coal and also operates Coal washeries. The major consumers of the company are power and steel sectors. Consumers from other sectors include cement, fertilizers, brick kilns",
  "sector": "Consumable Fuels",
  "price": {
-  "close": 386.9,
-  "change_pct": -0.3,
-  "mcap_cr": 238436.0,
-  "pe": 7.15,
+  "close": 386.95,
+  "change_pct": 0.0,
+  "mcap_cr": 238744.0,
+  "pe": 7.13,
   "roce": 35.0,
   "roe": 28.2
  },

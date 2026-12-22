@@ -1,14 +1,14 @@
 {
  "symbol": "BEL",
  "name": "Bharat Electronics Ltd",
- "generated_at": "2026-12-21T20:01:36+00:00",
+ "generated_at": "2026-12-22T09:47:21+00:00",
  "about": "Incorporated in 1954, Bharat Electronics Ltd manufactures and supplies electronic equipment and systems to the defence sector. Company also has a limited presence in the civilian market",
  "sector": "Aerospace & Defense",
  "price": {
-  "close": 426.15,
-  "change_pct": 1.7,
-  "mcap_cr": 311506.0,
-  "pe": 48.7,
+  "close": 426.35,
+  "change_pct": 0.0,
+  "mcap_cr": 311250.0,
+  "pe": 48.6,
   "roce": 36.4,
   "roe": 27.5
  },
