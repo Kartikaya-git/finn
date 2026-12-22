@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:48:23+00:00",
+ "generated_at": "2026-12-22T17:23:47+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,11 +453,22 @@
     ],
     [
      "2026-12-22",
-     1224.5,
-     6492211
+     1235.0,
+     8968695
     ]
    ],
    "filings": [
+    {
+     "id": "1e70a04549f5",
+     "symbol": "RELIANCE",
+     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+     "summary": "India Ratings reaffirms IND AAA/Stable and IND A1+ ratings for RIL bank loans, commercial paper.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf",
+     "ts": "2026-12-22T21:34:48+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "c349a60374bd",
      "symbol": "RELIANCE",
@@ -501,17 +512,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "ab540cb8894a",
-     "symbol": "RELIANCE",
-     "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
-     "summary": "Reliance receives ₹1.40 crore GST penalty order dated Nov 30 from Jamnagar; to appeal.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82bf33a6-11e7-4136-8c94-f66c46967e26.pdf",
-     "ts": "2026-12-01T16:23:50+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
     }
    ]
   },
@@ -967,8 +967,8 @@
     ],
     [
      "2026-12-22",
-     865.85,
-     18708487
+     864.7,
+     21862271
     ]
    ],
    "filings": [
@@ -1481,8 +1481,8 @@
     ],
     [
      "2026-12-22",
-     1109.9,
-     5951784
+     1118.1,
+     7452609
     ]
    ],
    "filings": [
@@ -1973,8 +1973,8 @@
     ],
     [
      "2026-12-22",
-     301.15,
-     6476892
+     301.9,
+     8010266
     ]
    ],
    "filings": [
@@ -2454,11 +2454,22 @@
     ],
     [
      "2026-12-22",
-     4259.1,
-     1285834
+     4259.0,
+     1595198
     ]
    ],
    "filings": [
+    {
+     "id": "ed4ccb560a06",
+     "symbol": "LT",
+     "title": "Announcement under Regulation 30 (LODR)-Acquisition",
+     "summary": "L&T buys remaining 49% in L&T-MHI Boilers (₹561.55 Cr) and Turbine Generators (₹99.95 Cr), making both wholly owned.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=059feb5e-698d-422d-9d6f-af3b6e92bbad.pdf",
+     "ts": "2026-12-22T17:21:46+05:30",
+     "category": "M&A",
+     "tier": "card",
+     "why": "Acquisition / restructuring"
+    },
     {
      "id": "a4a911ebe5b3",
      "symbol": "LT",
@@ -2502,17 +2513,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "5bddaa5ccf2c",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-     "summary": "CFC Finlease assigns L&T ESG rating 69, Grade B under Good category; company did not engage rater.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e82e276-9f19-487c-b44e-570dd1ea7785.pdf",
-     "ts": "2026-12-14T13:19:05+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -2968,8 +2968,8 @@
     ],
     [
      "2026-12-22",
-     1069.5,
-     3150209
+     1067.7,
+     4225132
     ]
    ],
    "filings": [
@@ -3482,8 +3482,8 @@
     ],
     [
      "2026-12-22",
-     2486.0,
-     372472
+     2485.0,
+     522696
     ]
    ],
    "filings": [
@@ -3974,8 +3974,8 @@
     ],
     [
      "2026-12-22",
-     4772.6,
-     1077878
+     4800.0,
+     1359743
     ]
    ],
    "filings": [
@@ -4477,8 +4477,8 @@
     ],
     [
      "2026-12-22",
-     2146.6,
-     1170168
+     2150.0,
+     1919388
     ]
    ],
    "filings": [
@@ -4991,11 +4991,22 @@
     ],
     [
      "2026-12-22",
-     13601.0,
-     248346
+     13625.0,
+     294911
     ]
    ],
    "filings": [
+    {
+     "id": "05710e03d6d9",
+     "symbol": "MARUTI",
+     "title": "Fire Incident At One Of The Company'S Suppliers",
+     "summary": "Supplier fire: no injuries; FY27 production impact estimated at maximum ~35,000 units.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ad56702-1b5b-4ca5-98d9-11e558b411d6.pdf",
+     "ts": "2026-12-22T17:49:46+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "2c70ab67f71c",
      "symbol": "MARUTI",
@@ -5039,17 +5050,6 @@
      "category": "credit_rating",
      "tier": "routine",
      "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "76efd33bdd46",
-     "symbol": "MARUTI",
-     "title": "Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
-     "summary": "Maruti gets NCLAT notice; CCI matter hearing set for 12 Feb 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=626e490b-c43c-4087-accf-47e1ca411e1d.pdf",
-     "ts": "2026-12-11T15:17:18+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
     }
    ]
   },
@@ -5505,8 +5505,8 @@
     ],
     [
      "2026-12-22",
-     3451.5,
-     589180
+     3459.0,
+     641758
     ]
    ],
    "filings": [
@@ -5997,8 +5997,8 @@
     ],
     [
      "2026-12-22",
-     398.55,
-     25632194
+     397.95,
+     30420867
     ]
    ],
    "filings": [
@@ -6500,8 +6500,8 @@
     ],
     [
      "2026-12-22",
-     7249.0,
-     256563
+     7260.5,
+     304000
     ]
    ],
    "filings": [
@@ -7014,8 +7014,8 @@
     ],
     [
      "2026-12-22",
-     12572.0,
-     175273
+     12605.0,
+     202323
     ]
    ],
    "filings": [
@@ -7528,8 +7528,8 @@
     ],
     [
      "2026-12-22",
-     557.95,
-     1183935
+     559.1,
+     1351318
     ]
    ],
    "filings": [
@@ -8020,8 +8020,8 @@
     ],
     [
      "2026-12-22",
-     429.3,
-     758214
+     429.05,
+     878008
     ]
    ],
    "filings": [
@@ -8534,8 +8534,8 @@
     ],
     [
      "2026-12-22",
-     3228.6,
-     647298
+     3225.2,
+     780086
     ]
    ],
    "filings": [
@@ -9037,8 +9037,8 @@
     ],
     [
      "2026-12-22",
-     1582.9,
-     124128
+     1581.8,
+     142324
     ]
    ],
    "filings": [
@@ -9529,8 +9529,8 @@
     ],
     [
      "2026-12-22",
-     1386.0,
-     927050
+     1383.2,
+     1050245
     ]
    ],
    "filings": [
@@ -9999,8 +9999,8 @@
     ],
     [
      "2026-12-22",
-     5746.5,
-     898708
+     5750.0,
+     1105307
     ]
    ],
    "filings": [
