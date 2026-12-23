@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-22T17:50:43+00:00",
+ "generated_at": "2026-12-23T09:31:21+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-13",
-     1317.0,
-     10932589
-    ],
     [
      "2026-08-14",
      1310.0,
@@ -455,6 +450,11 @@
      "2026-12-22",
      1235.0,
      8968695
+    ],
+    [
+     "2026-12-23",
+     1230.5,
+     4248405
     ]
    ],
    "filings": [
@@ -520,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-13",
-     725.0,
-     25134400
-    ],
     [
      "2026-08-14",
      727.0,
@@ -969,6 +964,11 @@
      "2026-12-22",
      864.7,
      21862271
+    ],
+    [
+     "2026-12-23",
+     862.2,
+     15954969
     ]
    ],
    "filings": [
@@ -1034,11 +1034,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-13",
-     1175.0,
-     6944616
-    ],
     [
      "2026-08-14",
      1169.2,
@@ -1483,9 +1478,25 @@
      "2026-12-22",
      1118.1,
      7452609
+    ],
+    [
+     "2026-12-23",
+     1104.6,
+     3480783
     ]
    ],
    "filings": [
+    {
+     "id": "285bdd41362a",
+     "symbol": "INFY",
+     "title": "Internal Reorganization Of Step-Down Subsidiaries",
+     "summary": "Infosys step-down subsidiary merges Optimum CAN, OptimumTech, TSC into Optimum Healthcare IT; no cash, internal reorg.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=966fe6c0-092e-4922-8f3d-74601646e2f9.pdf",
+     "ts": "2026-12-23T10:09:43+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "4d46feaaaeac",
      "symbol": "INFY",
@@ -1507,17 +1518,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "90f33dbaaba2",
-     "symbol": "INFY",
-     "title": "Infosys And TITAN Group Enter Strategic Collaboration To Drive AI-Led Digital Transformation",
-     "summary": "Infosys and TITAN Group announce strategic collaboration for AI-led digital transformation across global operations.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=996e313e-8028-4939-8529-63d1aa38851f.pdf",
-     "ts": "2026-12-08T15:30:31+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -1526,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-13",
-     278.5,
-     14852498
-    ],
     [
      "2026-08-14",
      278.2,
@@ -1975,6 +1970,11 @@
      "2026-12-22",
      301.9,
      8010266
+    ],
+    [
+     "2026-12-23",
+     304.95,
+     7281069
     ]
    ],
    "filings": [
@@ -2007,11 +2007,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-13",
-     4070.7,
-     2787810
-    ],
     [
      "2026-08-14",
      4057.0,
@@ -2456,6 +2451,11 @@
      "2026-12-22",
      4259.0,
      1595198
+    ],
+    [
+     "2026-12-23",
+     4284.2,
+     885221
     ]
    ],
    "filings": [
@@ -2521,11 +2521,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-13",
-     1090.8,
-     2679176
-    ],
     [
      "2026-08-14",
      1087.0,
@@ -2970,6 +2965,11 @@
      "2026-12-22",
      1067.7,
      4225132
+    ],
+    [
+     "2026-12-23",
+     1081.5,
+     3256228
     ]
    ],
    "filings": [
@@ -3035,11 +3035,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-13",
-     2755.5,
-     630367
-    ],
     [
      "2026-08-14",
      2696.3,
@@ -3484,6 +3479,11 @@
      "2026-12-22",
      2485.0,
      522696
+    ],
+    [
+     "2026-12-23",
+     2536.0,
+     1022320
     ]
    ],
    "filings": [
@@ -3527,11 +3527,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-13",
-     5063.7,
-     586034
-    ],
     [
      "2026-08-14",
      5056.2,
@@ -3976,6 +3971,11 @@
      "2026-12-22",
      4800.0,
      1359743
+    ],
+    [
+     "2026-12-23",
+     4840.0,
+     869975
     ]
    ],
    "filings": [
@@ -4030,11 +4030,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-13",
-     1932.0,
-     1428260
-    ],
     [
      "2026-08-14",
      1930.0,
@@ -4479,6 +4474,11 @@
      "2026-12-22",
      2150.0,
      1919388
+    ],
+    [
+     "2026-12-23",
+     2159.9,
+     1181960
     ]
    ],
    "filings": [
@@ -4544,11 +4544,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-13",
-     13905.0,
-     280440
-    ],
     [
      "2026-08-14",
      13834.0,
@@ -4993,6 +4988,11 @@
      "2026-12-22",
      13625.0,
      294911
+    ],
+    [
+     "2026-12-23",
+     13345.0,
+     402129
     ]
    ],
    "filings": [
@@ -5058,11 +5058,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-13",
-     4070.0,
-     406021
-    ],
     [
      "2026-08-14",
      4060.0,
@@ -5507,6 +5502,11 @@
      "2026-12-22",
      3459.0,
      641758
+    ],
+    [
+     "2026-12-23",
+     3455.2,
+     143634
     ]
    ],
    "filings": [
@@ -5550,11 +5550,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-13",
-     318.0,
-     28366766
-    ],
     [
      "2026-08-14",
      318.5,
@@ -5999,6 +5994,11 @@
      "2026-12-22",
      397.95,
      30420867
+    ],
+    [
+     "2026-12-23",
+     409.3,
+     15630642
     ]
    ],
    "filings": [
@@ -6053,11 +6053,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-13",
-     9297.0,
-     218808
-    ],
     [
      "2026-08-14",
      9240.0,
@@ -6502,6 +6497,11 @@
      "2026-12-22",
      7260.5,
      304000
+    ],
+    [
+     "2026-12-23",
+     7143.5,
+     236495
     ]
    ],
    "filings": [
@@ -6567,11 +6567,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-13",
-     14035.0,
-     462157
-    ],
     [
      "2026-08-14",
      14130.0,
@@ -7016,6 +7011,11 @@
      "2026-12-22",
      12605.0,
      202323
+    ],
+    [
+     "2026-12-23",
+     12393.0,
+     396726
     ]
    ],
    "filings": [
@@ -7081,11 +7081,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-13",
-     620.5,
-     1133291
-    ],
     [
      "2026-08-14",
      614.0,
@@ -7530,6 +7525,11 @@
      "2026-12-22",
      559.1,
      1351318
+    ],
+    [
+     "2026-12-23",
+     558.2,
+     662659
     ]
    ],
    "filings": [
@@ -7573,11 +7573,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-13",
-     504.45,
-     1383530
-    ],
     [
      "2026-08-14",
      497.5,
@@ -8022,6 +8017,11 @@
      "2026-12-22",
      429.05,
      878008
+    ],
+    [
+     "2026-12-23",
+     431.05,
+     557029
     ]
    ],
    "filings": [
@@ -8087,11 +8087,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-13",
-     2990.0,
-     833426
-    ],
     [
      "2026-08-14",
      2978.0,
@@ -8536,6 +8531,11 @@
      "2026-12-22",
      3225.2,
      780086
+    ],
+    [
+     "2026-12-23",
+     3192.7,
+     491314
     ]
    ],
    "filings": [
@@ -8590,11 +8590,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-13",
-     1701.8,
-     188849
-    ],
     [
      "2026-08-14",
      1723.2,
@@ -9039,6 +9034,11 @@
      "2026-12-22",
      1581.8,
      142324
+    ],
+    [
+     "2026-12-23",
+     1604.2,
+     303790
     ]
    ],
    "filings": [
@@ -9082,11 +9082,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-13",
-     1350.0,
-     833682
-    ],
     [
      "2026-08-14",
      1344.4,
@@ -9531,9 +9526,25 @@
      "2026-12-22",
      1383.2,
      1050245
+    ],
+    [
+     "2026-12-23",
+     1378.2,
+     612164
     ]
    ],
    "filings": [
+    {
+     "id": "24808e4856bd",
+     "symbol": "CDSL",
+     "title": "Press Release",
+     "summary": "CDSL becomes Asia's first listed depository to cross 20 crore demat accounts.",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf",
+     "ts": "2026-12-23T13:26:07+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "54607ec5c6e1",
      "symbol": "CDSL",
@@ -9552,11 +9563,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-13",
-     4945.0,
-     1708427
-    ],
     [
      "2026-08-14",
      5029.9,
@@ -10001,6 +10007,11 @@
      "2026-12-22",
      5750.0,
      1105307
+    ],
+    [
+     "2026-12-23",
+     5719.0,
+     444973
     ]
    ],
    "filings": [
