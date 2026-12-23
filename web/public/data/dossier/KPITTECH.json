@@ -1,14 +1,14 @@
 {
  "symbol": "KPITTECH",
  "name": "KPIT Technologies Ltd",
- "generated_at": "2026-12-23T09:29:41+00:00",
+ "generated_at": "2026-12-23T16:50:29+00:00",
  "about": "KPIT is a global technology company with software solutions that will help mobility leapfrog towards autonomous, clean, smart and connected future. With 13000+ Automobelievers across the globe, specializing in embedded software, AI & Digital solutions, KPIT enables customers accelerate implementation of next generation mobility technologies . With development centers in Europe, USA, Japan, China, Thailand and India",
  "sector": "IT - Software",
  "price": {
-  "close": 558.2,
-  "change_pct": -0.2,
-  "mcap_cr": 15296.0,
-  "pe": 26.5,
+  "close": 552.8,
+  "change_pct": -1.1,
+  "mcap_cr": 15155.0,
+  "pe": 26.3,
   "roce": 26.3,
   "roe": 20.9
  },

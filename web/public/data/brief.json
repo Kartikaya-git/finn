@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:31:21+00:00",
+ "generated_at": "2026-12-23T16:52:09+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,11 +453,22 @@
     ],
     [
      "2026-12-23",
-     1230.5,
-     4248405
+     1235.0,
+     6898926
     ]
    ],
    "filings": [
+    {
+     "id": "ffb9d5bce050",
+     "symbol": "RELIANCE",
+     "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+     "summary": "After inter-se promoter transfer of 78.55 crore shares, Network18 becomes direct subsidiary of Reliance Industries.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=032487df-20a9-43e0-9931-881930d6b88f.pdf",
+     "ts": "2026-12-23T20:40:50+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "1e70a04549f5",
      "symbol": "RELIANCE",
@@ -501,17 +512,6 @@
      "category": "litigation",
      "tier": "card",
      "why": "Legal / regulatory action"
-    },
-    {
-     "id": "49725dba4bf9",
-     "symbol": "RELIANCE",
-     "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
-     "summary": "RIL to pay ₹16,371 crore settling KG D6 gas migration claims with GoI; two instalments by Apr 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
-     "ts": "2026-12-11T11:53:39+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -967,8 +967,8 @@
     ],
     [
      "2026-12-23",
-     862.2,
-     15954969
+     865.0,
+     20302594
     ]
    ],
    "filings": [
@@ -1481,8 +1481,8 @@
     ],
     [
      "2026-12-23",
-     1104.6,
-     3480783
+     1106.0,
+     4807322
     ]
    ],
    "filings": [
@@ -1973,8 +1973,8 @@
     ],
     [
      "2026-12-23",
-     304.95,
-     7281069
+     303.9,
+     11819257
     ]
    ],
    "filings": [
@@ -2454,8 +2454,8 @@
     ],
     [
      "2026-12-23",
-     4284.2,
-     885221
+     4285.4,
+     1164393
     ]
    ],
    "filings": [
@@ -2488,28 +2488,6 @@
      "summary": "L&T announces demise of Chairman Emeritus A.M. Naik on December 16, 2026.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d31dcc6a-4db3-4396-9049-13cb058b52ea.pdf",
      "ts": "2026-12-17T14:03:20+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "064bd4c1b422",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR)-Diversification / Disinvestment",
-     "summary": "L&T completes sale of entire L&T Metro Rail (Hyderabad) stake to HMRL on Dec 15, 2026; unit ceases subsidiary.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
-     "ts": "2026-12-15T21:35:43+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "bc4943aa68a5",
-     "symbol": "LT",
-     "title": "Execution Of Shareholders'' Agreement And Share Subscription Agreement By Vyoma.AI Limited And Its Subsidiary, LTN Compute Private Limited, With NVIDIA Corporation And Allotment Of Shares Subscribed",
-     "summary": "NVIDIA invests ₹218.60 Cr in L&T's LTN Compute for 14.04%; Vyoma holds 85.96%.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf",
-     "ts": "2026-12-14T20:17:14+05:30",
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
@@ -2968,8 +2946,8 @@
     ],
     [
      "2026-12-23",
-     1081.5,
-     3256228
+     1087.0,
+     4143395
     ]
    ],
    "filings": [
@@ -3482,8 +3460,8 @@
     ],
     [
      "2026-12-23",
-     2536.0,
-     1022320
+     2515.0,
+     1383838
     ]
    ],
    "filings": [
@@ -3974,8 +3952,8 @@
     ],
     [
      "2026-12-23",
-     4840.0,
-     869975
+     4845.0,
+     1119148
     ]
    ],
    "filings": [
@@ -4477,8 +4455,8 @@
     ],
     [
      "2026-12-23",
-     2159.9,
-     1181960
+     2154.0,
+     1850235
     ]
    ],
    "filings": [
@@ -4991,8 +4969,8 @@
     ],
     [
      "2026-12-23",
-     13345.0,
-     402129
+     13450.0,
+     528561
     ]
    ],
    "filings": [
@@ -5505,11 +5483,22 @@
     ],
     [
      "2026-12-23",
-     3455.2,
-     143634
+     3466.0,
+     190519
     ]
    ],
    "filings": [
+    {
+     "id": "492de932a950",
+     "symbol": "DMART",
+     "title": "Store Opening Intimation",
+     "summary": "Opens new store at Arcot, Ranipet (Tamil Nadu); total store count rises to 524.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a65187f-d69f-4122-9935-42554300fabe.pdf",
+     "ts": "2026-12-23T17:41:51+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "69dc03ef91eb",
      "symbol": "DMART",
@@ -5531,17 +5520,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "2888bc12524e",
-     "symbol": "DMART",
-     "title": "Intimation of Repayment of Commercial Paper (CP)",
-     "summary": "Avenue Supermarts redeems 6,000 commercial papers worth ₹300 crore at maturity on 7 December 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23050ed3-14a3-46b9-b386-accbc47d3595.pdf",
-     "ts": "2026-12-07T18:07:58+05:30",
-     "category": "fund_raise",
-     "tier": "routine",
-     "why": "Debt repaid / proceeds monitoring"
     }
    ]
   },
@@ -5997,11 +5975,22 @@
     ],
     [
      "2026-12-23",
-     409.3,
-     15630642
+     410.5,
+     21188303
     ]
    ],
    "filings": [
+    {
+     "id": "eba746bdf675",
+     "symbol": "ETERNAL",
+     "title": "ESG Rating",
+     "summary": "SES ESG Research assigns Eternal ESG rating of 69.5 for FY2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=284a56b8-916d-4ff7-a1d4-2bf1409f82fc.pdf",
+     "ts": "2026-12-23T19:50:58+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "10dd8eadda84",
      "symbol": "ETERNAL",
@@ -6034,17 +6023,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "65a152cefde1",
-     "symbol": "ETERNAL",
-     "title": "General Updates",
-     "summary": "NSE assigns Eternal ESG rating 77.00 (Leader) for FY2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c58ab40b-544e-45bf-af59-5755223a8ac6.pdf",
-     "ts": "2026-12-01T16:26:19+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -6500,8 +6478,8 @@
     ],
     [
      "2026-12-23",
-     7143.5,
-     236495
+     7145.0,
+     316218
     ]
    ],
    "filings": [
@@ -7014,8 +6992,8 @@
     ],
     [
      "2026-12-23",
-     12393.0,
-     396726
+     12420.0,
+     449652
     ]
    ],
    "filings": [
@@ -7528,8 +7506,8 @@
     ],
     [
      "2026-12-23",
-     558.2,
-     662659
+     552.8,
+     839354
     ]
    ],
    "filings": [
@@ -7551,17 +7529,6 @@
      "summary": "KPIT met investors at Kotak Midcap Conference 2026 on Nov 27; reiterated Oct 28 earnings call, no UPSI.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23349fbc-6c60-4348-baf0-e49bcc65d293.pdf",
      "ts": "2026-11-27T20:00:31+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "49672761efc6",
-     "symbol": "KPITTECH",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "summary": "KPIT to participate in Kotak Midcap Conference 2026, Mumbai on Nov 27; to reiterate Q2 FY27 info.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=24d59434-af12-4d7e-8c5f-f4d4a92c4905.pdf",
-     "ts": "2026-11-23T15:43:39+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -8020,8 +7987,8 @@
     ],
     [
      "2026-12-23",
-     431.05,
-     557029
+     430.25,
+     720470
     ]
    ],
    "filings": [
@@ -8534,8 +8501,8 @@
     ],
     [
      "2026-12-23",
-     3192.7,
-     491314
+     3203.5,
+     716203
     ]
    ],
    "filings": [
@@ -9037,8 +9004,8 @@
     ],
     [
      "2026-12-23",
-     1604.2,
-     303790
+     1604.7,
+     343862
     ]
    ],
    "filings": [
@@ -9529,8 +9496,8 @@
     ],
     [
      "2026-12-23",
-     1378.2,
-     612164
+     1379.9,
+     724792
     ]
    ],
    "filings": [
@@ -10010,8 +9977,8 @@
     ],
     [
      "2026-12-23",
-     5719.0,
-     444973
+     5727.0,
+     542668
     ]
    ],
    "filings": [

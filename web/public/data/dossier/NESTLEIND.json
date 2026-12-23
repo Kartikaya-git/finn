@@ -1,14 +1,14 @@
 {
  "symbol": "NESTLEIND",
  "name": "Nestle India Ltd",
- "generated_at": "2026-12-23T09:30:55+00:00",
+ "generated_at": "2026-12-23T16:51:43+00:00",
  "about": "Nestle India Limited is a subsidiary of Nestle which is a Swiss MNC. The company operates in the Food segment.",
  "sector": "Food Products",
  "price": {
   "close": 1294.1,
   "change_pct": -1.2,
-  "mcap_cr": 248492.0,
-  "pe": 62.5,
+  "mcap_cr": 249543.0,
+  "pe": 62.8,
   "roce": 85.3,
   "roe": 74.2
  },
