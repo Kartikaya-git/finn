@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:47:20+00:00",
+ "generated_at": "2026-12-24T17:01:20+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-24",
-     1228.1,
-     6725141
+     1228.8,
+     9878944
     ]
    ],
    "filings": [
@@ -967,8 +967,8 @@
     ],
     [
      "2026-12-24",
-     860.5,
-     12829085
+     859.8,
+     16988111
     ]
    ],
    "filings": [
@@ -1481,11 +1481,22 @@
     ],
     [
      "2026-12-24",
-     1084.1,
-     5077604
+     1083.5,
+     6393853
     ]
    ],
    "filings": [
+    {
+     "id": "1a6e915e3201",
+     "symbol": "INFY",
+     "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations",
+     "summary": "Stater Belgium, Infosys stepdown subsidiary, forms JV with HypoPass CV; acquires 10% for EUR 25,000 via service-fee conversion.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=42898a8b-c13f-49b2-a855-e6450b482feb.pdf",
+     "ts": "2026-12-24T20:57:32+05:30",
+     "category": "M&A",
+     "tier": "card",
+     "why": "Acquisition / restructuring"
+    },
     {
      "id": "285bdd41362a",
      "symbol": "INFY",
@@ -1973,8 +1984,8 @@
     ],
     [
      "2026-12-24",
-     296.7,
-     10583193
+     296.5,
+     13595218
     ]
    ],
    "filings": [
@@ -2454,8 +2465,8 @@
     ],
     [
      "2026-12-24",
-     4231.9,
-     872810
+     4220.0,
+     1244688
     ]
    ],
    "filings": [
@@ -2946,8 +2957,8 @@
     ],
     [
      "2026-12-24",
-     1071.4,
-     2815758
+     1075.0,
+     3422323
     ]
    ],
    "filings": [
@@ -3460,11 +3471,22 @@
     ],
     [
      "2026-12-24",
-     2474.0,
-     234356
+     2470.0,
+     285570
     ]
    ],
    "filings": [
+    {
+     "id": "e6f622ed8045",
+     "symbol": "ASIANPAINT",
+     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+     "summary": "SEBI vide its Circular dated 30th January 2026 has decided to open special window for a period of one year from 5th February 2026 to …",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf",
+     "ts": "2026-12-24T16:05:54+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "69a5141c405e",
      "symbol": "ASIANPAINT",
@@ -3486,17 +3508,6 @@
      "category": "pledging",
      "tier": "card",
      "why": "Promoter pledge created / increased"
-    },
-    {
-     "id": "4c7b491cc017",
-     "symbol": "ASIANPAINT",
-     "title": "ESG Rating",
-     "summary": "CFC Finlease assigns Asian Paints ESG rating 75, 'Very Good' category, an improvement.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
-     "ts": "2026-12-10T13:59:39+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -3952,8 +3963,8 @@
     ],
     [
      "2026-12-24",
-     4797.9,
-     310739
+     4776.0,
+     374084
     ]
    ],
    "filings": [
@@ -4455,8 +4466,8 @@
     ],
     [
      "2026-12-24",
-     2140.0,
-     1113858
+     2130.5,
+     1257793
     ]
    ],
    "filings": [
@@ -4969,8 +4980,8 @@
     ],
     [
      "2026-12-24",
-     13230.0,
-     229714
+     13231.0,
+     273822
     ]
    ],
    "filings": [
@@ -5017,17 +5028,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "458e747bc18f",
-     "symbol": "MARUTI",
-     "title": "ESG Rating By SES ESG Research Private Limited",
-     "summary": "SES ESG upgraded Maruti Suzuki's ESG score to 77.6 for FY26 from 76.6 in FY25.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cefcc62b-df93-4b85-afab-632a2c7d3ba8.pdf",
-     "ts": "2026-12-11T16:33:24+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -5483,11 +5483,22 @@
     ],
     [
      "2026-12-24",
-     3417.5,
-     236504
+     3430.0,
+     272539
     ]
    ],
    "filings": [
+    {
+     "id": "97d025691e43",
+     "symbol": "DMART",
+     "title": "Store Opening Intimation",
+     "summary": "New store opened at Hatkesh, Mira Road, Thane; total store count rises to 525.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce1ef649-b795-412b-8847-c22264414983.pdf",
+     "ts": "2026-12-24T18:00:06+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "492de932a950",
      "symbol": "DMART",
@@ -5975,8 +5986,8 @@
     ],
     [
      "2026-12-24",
-     407.05,
-     10191841
+     407.15,
+     11531119
     ]
    ],
    "filings": [
@@ -6478,8 +6489,8 @@
     ],
     [
      "2026-12-24",
-     7084.5,
-     211767
+     7085.0,
+     237313
     ]
    ],
    "filings": [
@@ -6992,8 +7003,8 @@
     ],
     [
      "2026-12-24",
-     12368.0,
-     295082
+     12384.0,
+     334938
     ]
    ],
    "filings": [
@@ -7506,8 +7517,8 @@
     ],
     [
      "2026-12-24",
-     549.15,
-     965247
+     548.0,
+     1192422
     ]
    ],
    "filings": [
@@ -7987,8 +7998,8 @@
     ],
     [
      "2026-12-24",
-     425.95,
-     497097
+     425.35,
+     770626
     ]
    ],
    "filings": [
@@ -8501,8 +8512,8 @@
     ],
     [
      "2026-12-24",
-     3208.9,
-     558376
+     3211.0,
+     671146
     ]
    ],
    "filings": [
@@ -9004,8 +9015,8 @@
     ],
     [
      "2026-12-24",
-     1572.9,
-     103812
+     1570.1,
+     119053
     ]
    ],
    "filings": [
@@ -9496,8 +9507,8 @@
     ],
     [
      "2026-12-24",
-     1367.9,
-     494298
+     1368.0,
+     596655
     ]
    ],
    "filings": [
@@ -9988,8 +9999,8 @@
     ],
     [
      "2026-12-24",
-     5676.5,
-     693286
+     5678.0,
+     810659
     ]
    ],
    "filings": [

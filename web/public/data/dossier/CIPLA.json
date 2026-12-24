@@ -1,14 +1,14 @@
 {
  "symbol": "CIPLA",
  "name": "Cipla Ltd",
- "generated_at": "2026-12-24T09:46:22+00:00",
+ "generated_at": "2026-12-24T17:00:22+00:00",
  "about": "Incorporated in 1935, Cipla Ltd is in the business of manufacturing, developing, and marketing a wide range of branded and generic formulations and APIs",
  "sector": "Pharmaceuticals & Biotechnology",
  "price": {
-  "close": 1535.0,
-  "change_pct": -1.9,
-  "mcap_cr": 123721.0,
-  "pe": 39.8,
+  "close": 1536.6,
+  "change_pct": -1.8,
+  "mcap_cr": 124141.0,
+  "pe": 40.0,
   "roce": 15.5,
   "roe": 11.6
  },
