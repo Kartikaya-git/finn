@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-23T17:44:06+00:00",
+ "generated_at": "2026-12-24T09:47:20+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-14",
-     1310.0,
-     10843167
-    ],
     [
      "2026-08-17",
      1316.0,
@@ -455,6 +450,11 @@
      "2026-12-23",
      1235.0,
      6898926
+    ],
+    [
+     "2026-12-24",
+     1228.1,
+     6725141
     ]
    ],
    "filings": [
@@ -520,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-14",
-     727.0,
-     24763630
-    ],
     [
      "2026-08-17",
      729.0,
@@ -969,9 +964,25 @@
      "2026-12-23",
      865.0,
      20302594
+    ],
+    [
+     "2026-12-24",
+     860.5,
+     12829085
     ]
    ],
    "filings": [
+    {
+     "id": "3a7367b8a39d",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+     "summary": "Allotment of 2,42,242 equity shares under ESOP/RSU; paid-up capital rises to 15,43,65,57,384 shares.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=58acdab2-06e7-47a1-ae08-5017e98a618b.pdf",
+     "ts": "2026-12-24T12:43:28+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "57c5956f4e30",
      "symbol": "HDFCBANK",
@@ -1015,17 +1026,6 @@
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
-    },
-    {
-     "id": "195b3d4341dd",
-     "symbol": "HDFCBANK",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-     "summary": "N. Srinivasan to succeed Gourab Roy as Group Head – Operations, ATM and Administration from January 1, 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
-     "ts": "2026-12-14T20:02:53+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
     }
    ]
   },
@@ -1034,11 +1034,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-14",
-     1169.2,
-     6358999
-    ],
     [
      "2026-08-17",
      1139.9,
@@ -1483,6 +1478,11 @@
      "2026-12-23",
      1106.0,
      4807322
+    ],
+    [
+     "2026-12-24",
+     1084.1,
+     5077604
     ]
    ],
    "filings": [
@@ -1526,11 +1526,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-14",
-     278.2,
-     7941068
-    ],
     [
      "2026-08-17",
      273.05,
@@ -1975,6 +1970,11 @@
      "2026-12-23",
      303.9,
      11819257
+    ],
+    [
+     "2026-12-24",
+     296.7,
+     10583193
     ]
    ],
    "filings": [
@@ -2007,11 +2007,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-14",
-     4057.0,
-     959509
-    ],
     [
      "2026-08-17",
      4086.7,
@@ -2456,6 +2451,11 @@
      "2026-12-23",
      4285.4,
      1164393
+    ],
+    [
+     "2026-12-24",
+     4231.9,
+     872810
     ]
    ],
    "filings": [
@@ -2499,11 +2499,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-14",
-     1087.0,
-     4405191
-    ],
     [
      "2026-08-17",
      1089.3,
@@ -2948,6 +2943,11 @@
      "2026-12-23",
      1087.0,
      4143395
+    ],
+    [
+     "2026-12-24",
+     1071.4,
+     2815758
     ]
    ],
    "filings": [
@@ -3013,11 +3013,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-14",
-     2696.3,
-     688033
-    ],
     [
      "2026-08-17",
      2687.5,
@@ -3462,6 +3457,11 @@
      "2026-12-23",
      2515.0,
      1383838
+    ],
+    [
+     "2026-12-24",
+     2474.0,
+     234356
     ]
    ],
    "filings": [
@@ -3505,11 +3505,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-14",
-     5056.2,
-     600377
-    ],
     [
      "2026-08-17",
      5068.5,
@@ -3954,6 +3949,11 @@
      "2026-12-23",
      4845.0,
      1119148
+    ],
+    [
+     "2026-12-24",
+     4797.9,
+     310739
     ]
    ],
    "filings": [
@@ -4008,11 +4008,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-14",
-     1930.0,
-     918112
-    ],
     [
      "2026-08-17",
      1882.0,
@@ -4457,6 +4452,11 @@
      "2026-12-23",
      2154.0,
      1850235
+    ],
+    [
+     "2026-12-24",
+     2140.0,
+     1113858
     ]
    ],
    "filings": [
@@ -4522,11 +4522,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-14",
-     13834.0,
-     230482
-    ],
     [
      "2026-08-17",
      13760.0,
@@ -4971,6 +4966,11 @@
      "2026-12-23",
      13450.0,
      528561
+    ],
+    [
+     "2026-12-24",
+     13230.0,
+     229714
     ]
    ],
    "filings": [
@@ -5036,11 +5036,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-14",
-     4060.0,
-     364310
-    ],
     [
      "2026-08-17",
      3995.0,
@@ -5485,6 +5480,11 @@
      "2026-12-23",
      3466.0,
      190519
+    ],
+    [
+     "2026-12-24",
+     3417.5,
+     236504
     ]
    ],
    "filings": [
@@ -5528,11 +5528,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-14",
-     318.5,
-     31607227
-    ],
     [
      "2026-08-17",
      318.0,
@@ -5977,6 +5972,11 @@
      "2026-12-23",
      410.5,
      21188303
+    ],
+    [
+     "2026-12-24",
+     407.05,
+     10191841
     ]
    ],
    "filings": [
@@ -6031,11 +6031,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-14",
-     9240.0,
-     131152
-    ],
     [
      "2026-08-17",
      9370.0,
@@ -6480,6 +6475,11 @@
      "2026-12-23",
      7145.0,
      316218
+    ],
+    [
+     "2026-12-24",
+     7084.5,
+     211767
     ]
    ],
    "filings": [
@@ -6545,11 +6545,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-14",
-     14130.0,
-     252808
-    ],
     [
      "2026-08-17",
      14025.0,
@@ -6994,6 +6989,11 @@
      "2026-12-23",
      12420.0,
      449652
+    ],
+    [
+     "2026-12-24",
+     12368.0,
+     295082
     ]
    ],
    "filings": [
@@ -7059,11 +7059,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-14",
-     614.0,
-     715354
-    ],
     [
      "2026-08-17",
      609.0,
@@ -7508,6 +7503,11 @@
      "2026-12-23",
      552.8,
      839354
+    ],
+    [
+     "2026-12-24",
+     549.15,
+     965247
     ]
    ],
    "filings": [
@@ -7540,11 +7540,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-14",
-     497.5,
-     984528
-    ],
     [
      "2026-08-17",
      499.95,
@@ -7989,6 +7984,11 @@
      "2026-12-23",
      430.25,
      720470
+    ],
+    [
+     "2026-12-24",
+     425.95,
+     497097
     ]
    ],
    "filings": [
@@ -8054,11 +8054,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-14",
-     2978.0,
-     1702859
-    ],
     [
      "2026-08-17",
      2946.0,
@@ -8503,6 +8498,11 @@
      "2026-12-23",
      3203.5,
      716203
+    ],
+    [
+     "2026-12-24",
+     3208.9,
+     558376
     ]
    ],
    "filings": [
@@ -8557,11 +8557,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-14",
-     1723.2,
-     246322
-    ],
     [
      "2026-08-17",
      1780.5,
@@ -9006,6 +9001,11 @@
      "2026-12-23",
      1604.7,
      343862
+    ],
+    [
+     "2026-12-24",
+     1572.9,
+     103812
     ]
    ],
    "filings": [
@@ -9049,11 +9049,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-14",
-     1344.4,
-     482964
-    ],
     [
      "2026-08-17",
      1356.8,
@@ -9498,9 +9493,25 @@
      "2026-12-23",
      1379.9,
      724792
+    ],
+    [
+     "2026-12-24",
+     1367.9,
+     494298
     ]
    ],
    "filings": [
+    {
+     "id": "54a8d4c873cc",
+     "symbol": "CDSL",
+     "title": "Press Release",
+     "summary": "CDSL launches Extended eCAS on Dec 24, 2026, adding bank deposit data to investors' consolidated account statement.",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf",
+     "ts": "2026-12-24T11:59:41+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "24808e4856bd",
      "symbol": "CDSL",
@@ -9530,11 +9541,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-14",
-     5029.9,
-     1591235
-    ],
     [
      "2026-08-17",
      5059.0,
@@ -9979,6 +9985,11 @@
      "2026-12-23",
      5727.0,
      542668
+    ],
+    [
+     "2026-12-24",
+     5676.5,
+     693286
     ]
    ],
    "filings": [
