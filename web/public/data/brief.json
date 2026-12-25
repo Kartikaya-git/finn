@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:32:32+00:00",
+ "generated_at": "2026-12-25T09:49:21+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -5992,6 +5992,17 @@
    ],
    "filings": [
     {
+     "id": "e3cba4281813",
+     "symbol": "ETERNAL",
+     "title": "General Updates",
+     "summary": "Eternal receives Dec 24 GST order: ₹50.52 cr tax, ₹42.94 cr interest, ₹5.05 cr penalty for FY23; to appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a1c98ec8-78ce-449d-b9c7-c06fab866244.pdf",
+     "ts": "2026-12-25T10:24:49+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
+    {
      "id": "eba746bdf675",
      "symbol": "ETERNAL",
      "title": "ESG Rating",
@@ -6023,17 +6034,6 @@
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "4fa34a418bf8",
-     "symbol": "ETERNAL",
-     "title": "General Update",
-     "summary": "Eternal opens enterprise AI platform Ether to all enterprises; 5,000+ internal apps built, $200k annual savings.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=75ecfa98-9e1a-4931-8fee-1d98bdc96bd4.pdf",
-     "ts": "2026-12-02T20:34:45+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
