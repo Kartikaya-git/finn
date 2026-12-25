@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:49:21+00:00",
+ "generated_at": "2026-12-25T17:01:34+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -3476,6 +3476,17 @@
     ]
    ],
    "filings": [
+    {
+     "id": "3ff2e0f34abc",
+     "symbol": "ASIANPAINT",
+     "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines & Penalty",
+     "summary": "Dec 24 GST order demands ₹4.79 cr tax and ₹47.92 lakh penalty for FY23; Asian Paints to appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf",
+     "ts": "2026-12-25T15:29:34+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "e6f622ed8045",
      "symbol": "ASIANPAINT",
