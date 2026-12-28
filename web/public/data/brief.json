@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-25T17:29:57+00:00",
+ "generated_at": "2026-12-28T10:46:53+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-17",
-     1316.0,
-     13766096
-    ],
     [
      "2026-08-18",
      1322.0,
@@ -455,6 +450,11 @@
      "2026-12-24",
      1228.8,
      9878944
+    ],
+    [
+     "2026-12-28",
+     1230.4,
+     7561144
     ]
    ],
    "filings": [
@@ -520,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-17",
-     729.0,
-     16490857
-    ],
     [
      "2026-08-18",
      723.0,
@@ -969,6 +964,11 @@
      "2026-12-24",
      859.8,
      16988111
+    ],
+    [
+     "2026-12-28",
+     858.75,
+     15416450
     ]
    ],
    "filings": [
@@ -1034,11 +1034,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-17",
-     1139.9,
-     5994639
-    ],
     [
      "2026-08-18",
      1115.0,
@@ -1483,6 +1478,11 @@
      "2026-12-24",
      1083.5,
      6393853
+    ],
+    [
+     "2026-12-28",
+     1093.3,
+     4077497
     ]
    ],
    "filings": [
@@ -1537,11 +1537,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-17",
-     273.05,
-     13237991
-    ],
     [
      "2026-08-18",
      270.0,
@@ -1986,6 +1981,11 @@
      "2026-12-24",
      296.5,
      13595218
+    ],
+    [
+     "2026-12-28",
+     297.2,
+     30909104
     ]
    ],
    "filings": [
@@ -2018,11 +2018,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-17",
-     4086.7,
-     1167485
-    ],
     [
      "2026-08-18",
      4064.3,
@@ -2467,9 +2462,25 @@
      "2026-12-24",
      4220.0,
      1244688
+    ],
+    [
+     "2026-12-28",
+     4220.0,
+     1518659
     ]
    ],
    "filings": [
+    {
+     "id": "488b555a9e46",
+     "symbol": "LT",
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "summary": "L&T's Vyoma.AI unveils LTN Compute AI platform with NVIDIA as founding investor; plans gigawatt-scale AI factory in India.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d9ec1fb7-7814-416f-a575-6f69b287619b.pdf",
+     "ts": "2026-12-28T09:44:17+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "ed4ccb560a06",
      "symbol": "LT",
@@ -2491,17 +2502,6 @@
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "7fd6b70c5561",
-     "symbol": "LT",
-     "title": "Intimation Regarding The Sad Demise Of Shri A. M. Naik, Chairman Emeritus",
-     "summary": "L&T announces demise of Chairman Emeritus A.M. Naik on December 16, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d31dcc6a-4db3-4396-9049-13cb058b52ea.pdf",
-     "ts": "2026-12-17T14:03:20+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -2510,11 +2510,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-17",
-     1089.3,
-     2455114
-    ],
     [
      "2026-08-18",
      1094.3,
@@ -2959,6 +2954,11 @@
      "2026-12-24",
      1075.0,
      3422323
+    ],
+    [
+     "2026-12-28",
+     1089.7,
+     2534019
     ]
    ],
    "filings": [
@@ -3024,11 +3024,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-17",
-     2687.5,
-     332592
-    ],
     [
      "2026-08-18",
      2628.4,
@@ -3473,6 +3468,11 @@
      "2026-12-24",
      2470.0,
      285570
+    ],
+    [
+     "2026-12-28",
+     2477.9,
+     285874
     ]
    ],
    "filings": [
@@ -3527,11 +3527,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-17",
-     5068.5,
-     640803
-    ],
     [
      "2026-08-18",
      5048.6,
@@ -3976,6 +3971,11 @@
      "2026-12-24",
      4776.0,
      374084
+    ],
+    [
+     "2026-12-28",
+     4791.9,
+     396928
     ]
    ],
    "filings": [
@@ -4030,11 +4030,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-17",
-     1882.0,
-     2359486
-    ],
     [
      "2026-08-18",
      1875.1,
@@ -4479,6 +4474,11 @@
      "2026-12-24",
      2130.5,
      1257793
+    ],
+    [
+     "2026-12-28",
+     2149.0,
+     1662583
     ]
    ],
    "filings": [
@@ -4525,17 +4525,6 @@
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "d000210f58b9",
-     "symbol": "SUNPHARMA",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf",
-     "ts": "2026-12-02T17:17:14+05:30",
-     "category": "dividend",
-     "tier": "routine",
-     "why": "Dividend / record date admin"
     }
    ]
   },
@@ -4544,11 +4533,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-17",
-     13760.0,
-     196744
-    ],
     [
      "2026-08-18",
      13691.0,
@@ -4993,6 +4977,11 @@
      "2026-12-24",
      13231.0,
      273822
+    ],
+    [
+     "2026-12-28",
+     13150.0,
+     256713
     ]
    ],
    "filings": [
@@ -5047,11 +5036,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-17",
-     3995.0,
-     269957
-    ],
     [
      "2026-08-18",
      3981.0,
@@ -5496,6 +5480,11 @@
      "2026-12-24",
      3430.0,
      272539
+    ],
+    [
+     "2026-12-28",
+     3432.0,
+     506854
     ]
    ],
    "filings": [
@@ -5550,11 +5539,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-17",
-     318.0,
-     19430835
-    ],
     [
      "2026-08-18",
      315.9,
@@ -5999,6 +5983,11 @@
      "2026-12-24",
      407.15,
      11531119
+    ],
+    [
+     "2026-12-28",
+     412.15,
+     17798675
     ]
    ],
    "filings": [
@@ -6053,11 +6042,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-17",
-     9370.0,
-     253528
-    ],
     [
      "2026-08-18",
      9139.0,
@@ -6502,6 +6486,11 @@
      "2026-12-24",
      7085.0,
      237313
+    ],
+    [
+     "2026-12-28",
+     7100.0,
+     214553
     ]
    ],
    "filings": [
@@ -6548,17 +6537,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "585d39aca030",
-     "symbol": "POLYCAB",
-     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-     "summary": "Investor meets: FACT Capital and Dolat Capital on Dec 11, Sohum AMC on Dec 15, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e4e93bb2-196f-45ab-843d-118787ff7080.pdf",
-     "ts": "2026-12-05T18:23:37+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -6567,11 +6545,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-17",
-     14025.0,
-     209793
-    ],
     [
      "2026-08-18",
      14150.0,
@@ -7016,6 +6989,11 @@
      "2026-12-24",
      12384.0,
      334938
+    ],
+    [
+     "2026-12-28",
+     12325.0,
+     272482
     ]
    ],
    "filings": [
@@ -7081,11 +7059,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-17",
-     609.0,
-     1000730
-    ],
     [
      "2026-08-18",
      596.65,
@@ -7530,6 +7503,11 @@
      "2026-12-24",
      548.0,
      1192422
+    ],
+    [
+     "2026-12-28",
+     541.0,
+     1346044
     ]
    ],
    "filings": [
@@ -7543,17 +7521,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "6e788f9e244c",
-     "symbol": "KPITTECH",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "KPIT met investors at Kotak Midcap Conference 2026 on Nov 27; reiterated Oct 28 earnings call, no UPSI.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23349fbc-6c60-4348-baf0-e49bcc65d293.pdf",
-     "ts": "2026-11-27T20:00:31+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -7562,11 +7529,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-17",
-     499.95,
-     670857
-    ],
     [
      "2026-08-18",
      493.05,
@@ -8011,63 +7973,68 @@
      "2026-12-24",
      425.35,
      770626
+    ],
+    [
+     "2026-12-28",
+     423.6,
+     818984
     ]
    ],
    "filings": [
     {
-     "id": "1bfc2dfce51f",
+     "id": "70906fbe1c0a",
      "symbol": "IRCTC",
-     "title": "Closure of Trading Window",
-     "summary": "Board meets Dec 28, 2026 to consider FY27 interim dividend; record date Jan 1, 2027; trading window closed.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=574edd72-c0c8-4449-9c5a-2b363d79e934.pdf",
-     "ts": "2026-12-21T19:15:17+05:30",
-     "category": "insider_trading",
-     "tier": "routine",
-     "why": "Trading window closure"
-    },
-    {
-     "id": "0c153648121f",
-     "symbol": "IRCTC",
-     "title": "Corporate Action-Board to consider Dividend",
-     "summary": "Board meets Dec 28, 2026 to consider interim dividend; record date Jan 1, 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=706ed5dd-34d0-4fef-bd8c-947c56f8581d.pdf",
-     "ts": "2026-12-21T19:03:56+05:30",
+     "title": "Communication Regarding Tax Deducted At Source (TDS) On Interim Dividend For The Financial Year 2026-27.",
+     "summary": "TDS details on ₹6 interim dividend for FY27; record date Jan 1, 2027; exemption documents required.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=844f430d-c488-40e1-9a6b-4a62336eaa1b.pdf",
+     "ts": "2026-12-28T12:58:16+05:30",
      "category": "dividend",
      "tier": "routine",
      "why": "Dividend / record date admin"
     },
     {
-     "id": "b6635506a096",
+     "id": "da4dfe1642e2",
      "symbol": "IRCTC",
-     "title": "Board Meeting Intimation for For Consideration Of Declaration Of Interim Dividend For FY 2026-27, If Any & Record Date Thereof; And Closure Of Trading Window.",
-     "summary": "Board meets Dec 28, 2026 to consider interim dividend; record date Jan 1, 2027; trading window closed.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ba08b8f3-256d-47c7-be33-6d287c4c51f2.pdf",
-     "ts": "2026-12-21T18:53:35+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Board meeting notice"
+     "title": "Board Comments On Fines Levied By The Exchanges For Non-Compliances Of Certain Regulations Of SEBI (LODR) Regulations, 2015.",
+     "summary": "Board notes ₹12,15,400 fines each by BSE, NSE for SEBI LODR non-compliance; seeks independent director appointments.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=81366bcf-2d71-4829-b2dd-584aada3cdba.pdf",
+     "ts": "2026-12-28T12:33:03+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
     },
     {
-     "id": "5db5b4f7bced",
+     "id": "62082b36e414",
      "symbol": "IRCTC",
-     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-     "summary": "IRCTC signs MoU with QCI for pan-India third-party customer satisfaction survey across catering, hospitality network.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d83a40fb-24cd-48a5-9b36-d54d94e489af.pdf",
-     "ts": "2026-12-19T14:43:46+05:30",
-     "category": "press_release",
+     "title": "Corporate Action-Board approves Dividend",
+     "summary": "Declared ₹6 interim dividend per share (300%) for FY27; record date Jan 1, 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88f8a112-77d3-4574-8b98-fd78649a2c19.pdf",
+     "ts": "2026-12-28T12:30:57+05:30",
+     "category": "dividend",
      "tier": "routine",
-     "why": "Press release"
+     "why": "Dividend / record date admin"
     },
     {
-     "id": "7f4b6fccfeaf",
+     "id": "09da62927966",
      "symbol": "IRCTC",
-     "title": "Review Of Default Opt-In Facility In Vande Bharat Trains Selected To Be Managed Under Trial.",
-     "summary": "IRCTC: Railway Board retains opt-out facility for passengers on Vande Bharat trial trains (CC 21/2026, Dec 17).",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=64115443-5aa8-4d94-b1d6-cc7f27e069e9.pdf",
-     "ts": "2026-12-18T18:27:37+05:30",
-     "category": "unclassified",
+     "title": "Board Meeting Outcome for Outcome Of The Board Meeting Held On Monday, December 28, 2026.",
+     "summary": "IRCTC board declared ₹6/share interim dividend (300%) for FY27; record date January 1, 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=556755b8-cc72-4c17-8ed9-c5813d36b68a.pdf",
+     "ts": "2026-12-28T12:25:15+05:30",
+     "category": "dividend",
      "tier": "routine",
-     "why": "Procedural filing"
+     "why": "Dividend / record date admin"
+    },
+    {
+     "id": "481dd3c701c1",
+     "symbol": "IRCTC",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "Pradeep Kumar ceases as IRCTC CVO and Senior Management Personnel from Dec 27, 2026 on deputation completion.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab8e3d34-3d6c-4bb8-9db6-3e1a2b84ead4.pdf",
+     "ts": "2026-12-28T10:17:52+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
     }
    ]
   },
@@ -8076,11 +8043,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-17",
-     2946.0,
-     720717
-    ],
     [
      "2026-08-18",
      2942.1,
@@ -8525,6 +8487,11 @@
      "2026-12-24",
      3211.0,
      671146
+    ],
+    [
+     "2026-12-28",
+     3211.0,
+     676203
     ]
    ],
    "filings": [
@@ -8579,11 +8546,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-17",
-     1780.5,
-     532189
-    ],
     [
      "2026-08-18",
      1771.0,
@@ -9028,6 +8990,11 @@
      "2026-12-24",
      1570.1,
      119053
+    ],
+    [
+     "2026-12-28",
+     1556.6,
+     71143
     ]
    ],
    "filings": [
@@ -9071,11 +9038,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-17",
-     1356.8,
-     1012698
-    ],
     [
      "2026-08-18",
      1340.6,
@@ -9520,6 +9482,11 @@
      "2026-12-24",
      1368.0,
      596655
+    ],
+    [
+     "2026-12-28",
+     1337.8,
+     937533
     ]
    ],
    "filings": [
@@ -9563,11 +9530,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-17",
-     5059.0,
-     1827542
-    ],
     [
      "2026-08-18",
      5099.0,
@@ -10012,6 +9974,11 @@
      "2026-12-24",
      5678.0,
      810659
+    ],
+    [
+     "2026-12-28",
+     5614.0,
+     574398
     ]
    ],
    "filings": [
