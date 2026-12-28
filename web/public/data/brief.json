@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:46:53+00:00",
+ "generated_at": "2026-12-28T21:19:44+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -454,7 +454,7 @@
     [
      "2026-12-28",
      1230.4,
-     7561144
+     7562677
     ]
    ],
    "filings": [
@@ -967,8 +967,8 @@
     ],
     [
      "2026-12-28",
-     858.75,
-     15416450
+     857.55,
+     15729408
     ]
    ],
    "filings": [
@@ -1482,7 +1482,7 @@
     [
      "2026-12-28",
      1093.3,
-     4077497
+     4077502
     ]
    ],
    "filings": [
@@ -1985,7 +1985,7 @@
     [
      "2026-12-28",
      297.2,
-     30909104
+     30909537
     ]
    ],
    "filings": [
@@ -2466,7 +2466,7 @@
     [
      "2026-12-28",
      4220.0,
-     1518659
+     1518674
     ]
    ],
    "filings": [
@@ -2958,7 +2958,7 @@
     [
      "2026-12-28",
      1089.7,
-     2534019
+     2534022
     ]
    ],
    "filings": [
@@ -4981,7 +4981,7 @@
     [
      "2026-12-28",
      13150.0,
-     256713
+     256725
     ]
    ],
    "filings": [
@@ -5489,6 +5489,28 @@
    ],
    "filings": [
     {
+     "id": "ad9a74856f16",
+     "symbol": "DMART",
+     "title": "Allotment Of Commercial Paper",
+     "summary": "Avenue Supermarts allots ₹300-cr commercial paper at 7.73%, 88 days, maturing 26 March 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a86ddef-10d6-4b71-b45d-56be2bd8ae59.pdf",
+     "ts": "2026-12-28T18:15:23+05:30",
+     "category": "fund_raise",
+     "tier": "card",
+     "why": "Capital raise"
+    },
+    {
+     "id": "5e8636bb2b6f",
+     "symbol": "DMART",
+     "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+     "summary": "Maharashtra GST order: ₹10.55 cr demand, ₹8.41 cr interest, ₹1.05 cr penalty; appeal planned.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=237c43b4-98d2-446b-bd0c-c4718b8ebb16.pdf",
+     "ts": "2026-12-28T18:08:10+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
+    {
      "id": "97d025691e43",
      "symbol": "DMART",
      "title": "Store Opening Intimation",
@@ -5520,17 +5542,6 @@
      "category": "fund_raise",
      "tier": "card",
      "why": "Capital raise"
-    },
-    {
-     "id": "bfcc1b9e1b32",
-     "symbol": "DMART",
-     "title": "Store Opening Intimation",
-     "summary": "Opened new store at Gotalawadi, Surat on 16 Dec 2026; total stores now 523.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7bfcbddf-0b58-4bbd-895f-a3e197f57d96.pdf",
-     "ts": "2026-12-16T17:27:23+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5987,7 +5998,7 @@
     [
      "2026-12-28",
      412.15,
-     17798675
+     17800076
     ]
    ],
    "filings": [
@@ -7506,8 +7517,8 @@
     ],
     [
      "2026-12-28",
-     541.0,
-     1346044
+     539.9,
+     1353210
     ]
    ],
    "filings": [
@@ -7977,7 +7988,7 @@
     [
      "2026-12-28",
      423.6,
-     818984
+     819082
     ]
    ],
    "filings": [
@@ -8024,17 +8035,6 @@
      "category": "dividend",
      "tier": "routine",
      "why": "Dividend / record date admin"
-    },
-    {
-     "id": "481dd3c701c1",
-     "symbol": "IRCTC",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-     "summary": "Pradeep Kumar ceases as IRCTC CVO and Senior Management Personnel from Dec 27, 2026 on deputation completion.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab8e3d34-3d6c-4bb8-9db6-3e1a2b84ead4.pdf",
-     "ts": "2026-12-28T10:17:52+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
     }
    ]
   },
@@ -9486,7 +9486,7 @@
     [
      "2026-12-28",
      1337.8,
-     937533
+     938911
     ]
    ],
    "filings": [
@@ -9977,8 +9977,8 @@
     ],
     [
      "2026-12-28",
-     5614.0,
-     574398
+     5645.0,
+     586292
     ]
    ],
    "filings": [
