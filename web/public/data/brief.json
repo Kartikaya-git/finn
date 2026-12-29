@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:23:33+00:00",
+ "generated_at": "2026-12-29T18:14:41+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-29",
-     1217.0,
-     9763238
+     1221.0,
+     10326100
     ]
    ],
    "filings": [
@@ -501,17 +501,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "48f697c6eec2",
-     "symbol": "RELIANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-     "summary": "RIL settles KG-D6 gas migration dispute with Govt, paying ₹16,371 crore in two instalments by April 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
-     "ts": "2026-12-11T12:09:40+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
     }
    ]
   },
@@ -967,8 +956,8 @@
     ],
     [
      "2026-12-29",
-     848.9,
-     23281455
+     850.75,
+     24210201
     ]
    ],
    "filings": [
@@ -1481,8 +1470,8 @@
     ],
     [
      "2026-12-29",
-     1083.4,
-     3876547
+     1088.5,
+     4219268
     ]
    ],
    "filings": [
@@ -1518,17 +1507,6 @@
      "category": "results",
      "tier": "routine",
      "why": "Results meeting notice"
-    },
-    {
-     "id": "7212a0b9a049",
-     "symbol": "INFY",
-     "title": "Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm",
-     "summary": "Infosys named Leader in Forrester Wave Infrastructure Outsourcing Services, Q3 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3dc81fdb-2ea6-4219-b001-cce710132936.pdf",
-     "ts": "2026-12-15T15:02:01+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -1984,8 +1962,8 @@
     ],
     [
      "2026-12-29",
-     297.75,
-     13113420
+     298.05,
+     13719240
     ]
    ],
    "filings": [
@@ -2465,8 +2443,8 @@
     ],
     [
      "2026-12-29",
-     4174.8,
-     1006917
+     4187.0,
+     1280991
     ]
    ],
    "filings": [
@@ -2957,8 +2935,8 @@
     ],
     [
      "2026-12-29",
-     1084.5,
-     2996494
+     1090.3,
+     3156103
     ]
    ],
    "filings": [
@@ -3005,17 +2983,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "906033020f61",
-     "symbol": "BAJFINANCE",
-     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-     "summary": "Bajaj Finance allots 49,00,737 shares to BFL Employee Welfare Trust under ESOS 2009 on 3 Dec 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf",
-     "ts": "2026-12-03T15:20:24+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -3471,8 +3438,8 @@
     ],
     [
      "2026-12-29",
-     2442.3,
-     652311
+     2450.0,
+     706212
     ]
    ],
    "filings": [
@@ -3974,8 +3941,8 @@
     ],
     [
      "2026-12-29",
-     4747.9,
-     380992
+     4772.0,
+     433278
     ]
    ],
    "filings": [
@@ -4477,8 +4444,8 @@
     ],
     [
      "2026-12-29",
-     2153.3,
-     2802516
+     2167.5,
+     2952257
     ]
    ],
    "filings": [
@@ -4980,8 +4947,8 @@
     ],
     [
      "2026-12-29",
-     12895.0,
-     394831
+     12963.0,
+     431679
     ]
    ],
    "filings": [
@@ -5483,11 +5450,22 @@
     ],
     [
      "2026-12-29",
-     3406.8,
-     418313
+     3409.5,
+     463920
     ]
    ],
    "filings": [
+    {
+     "id": "4e2ed7776524",
+     "symbol": "DMART",
+     "title": "Intimation of Repayment of Commercial Paper (CP)",
+     "summary": "Avenue Supermarts redeems 10,000 commercial papers worth ₹500 crore on maturity, 29 Dec 2026; outstanding nil.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0cd6bf9-1cdf-4919-aac4-5a36b60bc111.pdf",
+     "ts": "2026-12-29T17:21:35+05:30",
+     "category": "fund_raise",
+     "tier": "routine",
+     "why": "Debt repaid / proceeds monitoring"
+    },
     {
      "id": "ad9a74856f16",
      "symbol": "DMART",
@@ -5531,17 +5509,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "69dc03ef91eb",
-     "symbol": "DMART",
-     "title": "Allotment Of Commercial Paper",
-     "summary": "Avenue Supermarts allots ₹500 crore 90-day commercial paper at 7.83%, maturing 16 March 2027; ICRA A1+.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a5d7ffd3-9be3-410a-8582-ba91576a7a33.pdf",
-     "ts": "2026-12-16T18:01:17+05:30",
-     "category": "fund_raise",
-     "tier": "card",
-     "why": "Capital raise"
     }
    ]
   },
@@ -5997,11 +5964,22 @@
     ],
     [
      "2026-12-29",
-     409.95,
-     15953476
+     412.35,
+     18150691
     ]
    ],
    "filings": [
+    {
+     "id": "2db3c32bcc00",
+     "symbol": "ETERNAL",
+     "title": "General Updates",
+     "summary": "Eternal receives ₹15.44 Cr GST demand plus equal penalty for FY23; plans appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ef19ec2-75b4-47bf-84be-e827cfebb54e.pdf",
+     "ts": "2026-12-29T19:24:43+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "e3cba4281813",
      "symbol": "ETERNAL",
@@ -6034,17 +6012,6 @@
      "category": "credit_rating",
      "tier": "routine",
      "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "1155327ee29a",
-     "symbol": "ETERNAL",
-     "title": "Announcement under Regulation 30 (LODR)-Updates on Acquisition",
-     "summary": "Eternal completes Dec 3 swap: Adonmo shares sold to Mygate; Mygate Series C1 shares acquired.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=00b9ce9f-c3e5-4e40-85ac-2da0e67f92a0.pdf",
-     "ts": "2026-12-04T12:07:18+05:30",
-     "category": "M&A",
-     "tier": "card",
-     "why": "Acquisition / restructuring"
     }
    ]
   },
@@ -6500,8 +6467,8 @@
     ],
     [
      "2026-12-29",
-     7110.0,
-     11451
+     7112.5,
+     480812
     ]
    ],
    "filings": [
@@ -7003,11 +6970,22 @@
     ],
     [
      "2026-12-29",
-     12118.0,
-     264949
+     12120.0,
+     281428
     ]
    ],
    "filings": [
+    {
+     "id": "c4ae5764473b",
+     "symbol": "DIXON",
+     "title": "Announcement Under Regulation 30 Of SEBI LODR- Updates",
+     "summary": "Dixon-HKC Overseas JV ceases as CPs unmet by Dec 31, 2026; LCD module business to run via wholly owned DDTPL.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf",
+     "ts": "2026-12-29T19:16:51+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "e5eef919b9f0",
      "symbol": "DIXON",
@@ -7051,17 +7029,6 @@
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
-    },
-    {
-     "id": "88cfd7b6c954",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "Announcement under Regulation 30 of SEBI LODR- Newspaper Publication regarding completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ceba5b64-c264-4276-940f-10495ddb18d0.pdf",
-     "ts": "2026-12-08T15:01:47+05:30",
-     "category": "postal_ballot",
-     "tier": "routine",
-     "why": "Shareholder vote admin"
     }
    ]
   },
@@ -7517,8 +7484,8 @@
     ],
     [
      "2026-12-29",
-     539.75,
-     36896
+     539.6,
+     781907
     ]
    ],
    "filings": [
@@ -7987,8 +7954,8 @@
     ],
     [
      "2026-12-29",
-     426.6,
-     979962
+     426.65,
+     1004934
     ]
    ],
    "filings": [
@@ -8490,8 +8457,8 @@
     ],
     [
      "2026-12-29",
-     3246.2,
-     742450
+     3264.0,
+     868981
     ]
    ],
    "filings": [
@@ -8993,8 +8960,8 @@
     ],
     [
      "2026-12-29",
-     1580.6,
-     113166
+     1582.2,
+     113232
     ]
    ],
    "filings": [
@@ -9485,11 +9452,22 @@
     ],
     [
      "2026-12-29",
-     1337.0,
-     2969
+     1339.5,
+     725393
     ]
    ],
    "filings": [
+    {
+     "id": "14986ab38bb5",
+     "symbol": "CDSL",
+     "title": "Action(s) taken or orders passed",
+     "summary": "GST department levies ₹11.41 lakh penalty on CDSL; order dated Dec 22, 2026 received Dec 28.",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf",
+     "ts": "2026-12-29T18:22:36+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "54a8d4c873cc",
      "symbol": "CDSL",
@@ -9977,8 +9955,8 @@
     ],
     [
      "2026-12-29",
-     5448.0,
-     1629249
+     5452.0,
+     1669005
     ]
    ],
    "filings": [

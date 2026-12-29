@@ -1,13 +1,13 @@
 {
  "symbol": "BHARTIARTL",
  "name": "Bharti Airtel Ltd",
- "generated_at": "2026-12-29T10:22:32+00:00",
+ "generated_at": "2026-12-29T18:13:41+00:00",
  "about": "Bharti Airtel Ltd is one of the world’s leading providers of telecommunication services with presence in 18 countries representing India, Sri Lanka, 14 countries in Africa.",
  "sector": "Telecom - Services",
  "price": {
-  "close": 1945.7,
-  "change_pct": -0.0,
-  "mcap_cr": 1219430.0,
+  "close": 1954.0,
+  "change_pct": 0.4,
+  "mcap_cr": 1219649.0,
   "pe": 36.5,
   "roce": 17.6,
   "roe": 20.3
