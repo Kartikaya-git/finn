@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-28T21:19:44+00:00",
+ "generated_at": "2026-12-29T10:23:33+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-18",
-     1322.0,
-     10759956
-    ],
     [
      "2026-08-19",
      1311.0,
@@ -455,6 +450,11 @@
      "2026-12-28",
      1230.4,
      7562677
+    ],
+    [
+     "2026-12-29",
+     1217.0,
+     9763238
     ]
    ],
    "filings": [
@@ -520,11 +520,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-18",
-     723.0,
-     18860645
-    ],
     [
      "2026-08-19",
      720.0,
@@ -969,6 +964,11 @@
      "2026-12-28",
      857.55,
      15729408
+    ],
+    [
+     "2026-12-29",
+     848.9,
+     23281455
     ]
    ],
    "filings": [
@@ -1034,11 +1034,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-18",
-     1115.0,
-     9109931
-    ],
     [
      "2026-08-19",
      1119.8,
@@ -1483,6 +1478,11 @@
      "2026-12-28",
      1093.3,
      4077502
+    ],
+    [
+     "2026-12-29",
+     1083.4,
+     3876547
     ]
    ],
    "filings": [
@@ -1537,11 +1537,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-18",
-     270.0,
-     16004656
-    ],
     [
      "2026-08-19",
      267.05,
@@ -1986,6 +1981,11 @@
      "2026-12-28",
      297.2,
      30909537
+    ],
+    [
+     "2026-12-29",
+     297.75,
+     13113420
     ]
    ],
    "filings": [
@@ -2018,11 +2018,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-18",
-     4064.3,
-     1391621
-    ],
     [
      "2026-08-19",
      4041.3,
@@ -2467,6 +2462,11 @@
      "2026-12-28",
      4220.0,
      1518674
+    ],
+    [
+     "2026-12-29",
+     4174.8,
+     1006917
     ]
    ],
    "filings": [
@@ -2510,11 +2510,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-18",
-     1094.3,
-     3490473
-    ],
     [
      "2026-08-19",
      1080.2,
@@ -2959,6 +2954,11 @@
      "2026-12-28",
      1089.7,
      2534022
+    ],
+    [
+     "2026-12-29",
+     1084.5,
+     2996494
     ]
    ],
    "filings": [
@@ -3024,11 +3024,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-18",
-     2628.4,
-     1053786
-    ],
     [
      "2026-08-19",
      2630.8,
@@ -3473,9 +3468,25 @@
      "2026-12-28",
      2477.9,
      285874
+    ],
+    [
+     "2026-12-29",
+     2442.3,
+     652311
     ]
    ],
    "filings": [
+    {
+     "id": "6c0761747708",
+     "symbol": "ASIANPAINT",
+     "title": "Imposition Of Fines & Penalty",
+     "summary": "Asian Paints receives GST demand order: ₹1.01 Cr tax, ₹77.37 L interest, ₹10.06 L penalty; to appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf",
+     "ts": "2026-12-29T13:37:23+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "3ff2e0f34abc",
      "symbol": "ASIANPAINT",
@@ -3508,17 +3519,6 @@
      "category": "pledging",
      "tier": "routine",
      "why": "Pledge released"
-    },
-    {
-     "id": "b054e55aabd2",
-     "symbol": "ASIANPAINT",
-     "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
-     "summary": "Promoter Geetanjali pledges 37.5 lakh Asian Paints shares to Aditya Birla (12.5 lakh) and Bajaj Finance (25 lakh).",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf",
-     "ts": "2026-12-15T14:14:21+05:30",
-     "category": "pledging",
-     "tier": "card",
-     "why": "Promoter pledge created / increased"
     }
    ]
   },
@@ -3527,11 +3527,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-18",
-     5048.6,
-     367785
-    ],
     [
      "2026-08-19",
      5068.0,
@@ -3976,6 +3971,11 @@
      "2026-12-28",
      4791.9,
      396928
+    ],
+    [
+     "2026-12-29",
+     4747.9,
+     380992
     ]
    ],
    "filings": [
@@ -4030,11 +4030,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-18",
-     1875.1,
-     2284662
-    ],
     [
      "2026-08-19",
      1900.0,
@@ -4479,6 +4474,11 @@
      "2026-12-28",
      2149.0,
      1662583
+    ],
+    [
+     "2026-12-29",
+     2153.3,
+     2802516
     ]
    ],
    "filings": [
@@ -4533,11 +4533,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-18",
-     13691.0,
-     276642
-    ],
     [
      "2026-08-19",
      13690.0,
@@ -4982,6 +4977,11 @@
      "2026-12-28",
      13150.0,
      256725
+    ],
+    [
+     "2026-12-29",
+     12895.0,
+     394831
     ]
    ],
    "filings": [
@@ -5036,11 +5036,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-18",
-     3981.0,
-     358418
-    ],
     [
      "2026-08-19",
      3965.0,
@@ -5485,6 +5480,11 @@
      "2026-12-28",
      3432.0,
      506854
+    ],
+    [
+     "2026-12-29",
+     3406.8,
+     418313
     ]
    ],
    "filings": [
@@ -5550,11 +5550,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-18",
-     315.9,
-     18848329
-    ],
     [
      "2026-08-19",
      320.0,
@@ -5999,6 +5994,11 @@
      "2026-12-28",
      412.15,
      17800076
+    ],
+    [
+     "2026-12-29",
+     409.95,
+     15953476
     ]
    ],
    "filings": [
@@ -6053,11 +6053,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-18",
-     9139.0,
-     263223
-    ],
     [
      "2026-08-19",
      9140.0,
@@ -6502,6 +6497,11 @@
      "2026-12-28",
      7100.0,
      214553
+    ],
+    [
+     "2026-12-29",
+     7110.0,
+     11451
     ]
    ],
    "filings": [
@@ -6556,11 +6556,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-18",
-     14150.0,
-     440455
-    ],
     [
      "2026-08-19",
      14462.0,
@@ -7005,6 +7000,11 @@
      "2026-12-28",
      12325.0,
      272482
+    ],
+    [
+     "2026-12-29",
+     12118.0,
+     264949
     ]
    ],
    "filings": [
@@ -7070,11 +7070,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-18",
-     596.65,
-     1739711
-    ],
     [
      "2026-08-19",
      589.1,
@@ -7519,6 +7514,11 @@
      "2026-12-28",
      539.9,
      1353210
+    ],
+    [
+     "2026-12-29",
+     539.75,
+     36896
     ]
    ],
    "filings": [
@@ -7540,11 +7540,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-18",
-     493.05,
-     631728
-    ],
     [
      "2026-08-19",
      488.35,
@@ -7989,6 +7984,11 @@
      "2026-12-28",
      423.6,
      819082
+    ],
+    [
+     "2026-12-29",
+     426.6,
+     979962
     ]
    ],
    "filings": [
@@ -8043,11 +8043,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-18",
-     2942.1,
-     749902
-    ],
     [
      "2026-08-19",
      2953.0,
@@ -8492,6 +8487,11 @@
      "2026-12-28",
      3211.0,
      676203
+    ],
+    [
+     "2026-12-29",
+     3246.2,
+     742450
     ]
    ],
    "filings": [
@@ -8546,11 +8546,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-18",
-     1771.0,
-     240389
-    ],
     [
      "2026-08-19",
      1768.3,
@@ -8995,6 +8990,11 @@
      "2026-12-28",
      1556.6,
      71143
+    ],
+    [
+     "2026-12-29",
+     1580.6,
+     113166
     ]
    ],
    "filings": [
@@ -9038,11 +9038,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-18",
-     1340.6,
-     759440
-    ],
     [
      "2026-08-19",
      1329.0,
@@ -9487,6 +9482,11 @@
      "2026-12-28",
      1337.8,
      938911
+    ],
+    [
+     "2026-12-29",
+     1337.0,
+     2969
     ]
    ],
    "filings": [
@@ -9530,11 +9530,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-18",
-     5099.0,
-     1297155
-    ],
     [
      "2026-08-19",
      5017.0,
@@ -9979,9 +9974,25 @@
      "2026-12-28",
      5645.0,
      586292
+    ],
+    [
+     "2026-12-29",
+     5448.0,
+     1629249
     ]
    ],
    "filings": [
+    {
+     "id": "437999980734",
+     "symbol": "HAL",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "HAL announces superannuation of General Manager (MS) Sandip Barman effective 31 December 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1a1daa9a-360b-4586-ab49-e5aa2b3b60e3.pdf",
+     "ts": "2026-12-29T15:25:04+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "34a8a9a0a8b0",
      "symbol": "HAL",
@@ -10011,28 +10022,6 @@
      "summary": "HAL: GMs (Finance) Santosh Kumar Nayak and K T Venkatesh transferred effective 04.12.2026.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=58285483-d2d9-42a4-8558-f7ed9c38ae8d.pdf",
      "ts": "2026-12-04T17:20:38+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
-    },
-    {
-     "id": "04359fc1224f",
-     "symbol": "HAL",
-     "title": "Genral Updates",
-     "summary": "HAL CMD Kota Ravi gets additional charge of Director (Engineering, R&D) for three months from Dec 1, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ed05f51-eb18-45ef-84d6-99d16d54f477.pdf",
-     "ts": "2026-12-01T13:33:31+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "d974c11afb05",
-     "symbol": "HAL",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-     "summary": "HAL Director (Engineering & R&D) Ajay Kumar Shrivastava ceases on superannuation effective 30 November 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5ed069c-f6e5-48c4-bc41-4e30d60a9f97.pdf",
-     "ts": "2026-11-30T15:42:49+05:30",
      "category": "management_change",
      "tier": "card",
      "why": "Leadership change"
