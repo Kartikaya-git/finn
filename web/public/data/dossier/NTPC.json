@@ -1,14 +1,14 @@
 {
  "symbol": "NTPC",
  "name": "NTPC Ltd",
- "generated_at": "2026-12-30T10:14:03+00:00",
+ "generated_at": "2026-12-30T17:54:31+00:00",
  "about": "NTPC (National Thermal Power Corporation) Ltd along with its subsidiaries/ associates & JVs is primarily involved in generation and sale of bulk power to State power utilities. Other business of the group includes providing consultancy, project management & supervision, energy trading, oil & gas exploration and coal mining.",
  "sector": "Power",
  "price": {
-  "close": 311.05,
-  "change_pct": -1.9,
-  "mcap_cr": 303603.0,
-  "pe": 10.3,
+  "close": 312.3,
+  "change_pct": -1.5,
+  "mcap_cr": 302827.0,
+  "pe": 10.2,
   "roce": 8.92,
   "roe": 15.1
  },

@@ -1,14 +1,14 @@
 {
  "symbol": "SUNPHARMA",
  "name": "Sun Pharmaceutical Industries Ltd",
- "generated_at": "2026-12-30T10:12:24+00:00",
+ "generated_at": "2026-12-30T17:52:51+00:00",
  "about": "Sun Pharmaceutical Industries Ltd is engaged in the business of manufacturing, developing and marketing a wide range of branded and generic formulations and Active Pharma Ingredients (APIs). The company and its subsidiaries has various manufacturing facilities spread across the world with trading and other incidental and related activities extending to global market. It is the largest pharmaceutical company in India.",
  "sector": "Pharmaceuticals & Biotechnology",
  "price": {
-  "close": 2166.4,
-  "change_pct": -0.1,
-  "mcap_cr": 519480.0,
-  "pe": 42.2,
+  "close": 2206.2,
+  "change_pct": 1.8,
+  "mcap_cr": 529341.0,
+  "pe": 43.0,
   "roce": 20.5,
   "roe": 16.0
  },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:14:28+00:00",
+ "generated_at": "2026-12-30T17:54:55+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-30",
-     1203.0,
-     7672675
+     1220.7,
+     21477218
     ]
    ],
    "filings": [
@@ -956,8 +956,8 @@
     ],
     [
      "2026-12-30",
-     832.25,
-     19946652
+     831.8,
+     24627315
     ]
    ],
    "filings": [
@@ -1470,8 +1470,8 @@
     ],
     [
      "2026-12-30",
-     1085.4,
-     3892406
+     1088.0,
+     4812363
     ]
    ],
    "filings": [
@@ -1962,8 +1962,8 @@
     ],
     [
      "2026-12-30",
-     294.8,
-     8540372
+     293.1,
+     11020050
     ]
    ],
    "filings": [
@@ -2443,8 +2443,8 @@
     ],
     [
      "2026-12-30",
-     4179.5,
-     1273610
+     4187.5,
+     1497779
     ]
    ],
    "filings": [
@@ -2935,8 +2935,8 @@
     ],
     [
      "2026-12-30",
-     1085.3,
-     7253295
+     1115.4,
+     13992997
     ]
    ],
    "filings": [
@@ -3438,11 +3438,33 @@
     ],
     [
      "2026-12-30",
-     2416.1,
-     1078108
+     2419.9,
+     1633576
     ]
    ],
    "filings": [
+    {
+     "id": "8d94bac00fd7",
+     "symbol": "ASIANPAINT",
+     "title": "Regulation 30 - Imposition Of Fines & Penalty",
+     "summary": "GST order demands ₹109.56 Cr tax plus ₹10.96 Cr penalty for FY23 excess ITC; company to appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=693460a1-6ed2-4eee-913f-4f8615867676.pdf",
+     "ts": "2026-12-30T17:12:49+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
+    {
+     "id": "d70d79e1206b",
+     "symbol": "ASIANPAINT",
+     "title": "Imposition Of Fines And Penalty",
+     "summary": "Rajasthan GST order demands ₹1.22 Cr tax, ₹82.76 lakh interest, ₹12.23 lakh penalty for FY23 ITC; Asian Paints to appeal.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd22de15-a3dd-47f7-b6da-fc4085090c7f.pdf",
+     "ts": "2026-12-30T16:00:47+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "6c0761747708",
      "symbol": "ASIANPAINT",
@@ -3475,17 +3497,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "69a5141c405e",
-     "symbol": "ASIANPAINT",
-     "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
-     "summary": "Geetanjali Trading released pledges on 12.5 lakh shares with Aditya Birla Capital and 25 lakh with Bajaj Finance, Dec 15.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf",
-     "ts": "2026-12-16T16:32:05+05:30",
-     "category": "pledging",
-     "tier": "routine",
-     "why": "Pledge released"
     }
    ]
   },
@@ -3941,8 +3952,8 @@
     ],
     [
      "2026-12-30",
-     4757.1,
-     680437
+     4795.2,
+     832540
     ]
    ],
    "filings": [
@@ -4444,8 +4455,8 @@
     ],
     [
      "2026-12-30",
-     2166.4,
-     3173970
+     2206.2,
+     4347528
     ]
    ],
    "filings": [
@@ -4947,8 +4958,8 @@
     ],
     [
      "2026-12-30",
-     12981.0,
-     197511
+     12802.0,
+     318836
     ]
    ],
    "filings": [
@@ -5450,11 +5461,22 @@
     ],
     [
      "2026-12-30",
-     3495.0,
-     599541
+     3520.0,
+     640195
     ]
    ],
    "filings": [
+    {
+     "id": "78e0bb3adddd",
+     "symbol": "DMART",
+     "title": "Store Opening Intimation",
+     "summary": "Opens 3 new stores in Madurai, Gadag and Udaipur; total store count rises to 528.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cde21492-f58d-4e92-b94e-2ef26f911797.pdf",
+     "ts": "2026-12-30T17:48:17+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "4e2ed7776524",
      "symbol": "DMART",
@@ -5495,17 +5517,6 @@
      "summary": "New store opened at Hatkesh, Mira Road, Thane; total store count rises to 525.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce1ef649-b795-412b-8847-c22264414983.pdf",
      "ts": "2026-12-24T18:00:06+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
-    },
-    {
-     "id": "492de932a950",
-     "symbol": "DMART",
-     "title": "Store Opening Intimation",
-     "summary": "Opens new store at Arcot, Ranipet (Tamil Nadu); total store count rises to 524.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a65187f-d69f-4122-9935-42554300fabe.pdf",
-     "ts": "2026-12-23T17:41:51+05:30",
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
@@ -5964,8 +5975,8 @@
     ],
     [
      "2026-12-30",
-     413.45,
-     19631514
+     413.5,
+     30639484
     ]
    ],
    "filings": [
@@ -6467,8 +6478,8 @@
     ],
     [
      "2026-12-30",
-     6854.5,
-     912283
+     6749.5,
+     1201312
     ]
    ],
    "filings": [
@@ -6970,8 +6981,8 @@
     ],
     [
      "2026-12-30",
-     11499.0,
-     4267558
+     11400.0,
+     4353546
     ]
    ],
    "filings": [
@@ -7015,17 +7026,6 @@
      "summary": "Dixon held one-on-one investor meetings with Nippon Asset Management and Hudson Bay Capital on Dec 16-17; no UPSI shared.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf",
      "ts": "2026-12-17T13:51:30+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "36e54fc5e5ff",
-     "symbol": "DIXON",
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "summary": "Dixon met Axis Max Life Insurance on 15 Dec 2026; no UPSI shared.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf",
-     "ts": "2026-12-16T14:12:24+05:30",
      "category": "investor_meetings",
      "tier": "routine",
      "why": "Investor meeting schedule"
@@ -7484,8 +7484,8 @@
     ],
     [
      "2026-12-30",
-     539.15,
-     1376381
+     531.85,
+     1719173
     ]
    ],
    "filings": [
@@ -7954,8 +7954,8 @@
     ],
     [
      "2026-12-30",
-     429.05,
-     790313
+     428.8,
+     1030089
     ]
    ],
    "filings": [
@@ -8457,8 +8457,8 @@
     ],
     [
      "2026-12-30",
-     3314.8,
-     1546371
+     3309.5,
+     1896309
     ]
    ],
    "filings": [
@@ -8960,11 +8960,22 @@
     ],
     [
      "2026-12-30",
-     1560.6,
-     111204
+     1559.8,
+     113893
     ]
    ],
    "filings": [
+    {
+     "id": "7f233d85a56c",
+     "symbol": "DEEPAKNTR",
+     "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+     "summary": "Deepak Chem Tech allots 9% OCRPS worth ₹170 cr to WOS Deepak Phenolics (₹130 cr) and Deepak Nitrite (₹40 cr).",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d9eadce1-249d-4fb7-b9a3-9077d4923d46.pdf",
+     "ts": "2026-12-30T18:08:03+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "1196d350eadc",
      "symbol": "DEEPAKNTR",
@@ -9452,8 +9463,8 @@
     ],
     [
      "2026-12-30",
-     1316.1,
-     921997
+     1304.5,
+     1182515
     ]
    ],
    "filings": [
@@ -9955,8 +9966,8 @@
     ],
     [
      "2026-12-30",
-     5419.0,
-     689439
+     5247.5,
+     1309219
     ]
    ],
    "filings": [

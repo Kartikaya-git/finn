@@ -1,14 +1,14 @@
 {
  "symbol": "MAXHEALTH",
  "name": "Max Healthcare Institute Ltd",
- "generated_at": "2026-12-30T10:13:59+00:00",
+ "generated_at": "2026-12-30T17:54:27+00:00",
  "about": "Max Healthcare Institute Limited is primarily engaged in the providing healthcare services through primary care clinics, multi-speciality hospitals / medical centres and super-speciality hospitals providing operation and management, medical services, clinical, radiology, pathology services and related healthcare services.",
  "sector": "Healthcare Services",
  "price": {
-  "close": 1106.8,
-  "change_pct": -0.2,
-  "mcap_cr": 108438.0,
-  "pe": 76.3,
+  "close": 1102.1,
+  "change_pct": -0.6,
+  "mcap_cr": 107313.0,
+  "pe": 75.6,
   "roce": 14.7,
   "roe": 14.7
  },
