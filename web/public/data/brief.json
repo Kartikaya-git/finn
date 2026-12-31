@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:06:01+00:00",
+ "generated_at": "2026-12-31T18:02:14+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2026-12-31",
-     1222.5,
-     5832175
+     1231.0,
+     8057591
     ]
    ],
    "filings": [
@@ -490,17 +490,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "b2eecaecc4ce",
-     "symbol": "RELIANCE",
-     "title": "Media Release",
-     "summary": "Reliance, ONGC Videsh, Repsol sign PDVSA pact for Carabobo 1; target 210,000 bopd from ~7,000.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf",
-     "ts": "2026-12-17T08:22:39+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Press release"
     }
    ]
   },
@@ -956,11 +945,33 @@
     ],
     [
      "2026-12-31",
-     845.35,
-     15811404
+     847.9,
+     18792013
     ]
    ],
    "filings": [
+    {
+     "id": "9ad684275293",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+     "summary": "Kaizad Bharucha superannuates as Deputy Managing Director on Dec 31, 2026; ceases to be KMP.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=98f7bde9-9581-48f7-895e-681a047cdca7.pdf",
+     "ts": "2026-12-31T20:21:52+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
+    {
+     "id": "76a1300d952c",
+     "symbol": "HDFCBANK",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "Gourab Roy superannuated Dec 31, 2026; ceased as Group Head–Operations, ATM & Administration, Senior Management Personnel.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf",
+     "ts": "2026-12-31T18:48:38+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "3a7367b8a39d",
      "symbol": "HDFCBANK",
@@ -993,28 +1004,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "a2b831ca8b07",
-     "symbol": "HDFCBANK",
-     "title": "Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (LODR) Regulations, 2015",
-     "summary": "NSE Sustainability assigns HDFC Bank ESG rating of 73; bank says rating independently prepared, not engaged.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0874c7e4-431d-4726-a008-28f72cb6184f.pdf",
-     "ts": "2026-12-16T16:43:54+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
-    },
-    {
-     "id": "3a0046f1df53",
-     "symbol": "HDFCBANK",
-     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-     "summary": "HDFC Bank appoints Bharat Anand, Anshula Kant, Shanti Lal Jain as independent directors for four years.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd719304-3f1f-455b-9976-63202256a92b.pdf",
-     "ts": "2026-12-15T17:43:35+05:30",
-     "category": "management_change",
-     "tier": "card",
-     "why": "Leadership change"
     }
    ]
   },
@@ -1470,8 +1459,8 @@
     ],
     [
      "2026-12-31",
-     1084.9,
-     5877191
+     1086.4,
+     7008375
     ]
    ],
    "filings": [
@@ -1962,8 +1951,8 @@
     ],
     [
      "2026-12-31",
-     295.9,
-     5602769
+     296.3,
+     6358865
     ]
    ],
    "filings": [
@@ -2443,11 +2432,22 @@
     ],
     [
      "2026-12-31",
-     4184.0,
-     607504
+     4200.0,
+     831116
     ]
    ],
    "filings": [
+    {
+     "id": "f7d16d606553",
+     "symbol": "LT",
+     "title": "Completion Of Business Transfer Agreement With Vyoma.AI Limited (Vyoma), Wholly Owned Subsidiary Of The Company And Share Purchase Agreement Towards Sale Of Entire Stake Held In L&T Network Services Private Limited (LTNSPL) To Vyoma",
+     "summary": "L&T completes data center/cloud business transfer to Vyoma for ₹1,275 Cr and LTNSPL stake sale for ₹15.71 Cr.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7223ca3f-131d-4db1-8238-9425e0144656.pdf",
+     "ts": "2026-12-31T17:04:00+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "488b555a9e46",
      "symbol": "LT",
@@ -2466,17 +2466,6 @@
      "summary": "L&T buys remaining 49% in L&T-MHI Boilers (₹561.55 Cr) and Turbine Generators (₹99.95 Cr), making both wholly owned.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=059feb5e-698d-422d-9d6f-af3b6e92bbad.pdf",
      "ts": "2026-12-22T17:21:46+05:30",
-     "category": "M&A",
-     "tier": "card",
-     "why": "Acquisition / restructuring"
-    },
-    {
-     "id": "a4a911ebe5b3",
-     "symbol": "LT",
-     "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
-     "summary": "L&T issues notice for amalgamation of WOS L&T Power Development into L&T; appointed date April 1, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8019cc79-dd1a-4825-b496-2bef40161b58.pdf",
-     "ts": "2026-12-21T14:32:59+05:30",
      "category": "M&A",
      "tier": "card",
      "why": "Acquisition / restructuring"
@@ -2935,8 +2924,8 @@
     ],
     [
      "2026-12-31",
-     1096.9,
-     4443230
+     1104.1,
+     5230073
     ]
    ],
    "filings": [
@@ -3439,10 +3428,43 @@
     [
      "2026-12-31",
      2451.1,
-     471884
+     573044
     ]
    ],
    "filings": [
+    {
+     "id": "6432e061b7cf",
+     "symbol": "ASIANPAINT",
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "summary": "Board meeting on 19 Jan 2027 to approve Q3/9M FY27 results; trading window closed till 21 Jan.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=44abe0bc-fb2e-4292-98f9-d3a87168e910.pdf",
+     "ts": "2026-12-31T17:42:51+05:30",
+     "category": "investor_meetings",
+     "tier": "routine",
+     "why": "Investor meeting schedule"
+    },
+    {
+     "id": "a6d081da5736",
+     "symbol": "ASIANPAINT",
+     "title": "Board Meeting Intimation for Board Meeting Intimation For Consideration Of Audited Standalone And Unaudited Consolidated Financial Results Of The Company For The Quarter And Nine Months Period Ending 31St December 2026",
+     "summary": "Board meets 19 Jan 2027 for Q3/9M Dec 2026 results; investor call same day; trading window closed till 21 Jan.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33c893f6-e1fc-4864-aa71-ffbf8f419fa7.pdf",
+     "ts": "2026-12-31T17:04:11+05:30",
+     "category": "results",
+     "tier": "routine",
+     "why": "Results meeting notice"
+    },
+    {
+     "id": "d657df167e8f",
+     "symbol": "ASIANPAINT",
+     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+     "summary": "Copies of notice given to the shareholders regarding transfer of equity ....",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cb97ccef-1ba9-4183-aa96-b2c511155cee.pdf",
+     "ts": "2026-12-31T16:17:47+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "8d94bac00fd7",
      "symbol": "ASIANPAINT",
@@ -3464,39 +3486,6 @@
      "category": "litigation",
      "tier": "card",
      "why": "Legal / regulatory action"
-    },
-    {
-     "id": "6c0761747708",
-     "symbol": "ASIANPAINT",
-     "title": "Imposition Of Fines & Penalty",
-     "summary": "Asian Paints receives GST demand order: ₹1.01 Cr tax, ₹77.37 L interest, ₹10.06 L penalty; to appeal.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf",
-     "ts": "2026-12-29T13:37:23+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
-    },
-    {
-     "id": "3ff2e0f34abc",
-     "symbol": "ASIANPAINT",
-     "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines & Penalty",
-     "summary": "Dec 24 GST order demands ₹4.79 cr tax and ₹47.92 lakh penalty for FY23; Asian Paints to appeal.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf",
-     "ts": "2026-12-25T15:29:34+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
-    },
-    {
-     "id": "e6f622ed8045",
-     "symbol": "ASIANPAINT",
-     "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-     "summary": "SEBI vide its Circular dated 30th January 2026 has decided to open special window for a period of one year from 5th February 2026 to …",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cf24fbb-d096-48f1-b528-895430504a6e.pdf",
-     "ts": "2026-12-24T16:05:54+05:30",
-     "category": "press_release",
-     "tier": "routine",
-     "why": "Press release"
     }
    ]
   },
@@ -3952,8 +3941,8 @@
     ],
     [
      "2026-12-31",
-     4714.0,
-     460308
+     4721.0,
+     556014
     ]
    ],
    "filings": [
@@ -4455,8 +4444,8 @@
     ],
     [
      "2026-12-31",
-     2136.2,
-     2317820
+     2136.0,
+     2600095
     ]
    ],
    "filings": [
@@ -4958,8 +4947,8 @@
     ],
     [
      "2026-12-31",
-     12947.0,
-     158874
+     12878.0,
+     188373
     ]
    ],
    "filings": [
@@ -5461,11 +5450,22 @@
     ],
     [
      "2026-12-31",
-     3501.0,
-     148387
+     3480.0,
+     175840
     ]
    ],
    "filings": [
+    {
+     "id": "c0ecf62f1dba",
+     "symbol": "DMART",
+     "title": "Store Opening Intimation",
+     "summary": "Opened 2 new stores in Palakollu, Andhra Pradesh and Uttarahalli, Bengaluru; total store count at 530.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e8da642-ff10-4259-9d8a-948b5f9bb3e7.pdf",
+     "ts": "2026-12-31T18:12:45+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "78e0bb3adddd",
      "symbol": "DMART",
@@ -5509,17 +5509,6 @@
      "category": "litigation",
      "tier": "card",
      "why": "Legal / regulatory action"
-    },
-    {
-     "id": "97d025691e43",
-     "symbol": "DMART",
-     "title": "Store Opening Intimation",
-     "summary": "New store opened at Hatkesh, Mira Road, Thane; total store count rises to 525.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce1ef649-b795-412b-8847-c22264414983.pdf",
-     "ts": "2026-12-24T18:00:06+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5975,11 +5964,22 @@
     ],
     [
      "2026-12-31",
-     413.65,
-     10022931
+     417.0,
+     14130762
     ]
    ],
    "filings": [
+    {
+     "id": "f6072b6fa42a",
+     "symbol": "ETERNAL",
+     "title": "General Updates",
+     "summary": "Eternal gets Dec 31 GST demand order: ₹25.70 cr tax plus ₹2.57 cr penalty; appeal planned.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=08c7aaa6-03a6-443a-a3ec-e7599cffb07d.pdf",
+     "ts": "2026-12-31T20:20:37+05:30",
+     "category": "litigation",
+     "tier": "card",
+     "why": "Legal / regulatory action"
+    },
     {
      "id": "58267f105f51",
      "symbol": "ETERNAL",
@@ -6478,8 +6478,8 @@
     ],
     [
      "2026-12-31",
-     7256.0,
-     3094823
+     7300.0,
+     3310300
     ]
    ],
    "filings": [
@@ -6981,8 +6981,8 @@
     ],
     [
      "2026-12-31",
-     11555.0,
-     551348
+     11699.0,
+     625602
     ]
    ],
    "filings": [
@@ -7484,8 +7484,8 @@
     ],
     [
      "2026-12-31",
-     528.5,
-     814076
+     528.0,
+     893479
     ]
    ],
    "filings": [
@@ -7954,11 +7954,22 @@
     ],
     [
      "2026-12-31",
-     431.0,
-     761529
+     431.8,
+     924573
     ]
    ],
    "filings": [
+    {
+     "id": "5be90d7c6f51",
+     "symbol": "IRCTC",
+     "title": "Disclosure Of ESG Rating By NSE Sustainability Ratings & Analytics Limited.",
+     "summary": "NSE Sustainability assigns IRCTC ESG rating of 66 (Aspiring), independently based on public data.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cb4ab401-e422-4046-894c-880c21247556.pdf",
+     "ts": "2026-12-31T15:57:40+05:30",
+     "category": "credit_rating",
+     "tier": "routine",
+     "why": "Rating reaffirmed or upgraded"
+    },
     {
      "id": "70906fbe1c0a",
      "symbol": "IRCTC",
@@ -7988,17 +7999,6 @@
      "summary": "Declared ₹6 interim dividend per share (300%) for FY27; record date Jan 1, 2027.",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88f8a112-77d3-4574-8b98-fd78649a2c19.pdf",
      "ts": "2026-12-28T12:30:57+05:30",
-     "category": "dividend",
-     "tier": "routine",
-     "why": "Dividend / record date admin"
-    },
-    {
-     "id": "09da62927966",
-     "symbol": "IRCTC",
-     "title": "Board Meeting Outcome for Outcome Of The Board Meeting Held On Monday, December 28, 2026.",
-     "summary": "IRCTC board declared ₹6/share interim dividend (300%) for FY27; record date January 1, 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=556755b8-cc72-4c17-8ed9-c5813d36b68a.pdf",
-     "ts": "2026-12-28T12:25:15+05:30",
      "category": "dividend",
      "tier": "routine",
      "why": "Dividend / record date admin"
@@ -8457,8 +8457,8 @@
     ],
     [
      "2026-12-31",
-     3355.4,
-     846589
+     3378.0,
+     1014241
     ]
    ],
    "filings": [
@@ -8960,8 +8960,8 @@
     ],
     [
      "2026-12-31",
-     1597.8,
-     117584
+     1597.5,
+     139016
     ]
    ],
    "filings": [
@@ -9463,8 +9463,8 @@
     ],
     [
      "2026-12-31",
-     1334.5,
-     867017
+     1340.0,
+     941854
     ]
    ],
    "filings": [
@@ -9977,8 +9977,8 @@
     ],
     [
      "2026-12-31",
-     5384.5,
-     833071
+     5433.0,
+     1023278
     ]
    ],
    "filings": [

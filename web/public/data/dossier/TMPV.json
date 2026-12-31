@@ -1,14 +1,14 @@
 {
  "symbol": "TMPV",
  "name": "Tata Motors Passenger Vehicles Ltd",
- "generated_at": "2026-12-31T10:05:51+00:00",
+ "generated_at": "2026-12-31T18:02:04+00:00",
  "about": "Tata Motors Group is a global automobile manufacturer. Part of the multi-national conglomerate, the Tata group, it offers a wide and diverse portfolio of cars, sports utility vehicles, etc.",
  "sector": "Automobiles",
  "price": {
-  "close": 244.65,
-  "change_pct": -1.9,
-  "mcap_cr": 90419.0,
-  "pe": 19.0,
+  "close": 246.4,
+  "change_pct": -1.2,
+  "mcap_cr": 90750.0,
+  "pe": 19.1,
   "roce": 2.73,
   "roe": 75.7
  },
