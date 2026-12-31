@@ -1,14 +1,14 @@
 {
  "symbol": "ICICIBANK",
  "name": "ICICI Bank Ltd",
- "generated_at": "2026-12-30T18:14:10+00:00",
+ "generated_at": "2026-12-31T10:05:21+00:00",
  "about": "ICICI Bank is the second-largest private sector bank in India offering a diversified portfolio of financial products and services to retail, SME and corporate customers. The Bank has an extensive network of branches, ATMs and other touch-points.The ICICI group has presence in businesses like life and general insurance, housing finance, primary dealership, etc, through its subsidiaries and associates.",
  "sector": "Banks",
  "price": {
-  "close": 1612.0,
-  "change_pct": -1.8,
-  "mcap_cr": 1158762.0,
-  "pe": 19.6,
+  "close": 1627.5,
+  "change_pct": 1.0,
+  "mcap_cr": 1169867.0,
+  "pe": 19.8,
   "roce": 7.18,
   "roe": 15.9
  },
