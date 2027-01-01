@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:37:00+00:00",
+ "generated_at": "2027-01-01T18:43:18+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -453,8 +453,8 @@
     ],
     [
      "2027-01-01",
-     1228.1,
-     5929304
+     1230.7,
+     6679090
     ]
    ],
    "filings": [
@@ -946,7 +946,7 @@
     [
      "2027-01-01",
      842.5,
-     6735746
+     6736993
     ]
    ],
    "filings": [
@@ -1460,7 +1460,7 @@
     [
      "2027-01-01",
      1074.0,
-     4171467
+     4173072
     ]
    ],
    "filings": [
@@ -1951,8 +1951,8 @@
     ],
     [
      "2027-01-01",
-     297.9,
-     6360030
+     297.25,
+     6816192
     ]
    ],
    "filings": [
@@ -2432,8 +2432,8 @@
     ],
     [
      "2027-01-01",
-     4207.0,
-     624108
+     4193.5,
+     652678
     ]
    ],
    "filings": [
@@ -2924,8 +2924,8 @@
     ],
     [
      "2027-01-01",
-     1103.5,
-     2332613
+     1102.0,
+     2474033
     ]
    ],
    "filings": [
@@ -3427,8 +3427,8 @@
     ],
     [
      "2027-01-01",
-     2452.8,
-     191148
+     2451.0,
+     216296
     ]
    ],
    "filings": [
@@ -3941,8 +3941,8 @@
     ],
     [
      "2027-01-01",
-     4745.4,
-     271643
+     4750.0,
+     277339
     ]
    ],
    "filings": [
@@ -4947,11 +4947,22 @@
     ],
     [
      "2027-01-01",
-     13037.0,
-     434471
+     13000.0,
+     447570
     ]
    ],
    "filings": [
+    {
+     "id": "306178999da5",
+     "symbol": "MARUTI",
+     "title": "Maruti Suzuki Production Volume: December 2026",
+     "summary": "Dec 2026 production 159,199 units vs 211,939; supplier fire impact estimated max 35,000 units in FY27.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1b6b0732-e3ff-45f2-b33b-8c7cc3253f95.pdf",
+     "ts": "2027-01-01T16:32:15+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "d89585844e1a",
      "symbol": "MARUTI",
@@ -4984,17 +4995,6 @@
      "category": "press_release",
      "tier": "routine",
      "why": "Press release"
-    },
-    {
-     "id": "e2d4f5fd6336",
-     "symbol": "MARUTI",
-     "title": "Advance Intimation Regarding Price Increase In January 2027",
-     "summary": "Maruti Suzuki to raise select model prices by up to ₹30,000 ex-showroom Delhi from January 2027.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b998e131-8594-426b-b0a8-d8971d8af2b4.pdf",
-     "ts": "2026-12-15T18:10:22+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5451,10 +5451,21 @@
     [
      "2027-01-01",
      3486.5,
-     982562
+     982629
     ]
    ],
    "filings": [
+    {
+     "id": "a754865a161d",
+     "symbol": "DMART",
+     "title": "Board Meeting Intimation for Consideration Of Financial Results",
+     "summary": "Board meeting Jan 9, 2027 to approve unaudited standalone and consolidated Q3/nine-month results ended Dec 31, 2026.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=71116266-149d-465b-a9ef-9cc42019ebb4.pdf",
+     "ts": "2027-01-01T18:43:51+05:30",
+     "category": "results",
+     "tier": "routine",
+     "why": "Results meeting notice"
+    },
     {
      "id": "c0ecf62f1dba",
      "symbol": "DMART",
@@ -5498,17 +5509,6 @@
      "category": "fund_raise",
      "tier": "card",
      "why": "Capital raise"
-    },
-    {
-     "id": "5e8636bb2b6f",
-     "symbol": "DMART",
-     "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
-     "summary": "Maharashtra GST order: ₹10.55 cr demand, ₹8.41 cr interest, ₹1.05 cr penalty; appeal planned.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=237c43b4-98d2-446b-bd0c-c4718b8ebb16.pdf",
-     "ts": "2026-12-28T18:08:10+05:30",
-     "category": "litigation",
-     "tier": "card",
-     "why": "Legal / regulatory action"
     }
    ]
   },
@@ -5965,10 +5965,21 @@
     [
      "2027-01-01",
      417.95,
-     18269961
+     18271497
     ]
    ],
    "filings": [
+    {
+     "id": "04dbe4111960",
+     "symbol": "ETERNAL",
+     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+     "summary": "Eternal grants 6,439,974 stock options under ESOP 2014/2021/2024 at ₹1 exercise price.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93e15b59-2715-411b-9b59-b67599646c2d.pdf",
+     "ts": "2027-01-01T19:00:57+05:30",
+     "category": "unclassified",
+     "tier": "routine",
+     "why": "Procedural filing"
+    },
     {
      "id": "f6072b6fa42a",
      "symbol": "ETERNAL",
@@ -6012,17 +6023,6 @@
      "category": "litigation",
      "tier": "card",
      "why": "Legal / regulatory action"
-    },
-    {
-     "id": "eba746bdf675",
-     "symbol": "ETERNAL",
-     "title": "ESG Rating",
-     "summary": "SES ESG Research assigns Eternal ESG rating of 69.5 for FY2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=284a56b8-916d-4ff7-a1d4-2bf1409f82fc.pdf",
-     "ts": "2026-12-23T19:50:58+05:30",
-     "category": "credit_rating",
-     "tier": "routine",
-     "why": "Rating reaffirmed or upgraded"
     }
    ]
   },
@@ -6479,7 +6479,7 @@
     [
      "2027-01-01",
      7195.0,
-     246261
+     246302
     ]
    ],
    "filings": [
@@ -6981,8 +6981,8 @@
     ],
     [
      "2027-01-01",
-     11650.0,
-     173377
+     11670.0,
+     195632
     ]
    ],
    "filings": [
@@ -7484,8 +7484,8 @@
     ],
     [
      "2027-01-01",
-     530.8,
-     697601
+     530.85,
+     700236
     ]
    ],
    "filings": [
@@ -7954,8 +7954,8 @@
     ],
     [
      "2027-01-01",
-     427.0,
-     491049
+     426.95,
+     491062
     ]
    ],
    "filings": [
@@ -8457,8 +8457,8 @@
     ],
     [
      "2027-01-01",
-     3429.9,
-     1176870
+     3423.0,
+     1197620
     ]
    ],
    "filings": [
@@ -8961,7 +8961,7 @@
     [
      "2027-01-01",
      1623.4,
-     117634
+     117637
     ]
    ],
    "filings": [
@@ -8986,28 +8986,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "efa7a98e54e7",
-     "symbol": "DEEPAKNTR",
-     "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-     "summary": "Investor presentation: H1FY27 revenue ₹57 Bn, phenol utilization 172%, polycarbonate capex underway.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e922fe84-872b-4a4a-b337-574c6014e573.pdf",
-     "ts": "2026-12-02T21:30:08+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
-    },
-    {
-     "id": "5d23d3e808d0",
-     "symbol": "DEEPAKNTR",
-     "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations 2015",
-     "summary": "Analyst/investor meetings in Singapore on December 7-8, 2026; investor presentation uploaded.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b4ca51fd-4f0b-438c-a5cd-f396939d0ed1.pdf",
-     "ts": "2026-12-02T21:26:30+05:30",
-     "category": "investor_meetings",
-     "tier": "routine",
-     "why": "Investor meeting schedule"
     }
    ]
   },
@@ -9464,7 +9442,7 @@
     [
      "2027-01-01",
      1341.3,
-     523798
+     524336
     ]
    ],
    "filings": [
@@ -9977,8 +9955,8 @@
     ],
     [
      "2027-01-01",
-     5377.5,
-     405709
+     5380.5,
+     421674
     ]
    ],
    "filings": [
