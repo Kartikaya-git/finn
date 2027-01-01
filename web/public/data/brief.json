@@ -1,16 +1,11 @@
 {
- "generated_at": "2026-12-31T18:22:49+00:00",
+ "generated_at": "2027-01-01T10:37:00+00:00",
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Ltd",
    "sector": "Petroleum Products",
    "series": [
-    [
-     "2026-08-21",
-     1316.0,
-     5776994
-    ],
     [
      "2026-08-24",
      1309.8,
@@ -455,6 +450,11 @@
      "2026-12-31",
      1231.0,
      8057591
+    ],
+    [
+     "2027-01-01",
+     1228.1,
+     5929304
     ]
    ],
    "filings": [
@@ -498,11 +498,6 @@
    "name": "HDFC Bank Ltd",
    "sector": "Banks",
    "series": [
-    [
-     "2026-08-21",
-     726.95,
-     34193590
-    ],
     [
      "2026-08-24",
      729.0,
@@ -947,6 +942,11 @@
      "2026-12-31",
      847.9,
      18792013
+    ],
+    [
+     "2027-01-01",
+     842.5,
+     6735746
     ]
    ],
    "filings": [
@@ -1012,11 +1012,6 @@
    "name": "Infosys Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-21",
-     1121.0,
-     6478896
-    ],
     [
      "2026-08-24",
      1130.0,
@@ -1461,6 +1456,11 @@
      "2026-12-31",
      1086.4,
      7008375
+    ],
+    [
+     "2027-01-01",
+     1074.0,
+     4171467
     ]
    ],
    "filings": [
@@ -1504,11 +1504,6 @@
    "name": "ITC Ltd",
    "sector": "Diversified FMCG",
    "series": [
-    [
-     "2026-08-21",
-     269.4,
-     8562952
-    ],
     [
      "2026-08-24",
      269.7,
@@ -1953,6 +1948,11 @@
      "2026-12-31",
      296.3,
      6358865
+    ],
+    [
+     "2027-01-01",
+     297.9,
+     6360030
     ]
    ],
    "filings": [
@@ -1985,11 +1985,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": "Construction",
    "series": [
-    [
-     "2026-08-21",
-     4093.0,
-     1284330
-    ],
     [
      "2026-08-24",
      4090.0,
@@ -2434,6 +2429,11 @@
      "2026-12-31",
      4200.0,
      831116
+    ],
+    [
+     "2027-01-01",
+     4207.0,
+     624108
     ]
    ],
    "filings": [
@@ -2477,11 +2477,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": "Finance",
    "series": [
-    [
-     "2026-08-21",
-     1095.0,
-     3197319
-    ],
     [
      "2026-08-24",
      1077.0,
@@ -2926,6 +2921,11 @@
      "2026-12-31",
      1104.1,
      5230073
+    ],
+    [
+     "2027-01-01",
+     1103.5,
+     2332613
     ]
    ],
    "filings": [
@@ -2980,11 +2980,6 @@
    "name": "Asian Paints Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-21",
-     2640.0,
-     340685
-    ],
     [
      "2026-08-24",
      2640.8,
@@ -3429,6 +3424,11 @@
      "2026-12-31",
      2451.1,
      573044
+    ],
+    [
+     "2027-01-01",
+     2452.8,
+     191148
     ]
    ],
    "filings": [
@@ -3494,11 +3494,6 @@
    "name": "Titan Company Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-21",
-     5086.1,
-     399929
-    ],
     [
      "2026-08-24",
      5079.0,
@@ -3943,9 +3938,25 @@
      "2026-12-31",
      4721.0,
      556014
+    ],
+    [
+     "2027-01-01",
+     4745.4,
+     271643
     ]
    ],
    "filings": [
+    {
+     "id": "e608d8634d8f",
+     "symbol": "TITAN",
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "summary": "N E Sridhar, Chief Sustainability Officer and Senior Management Personnel, superannuates effective 1st January 2027.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=410068c7-683d-4c02-b814-8d651f4496b6.pdf",
+     "ts": "2027-01-01T11:11:26+05:30",
+     "category": "management_change",
+     "tier": "card",
+     "why": "Leadership change"
+    },
     {
      "id": "cb9392a838b0",
      "symbol": "TITAN",
@@ -3978,17 +3989,6 @@
      "category": "fund_raise",
      "tier": "card",
      "why": "Capital raise"
-    },
-    {
-     "id": "13e56b830d99",
-     "symbol": "TITAN",
-     "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015 - Issue Of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (Ncds) On Private Placement Basis",
-     "summary": "Titan to issue ₹2,500 crore NCDs via private placement in three tranches; allotment Dec 14, 2026.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524b03dd-bf67-4c99-ba1e-525d106f6f12.pdf",
-     "ts": "2026-12-11T18:14:58+05:30",
-     "category": "fund_raise",
-     "tier": "routine",
-     "why": "Debt repaid / proceeds monitoring"
     }
    ]
   },
@@ -3997,11 +3997,6 @@
    "name": "Sun Pharmaceutical Industries Ltd",
    "sector": "Pharmaceuticals & Biotechnology",
    "series": [
-    [
-     "2026-08-21",
-     1902.4,
-     1521060
-    ],
     [
      "2026-08-24",
      1910.0,
@@ -4446,6 +4441,11 @@
      "2026-12-31",
      2136.0,
      2600095
+    ],
+    [
+     "2027-01-01",
+     2139.0,
+     1435372
     ]
    ],
    "filings": [
@@ -4500,11 +4500,6 @@
    "name": "Maruti Suzuki India Ltd",
    "sector": "Automobiles",
    "series": [
-    [
-     "2026-08-21",
-     13565.0,
-     232674
-    ],
     [
      "2026-08-24",
      13620.0,
@@ -4949,9 +4944,25 @@
      "2026-12-31",
      12878.0,
      188373
+    ],
+    [
+     "2027-01-01",
+     13037.0,
+     434471
     ]
    ],
    "filings": [
+    {
+     "id": "d89585844e1a",
+     "symbol": "MARUTI",
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "summary": "Dec 2026 sales 176,153 units; CY2026 record 2.74 mn; 9M FY27 crosses 2 mn despite supplier fire disruption.",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=108595ad-b357-4e35-ad82-3e33402b4e77.pdf",
+     "ts": "2027-01-01T13:33:45+05:30",
+     "category": "press_release",
+     "tier": "routine",
+     "why": "Press release"
+    },
     {
      "id": "05710e03d6d9",
      "symbol": "MARUTI",
@@ -4984,17 +4995,6 @@
      "category": "unclassified",
      "tier": "routine",
      "why": "Procedural filing"
-    },
-    {
-     "id": "d08fc1d714c5",
-     "symbol": "MARUTI",
-     "title": "Fire Incident At One Of The Company'S Suppliers",
-     "summary": "Fire at supplier on 12 Dec 2026 disrupts components; Haryana production likely impacted, Gujarat unaffected.",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9ec556c2-8048-443e-9441-935c95d9d6a5.pdf",
-     "ts": "2026-12-12T22:03:22+05:30",
-     "category": "unclassified",
-     "tier": "routine",
-     "why": "Procedural filing"
     }
    ]
   },
@@ -5003,11 +5003,6 @@
    "name": "Avenue Supermarts Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-21",
-     3906.0,
-     447195
-    ],
     [
      "2026-08-24",
      3940.0,
@@ -5452,6 +5447,11 @@
      "2026-12-31",
      3480.0,
      175840
+    ],
+    [
+     "2027-01-01",
+     3486.5,
+     982562
     ]
    ],
    "filings": [
@@ -5517,11 +5517,6 @@
    "name": "Eternal Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-21",
-     328.0,
-     32471385
-    ],
     [
      "2026-08-24",
      327.15,
@@ -5966,6 +5961,11 @@
      "2026-12-31",
      417.0,
      14130762
+    ],
+    [
+     "2027-01-01",
+     417.95,
+     18269961
     ]
    ],
    "filings": [
@@ -6031,11 +6031,6 @@
    "name": "Polycab India Ltd",
    "sector": "Industrial Products",
    "series": [
-    [
-     "2026-08-21",
-     8966.0,
-     335111
-    ],
     [
      "2026-08-24",
      9054.0,
@@ -6480,6 +6475,11 @@
      "2026-12-31",
      7300.0,
      3310300
+    ],
+    [
+     "2027-01-01",
+     7195.0,
+     246261
     ]
    ],
    "filings": [
@@ -6534,11 +6534,6 @@
    "name": "Dixon Technologies (India) Ltd",
    "sector": "Consumer Durables",
    "series": [
-    [
-     "2026-08-21",
-     14850.0,
-     618191
-    ],
     [
      "2026-08-24",
      14570.0,
@@ -6983,6 +6978,11 @@
      "2026-12-31",
      11699.0,
      625602
+    ],
+    [
+     "2027-01-01",
+     11650.0,
+     173377
     ]
    ],
    "filings": [
@@ -7037,11 +7037,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": "IT - Software",
    "series": [
-    [
-     "2026-08-21",
-     589.3,
-     1015447
-    ],
     [
      "2026-08-24",
      583.1,
@@ -7486,6 +7481,11 @@
      "2026-12-31",
      528.0,
      893479
+    ],
+    [
+     "2027-01-01",
+     530.8,
+     697601
     ]
    ],
    "filings": [
@@ -7507,11 +7507,6 @@
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
    "sector": "Leisure Services",
    "series": [
-    [
-     "2026-08-21",
-     484.2,
-     1293480
-    ],
     [
      "2026-08-24",
      483.15,
@@ -7956,6 +7951,11 @@
      "2026-12-31",
      431.8,
      924573
+    ],
+    [
+     "2027-01-01",
+     427.0,
+     491049
     ]
    ],
    "filings": [
@@ -8010,11 +8010,6 @@
    "name": "Trent Ltd",
    "sector": "Retailing",
    "series": [
-    [
-     "2026-08-21",
-     2924.0,
-     546308
-    ],
     [
      "2026-08-24",
      2905.0,
@@ -8459,6 +8454,11 @@
      "2026-12-31",
      3378.0,
      1014241
+    ],
+    [
+     "2027-01-01",
+     3429.9,
+     1176870
     ]
    ],
    "filings": [
@@ -8513,11 +8513,6 @@
    "name": "Deepak Nitrite Ltd",
    "sector": "Chemicals & Petrochemicals",
    "series": [
-    [
-     "2026-08-21",
-     1747.1,
-     978516
-    ],
     [
      "2026-08-24",
      1730.3,
@@ -8962,6 +8957,11 @@
      "2026-12-31",
      1597.5,
      139016
+    ],
+    [
+     "2027-01-01",
+     1623.4,
+     117634
     ]
    ],
    "filings": [
@@ -9016,11 +9016,6 @@
    "name": "Central Depository Services (India) Ltd",
    "sector": "Capital Markets",
    "series": [
-    [
-     "2026-08-21",
-     1388.9,
-     3743675
-    ],
     [
      "2026-08-24",
      1385.1,
@@ -9465,6 +9460,11 @@
      "2026-12-31",
      1340.0,
      941854
+    ],
+    [
+     "2027-01-01",
+     1341.3,
+     523798
     ]
    ],
    "filings": [
@@ -9530,11 +9530,6 @@
    "name": "Hindustan Aeronautics Ltd",
    "sector": "Aerospace & Defense",
    "series": [
-    [
-     "2026-08-21",
-     5000.0,
-     826751
-    ],
     [
      "2026-08-24",
      4906.0,
@@ -9979,6 +9974,11 @@
      "2026-12-31",
      5433.0,
      1023278
+    ],
+    [
+     "2027-01-01",
+     5377.5,
+     405709
     ]
    ],
    "filings": [

@@ -1,14 +1,14 @@
 {
  "symbol": "BAJAJ-AUTO",
  "name": "Bajaj Auto Ltd",
- "generated_at": "2026-12-31T18:21:43+00:00",
+ "generated_at": "2027-01-01T10:35:54+00:00",
  "about": "Bajaj Auto, the flagship company of Bajaj Group, is a two-wheeler and three-wheeler manufacturing company that exports to 79 countries across several countries in Latin America, Southeast Asia, and many more. Its headquarter is in Pune, India. The company has acquired 76% of the KTM Brand which manufactures sports and super sports two-wheelers, which was 14% in 2007 when the company first acquired KTM.",
  "sector": "Automobiles",
  "price": {
-  "close": 10840.0,
-  "change_pct": 4.2,
-  "mcap_cr": 297887.0,
-  "pe": 22.7,
+  "close": 10830.0,
+  "change_pct": -0.1,
+  "mcap_cr": 297640.0,
+  "pe": 22.8,
   "roce": 28.2,
   "roe": 29.2
  },

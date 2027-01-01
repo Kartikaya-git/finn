@@ -1,12 +1,12 @@
 {
  "symbol": "LT",
  "name": "Larsen & Toubro Ltd",
- "generated_at": "2026-12-31T18:20:29+00:00",
+ "generated_at": "2027-01-01T10:34:40+00:00",
  "about": "Larsen & Toubro Ltd is a multinational conglomerate which is primarily engaged in providing engineering, procurement and construction (EPC) solutions in key sectors such as Infrastructure, Hydrocarbon, Power, Process Industries and Defence, Information Technology and Financial Services in domestic and international markets.",
  "sector": "Construction",
  "price": {
-  "close": 4200.0,
-  "change_pct": 0.3,
+  "close": 4207.0,
+  "change_pct": 0.2,
   "mcap_cr": 577885.0,
   "pe": 30.6,
   "roce": 14.6,
